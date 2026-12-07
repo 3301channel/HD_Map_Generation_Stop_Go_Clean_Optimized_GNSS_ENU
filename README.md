@@ -132,9 +132,44 @@ bash scripts/portable/install_dependencies.sh --backend gpu
 .venv/bin/python scripts/portable/check_environment.py --backend gpu
 ```
 
+### 5.1 取回 GPU 第三方源码（本仓库不含）
+
+本仓库为源码版，`vendor/gpu/` 只保留元数据、补丁与许可证，不含两份大源码树：`cccl-2.2.0/`（约 113 MB）与 `cupoch_source/`（约 122 MB）。只有编译 GPU 运行库时才需要它们；CPU 后端可跳过本节。
+
+版本与校验值见 `vendor/gpu/SOURCE_PROVENANCE.json`：
+
+| 组件 | 上游地址 | 版本 / 标识 |
+|---|---|---|
+| CCCL | https://github.com/NVIDIA/cccl | tag `v2.2.0`，归档 SHA-256 `e27678a9d583f9994e591367e864425e722050a9ee1d721b2bd736b442b768d4` |
+| Cupoch | https://github.com/neka-nat/cupoch | commit `17a8f13e9355e7634a8155b211f8ba1dd53dfefc` |
+
+```bash
+cd <仓库根目录>
+
+# 1) CCCL 2.2.0
+curl -L -o /tmp/cccl_v2.2.0.tar.gz \
+  https://github.com/NVIDIA/cccl/archive/refs/tags/v2.2.0.tar.gz
+sha256sum /tmp/cccl_v2.2.0.tar.gz   # 应为 e27678a9d583f9994e591367e864425e722050a9ee1d721b2bd736b442b768d4
+tar -xzf /tmp/cccl_v2.2.0.tar.gz -C vendor/gpu     # 解出 cccl-2.2.0/
+cp /tmp/cccl_v2.2.0.tar.gz vendor/gpu/
+
+# 2) Cupoch 固定提交 + 7 个已启用子模块
+git clone https://github.com/neka-nat/cupoch /tmp/cupoch
+git -C /tmp/cupoch checkout 17a8f13e9355e7634a8155b211f8ba1dd53dfefc
+git -C /tmp/cupoch submodule update --init \
+  third_party/dlpack third_party/imgui third_party/libSGM third_party/pybind11 \
+  third_party/spdlog third_party/stdgpu third_party/tinyobjloader
+mv /tmp/cupoch vendor/gpu/cupoch_source
+```
+
+`vendor/gpu/patches/` 的两个补丁（`minimal_eigenvalue_fix.patch`、`cuda_12_8_build_compatibility.patch`）**已应用**在基线源码里，按上面步骤取回的树需要自行应用；构建器不会重复打补丁。
+
 注意事项：
 
-- `build_gpu.py` 编译前会强校验 `vendor/gpu/` 文件集合与 `SOURCE_MANIFEST.json` 完全一致，并校验 `cccl_v2.2.0.tar.gz` 的哈希；**不要裁剪 vendor 内任何文件**。
+- **上游原始树不等于基线树。** 基线副本已剔除 Git 元数据、3 个 CMake 生成头文件（`cupoch_source/src/cupoch/cupoch_config.h`、`visualization/shader/shader.h`、`third_party/libSGM/include/libsgm_config.h`）、Windows 预编译库（`imgui/**/glfw*.lib`、`tinyobjloader/tools/windows/premake5.exe`），并把 10 处符号链接展开为普通文件。完整清单见 `SOURCE_PROVENANCE.json` 的 `excluded` 与 `materialized_symlinks`。
+- `build_gpu.py` 编译前会用 `vendor/gpu/SOURCE_MANIFEST.json`（16706 个文件）核对**文件集合**与**逐文件 SHA-256**，没有跳过开关；重建树与基线不一致会直接拒绝构建。
+- 若需要逐字节复现原基线，最省事的方式是取得包含完整 `vendor/gpu/` 的交付包（Git LFS 或发布附件），而不是手工从上游拼装。确认要使用自建树时，只能重新生成 `SOURCE_MANIFEST.json`，并接受 vendor 绑定不再是原基线。
+- `build_gpu.py` 编译前会强校验 `vendor/gpu/` 文件集合与 `SOURCE_MANIFEST.json` 完全一致；**不要裁剪已取回的 vendor 文件**。
 - 它会同时调用 `verify_bundle.py`，因此 3 个 `.so` 必须已存在。源码仓库建议用 Git LFS 保存这三个文件（约 61 MB），详见 `docs/仓库上传_运行步骤与数据格式.md`。
 - `install_runtime.py` 会替换三个 `.so` 并刷新 `source_snapshot.json` / `PORTABLE_MANIFEST.json` 的绑定。
 
@@ -323,9 +358,9 @@ $OUT/
 
 ## 15. 仓库与许可
 
-- 本仓库只包含源码、配置、文档与第三方 GPU 源码；不含 `build/`、`.venv/`、`.so`、结果目录与原始 bag。
-- `vendor/gpu/` 约 245 MB，包含 CCCL 与 Cupoch 源码、补丁、许可证及 `SOURCE_MANIFEST.json`。建议用 submodule 或 Git LFS 管理，但**不要删减其中任何文件**。
-- 三个 GPU `.so`（约 61 MB）建议用 Git LFS 跟踪；否则新机器首次编译会被完整性校验拦住。
+- 本仓库只包含源码、配置、文档，以及 `vendor/gpu/` 的元数据、补丁与许可证；不含 `build/`、`.venv/`、`.so`、结果目录与原始 bag，也不含两份第三方 GPU 源码树（取回方法见 [5.1](#51-取回-gpu-第三方源码本仓库不含)）。
+- `vendor/gpu/` 入库部分约 4 MB，包含 `README.md`、`SOURCE_PROVENANCE.json`、`SOURCE_MANIFEST.json`（16706 个文件的 SHA-256 基线）、`patches/` 与 `licenses/`；两份源码树 `cccl-2.2.0/`（113 MB）与 `cupoch_source/`（122 MB）需按 5.1 自行取回。
+- 三个 GPU `.so`（约 61 MB）不入库；可用 Git LFS 或发布附件分发，否则新机器必须按第 5 节重新编译生成。
 - 第三方组件许可证见 `vendor/gpu/licenses/` 与 `runtime/cupoch_patched/licenses/`。
 - 本项目代码的对外许可尚未声明；对外分发前请补充许可证文件。
 

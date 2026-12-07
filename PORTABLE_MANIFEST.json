@@ -15,7 +15,7 @@
     "__pycache__/"
   ],
   "files": {
-    ".gitignore": "a6aaa94d5e7588813f1d524639c5392df66d15462b079e3b53d77ca9128749bf",
+    ".gitignore": "ce0f420cce43146563fc419b4a020cf66d9bb58c3868f2701ae5f049b641df70",
     "docs/AUTO_STATION_RECOVERY.md": "78923d347514f90117fb94ce4192fdfbbb1e9d4a48ec267f58a75dfc74dcc310",
     "docs/BUILD_ALL_RUNS_GNSS.md": "270726174a10d347a8b0025b133a09de38ac451b034c941e961658b3d1f6e792",
     "docs/BUILD_COMMANDS.md": "a69378d49b09b443eb0cbaf676f1cc7cf8aaeedbdf389efa66951ee39721d017",
@@ -36,8 +36,8 @@
     "MIGRATION_COMPLETION.json": "924d0316a21938e4316b16046c52d164be46c14c5d1cf58af507243e270d11df",
     "docs/MIGRATION_HUMBLE.md": "1273d2dadcbbb74a3b425c367ee87a9ee92f4cf68ff813ecbc0d69e3728c0c5c",
     "docs/PERFORMANCE_UPDATE.md": "cb602e25a09a464e15099e0069865ba3d8fbf75816f6cc083ff05faade6a0e07",
-    "PROJECT_FILES.sha256": "851a550c00bdf7865600fc52c03ad6ea0d20f08bb7f131c0c881f35ab6cec928",
-    "README.md": "1e97cf23cb4611f08327e7a34f392397fb634c8380ddbcf9b49724ec2ba8bd3c",
+    "PROJECT_FILES.sha256": "7fd4d6ddc6f0e877ed7250d8d7710c69c3421305579da4856c42c3516dc455a9",
+    "README.md": "13437a0e004056a7dc3cff1a8c2039f7947ba8a47f36c1eda57781033dba6136",
     "docs/REGISTRATION_OPTIMIZATION.md": "9509ba6972d450447b072ee8a4336a4e9d088c012bde5ef86b1b4aa6de87d3d7",
     "docs/WORK_RUNS_MIGRATION_AUDIT.md": "c38ca8b99d69424925b00426a05ab7aa806eadf24f8e26ea1ce1595c05bc4326",
     "apps/auto_station_recovery/cache_chain.py": "c6b8f4a00940760c84c6b4dc07672c8a59e269232af043137bef47237dfa95b6",
@@ -151,7 +151,7 @@
     "scripts/portable/tests/test_runtime_install.py": "f6dd792c27a93d034e7dae11a2caa0f2da8035387a27001bdaccd5097b5e907a",
     "scripts/portable/verify_bundle.py": "b057db4f0fd41833542490842086609f2ca494684142c529fc070973aa8de2f9",
     "scripts/resume_migrated_build.sh": "3ae7f4e0264561a456779af0ca015c9ec68492dd302912879e462469e34ba10c",
-    "source_snapshot.json": "8aaa44fa3ebdb6318a94423f92ffe80e67de3d17558c7f794f56126fbedda9e7",
+    "source_snapshot.json": "c60c8fc1326791a71ea1d61738dde4b44d40a58b7b90bb187c50d1267c1dce9b",
     "tools/hdmap_common/__init__.py": "89a818f60f10d07f01a6dc11a97679e378ce78b651f35ea2608f714d0922c916",
     "tools/hdmap_common/pcd_io.py": "50d83e06cfe966bf69863f7bb1ebf3a2f6eb444ca2bc905f43b6079f964b26ed",
     "tools/hdmap_common/poses.py": "d3efd563b630a2c3609dc7662861bbc1773106d3eb5b0feba88c876e3eb4139c",
