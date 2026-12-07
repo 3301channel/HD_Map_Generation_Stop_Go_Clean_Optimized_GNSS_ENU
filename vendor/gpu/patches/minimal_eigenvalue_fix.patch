@@ -1,0 +1,41 @@
+--- a/src/cupoch/utility/eigenvalue.inl
++++ b/src/cupoch/utility/eigenvalue.inl
+@@ -25,7 +25,9 @@
+ 
+ namespace {
+ 
+-__device__ float signf(float x) { return x / fabs(x); }
++// The projected 2x2 system can be diagonal for a valid SPD matrix.
++// A zero component must have a finite sign; coef2 is zero in that case.
++__device__ float signf(float x) { return copysignf(1.0f, x); }
+ 
+ __device__ Eigen::Vector3f ComputeEigenvector0(const Eigen::Matrix3f &A,
+                                                float eval0) {
+@@ -75,7 +77,10 @@
+     float absM11 = fabs(m11);
+     float max_abs_comp0 = max(absM00, absM11);
+     float max_abs_comp = max(max_abs_comp0, absM01);
+-    float coef2 = min(max_abs_comp0, absM01) / max(max_abs_comp, 1.0e-6);
++    // Repeated eigenvalues leave the whole orthogonal plane valid.
++    if (max_abs_comp == 0.0f) return U;
++    // Normalize by the actual projected system scale, even for close roots.
++    float coef2 = min(max_abs_comp0, absM01) / max_abs_comp;
+     float coef1 = 1.0 / sqrtf(1.0 + coef2 * coef2);
+     if (absM00 >= absM11) {
+         coef2 *= coef1 * signf(m00) * signf(m01);
+@@ -139,13 +144,13 @@
+             evec.col(1) = ComputeEigenvector1(A, evec.col(2), eval(1));
+             evec.col(0) = evec.col(1).cross(evec.col(2));
+             A *= max_coeff;
+-            return thrust::make_tuple(eval, evec);
++            return thrust::make_tuple((eval * max_coeff).eval(), evec);
+         } else {
+             evec.col(0) = ComputeEigenvector0(A, eval(0));
+             evec.col(1) = ComputeEigenvector1(A, evec.col(0), eval(1));
+             evec.col(2) = evec.col(0).cross(evec.col(1));
+             A *= max_coeff;
+-            return thrust::make_tuple(eval, evec);
++            return thrust::make_tuple((eval * max_coeff).eval(), evec);
+         }
+     } else {
+         A *= max_coeff;

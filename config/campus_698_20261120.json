@@ -1,0 +1,4906 @@
+{
+  "schema_version": 1,
+  "description": "Exact 698-station scope of the completed four-session map; excludes previously rejected run01/S0034.",
+  "bags": [
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_105204",
+      "session": "run01",
+      "station_id": "S0000",
+      "physical_station_id": "run01/S0000",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_105524",
+      "session": "run01",
+      "station_id": "S0001",
+      "physical_station_id": "run01/S0001",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_105615",
+      "session": "run01",
+      "station_id": "S0002",
+      "physical_station_id": "run01/S0002",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_105708",
+      "session": "run01",
+      "station_id": "S0003",
+      "physical_station_id": "run01/S0003",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_105745",
+      "session": "run01",
+      "station_id": "S0004",
+      "physical_station_id": "run01/S0004",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_111437",
+      "session": "run01",
+      "station_id": "S0005",
+      "physical_station_id": "run01/S0005",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_111519",
+      "session": "run01",
+      "station_id": "S0006",
+      "physical_station_id": "run01/S0006",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_111720",
+      "session": "run01",
+      "station_id": "S0007",
+      "physical_station_id": "run01/S0007",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_111803",
+      "session": "run01",
+      "station_id": "S0008",
+      "physical_station_id": "run01/S0008",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_111832",
+      "session": "run01",
+      "station_id": "S0009",
+      "physical_station_id": "run01/S0009",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_111905",
+      "session": "run01",
+      "station_id": "S0010",
+      "physical_station_id": "run01/S0010",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_111938",
+      "session": "run01",
+      "station_id": "S0011",
+      "physical_station_id": "run01/S0011",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_112016",
+      "session": "run01",
+      "station_id": "S0012",
+      "physical_station_id": "run01/S0012",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_112059",
+      "session": "run01",
+      "station_id": "S0013",
+      "physical_station_id": "run01/S0013",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_112154",
+      "session": "run01",
+      "station_id": "S0014",
+      "physical_station_id": "run01/S0014",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_112226",
+      "session": "run01",
+      "station_id": "S0015",
+      "physical_station_id": "run01/S0015",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_112257",
+      "session": "run01",
+      "station_id": "S0016",
+      "physical_station_id": "run01/S0016",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_112336",
+      "session": "run01",
+      "station_id": "S0017",
+      "physical_station_id": "run01/S0017",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_112404",
+      "session": "run01",
+      "station_id": "S0018",
+      "physical_station_id": "run01/S0018",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_112441",
+      "session": "run01",
+      "station_id": "S0019",
+      "physical_station_id": "run01/S0019",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_112646",
+      "session": "run01",
+      "station_id": "S0020",
+      "physical_station_id": "run01/S0020",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_112720",
+      "session": "run01",
+      "station_id": "S0021",
+      "physical_station_id": "run01/S0021",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_112804",
+      "session": "run01",
+      "station_id": "S0022",
+      "physical_station_id": "run01/S0022",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_112834",
+      "session": "run01",
+      "station_id": "S0023",
+      "physical_station_id": "run01/S0023",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_112904",
+      "session": "run01",
+      "station_id": "S0024",
+      "physical_station_id": "run01/S0024",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_112935",
+      "session": "run01",
+      "station_id": "S0025",
+      "physical_station_id": "run01/S0025",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_113011",
+      "session": "run01",
+      "station_id": "S0026",
+      "physical_station_id": "run01/S0026",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_113036",
+      "session": "run01",
+      "station_id": "S0027",
+      "physical_station_id": "run01/S0027",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_113105",
+      "session": "run01",
+      "station_id": "S0028",
+      "physical_station_id": "run01/S0028",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_113136",
+      "session": "run01",
+      "station_id": "S0029",
+      "physical_station_id": "run01/S0029",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_113648",
+      "session": "run01",
+      "station_id": "S0031",
+      "physical_station_id": "run01/S0031",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_113802",
+      "session": "run01",
+      "station_id": "S0032",
+      "physical_station_id": "run01/S0032",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_113839",
+      "session": "run01",
+      "station_id": "S0033",
+      "physical_station_id": "run01/S0033",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_113944",
+      "session": "run01",
+      "station_id": "S0035",
+      "physical_station_id": "run01/S0035",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_114019",
+      "session": "run01",
+      "station_id": "S0036",
+      "physical_station_id": "run01/S0036",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_114050",
+      "session": "run01",
+      "station_id": "S0037",
+      "physical_station_id": "run01/S0037",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_114120",
+      "session": "run01",
+      "station_id": "S0038",
+      "physical_station_id": "run01/S0038",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_114158",
+      "session": "run01",
+      "station_id": "S0039",
+      "physical_station_id": "run01/S0039",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_114228",
+      "session": "run01",
+      "station_id": "S0040",
+      "physical_station_id": "run01/S0040",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_114259",
+      "session": "run01",
+      "station_id": "S0041",
+      "physical_station_id": "run01/S0041",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_114335",
+      "session": "run01",
+      "station_id": "S0042",
+      "physical_station_id": "run01/S0042",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_114409",
+      "session": "run01",
+      "station_id": "S0043",
+      "physical_station_id": "run01/S0043",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_114447",
+      "session": "run01",
+      "station_id": "S0044",
+      "physical_station_id": "run01/S0044",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_114548",
+      "session": "run01",
+      "station_id": "S0045",
+      "physical_station_id": "run01/S0045",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_114632",
+      "session": "run01",
+      "station_id": "S0046",
+      "physical_station_id": "run01/S0046",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_114712",
+      "session": "run01",
+      "station_id": "S0047",
+      "physical_station_id": "run01/S0047",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_114749",
+      "session": "run01",
+      "station_id": "S0048",
+      "physical_station_id": "run01/S0048",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_114855",
+      "session": "run01",
+      "station_id": "S0049",
+      "physical_station_id": "run01/S0049",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_114930",
+      "session": "run01",
+      "station_id": "S0050",
+      "physical_station_id": "run01/S0050",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_115003",
+      "session": "run01",
+      "station_id": "S0051",
+      "physical_station_id": "run01/S0051",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_115030",
+      "session": "run01",
+      "station_id": "S0052",
+      "physical_station_id": "run01/S0052",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_115106",
+      "session": "run01",
+      "station_id": "S0053",
+      "physical_station_id": "run01/S0053",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_115148",
+      "session": "run01",
+      "station_id": "S0054",
+      "physical_station_id": "run01/S0054",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_121446",
+      "session": "run01",
+      "station_id": "S0055",
+      "physical_station_id": "run01/S0055",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_121637",
+      "session": "run01",
+      "station_id": "S0056",
+      "physical_station_id": "run01/S0056",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_121707",
+      "session": "run01",
+      "station_id": "S0057",
+      "physical_station_id": "run01/S0057",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_121735",
+      "session": "run01",
+      "station_id": "S0058",
+      "physical_station_id": "run01/S0058",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_121822",
+      "session": "run01",
+      "station_id": "S0059",
+      "physical_station_id": "run01/S0059",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_121848",
+      "session": "run01",
+      "station_id": "S0060",
+      "physical_station_id": "run01/S0060",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_121920",
+      "session": "run01",
+      "station_id": "S0061",
+      "physical_station_id": "run01/S0061",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_121948",
+      "session": "run01",
+      "station_id": "S0062",
+      "physical_station_id": "run01/S0062",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_122015",
+      "session": "run01",
+      "station_id": "S0063",
+      "physical_station_id": "run01/S0063",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_122042",
+      "session": "run01",
+      "station_id": "S0064",
+      "physical_station_id": "run01/S0064",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_122107",
+      "session": "run01",
+      "station_id": "S0065",
+      "physical_station_id": "run01/S0065",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_122134",
+      "session": "run01",
+      "station_id": "S0066",
+      "physical_station_id": "run01/S0066",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_122203",
+      "session": "run01",
+      "station_id": "S0067",
+      "physical_station_id": "run01/S0067",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_122231",
+      "session": "run01",
+      "station_id": "S0068",
+      "physical_station_id": "run01/S0068",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_122256",
+      "session": "run01",
+      "station_id": "S0069",
+      "physical_station_id": "run01/S0069",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_122335",
+      "session": "run01",
+      "station_id": "S0070",
+      "physical_station_id": "run01/S0070",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_122439",
+      "session": "run01",
+      "station_id": "S0071",
+      "physical_station_id": "run01/S0071",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_122506",
+      "session": "run01",
+      "station_id": "S0072",
+      "physical_station_id": "run01/S0072",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_122538",
+      "session": "run01",
+      "station_id": "S0073",
+      "physical_station_id": "run01/S0073",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_122609",
+      "session": "run01",
+      "station_id": "S0074",
+      "physical_station_id": "run01/S0074",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_122634",
+      "session": "run01",
+      "station_id": "S0075",
+      "physical_station_id": "run01/S0075",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_122703",
+      "session": "run01",
+      "station_id": "S0076",
+      "physical_station_id": "run01/S0076",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_122730",
+      "session": "run01",
+      "station_id": "S0077",
+      "physical_station_id": "run01/S0077",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_122805",
+      "session": "run01",
+      "station_id": "S0078",
+      "physical_station_id": "run01/S0078",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_122832",
+      "session": "run01",
+      "station_id": "S0079",
+      "physical_station_id": "run01/S0079",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_122921",
+      "session": "run01",
+      "station_id": "S0080",
+      "physical_station_id": "run01/S0080",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_122955",
+      "session": "run01",
+      "station_id": "S0081",
+      "physical_station_id": "run01/S0081",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_123022",
+      "session": "run01",
+      "station_id": "S0082",
+      "physical_station_id": "run01/S0082",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_123053",
+      "session": "run01",
+      "station_id": "S0083",
+      "physical_station_id": "run01/S0083",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_123128",
+      "session": "run01",
+      "station_id": "S0084",
+      "physical_station_id": "run01/S0084",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_123155",
+      "session": "run01",
+      "station_id": "S0085",
+      "physical_station_id": "run01/S0085",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_123221",
+      "session": "run01",
+      "station_id": "S0086",
+      "physical_station_id": "run01/S0086",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_123322",
+      "session": "run01",
+      "station_id": "S0087",
+      "physical_station_id": "run01/S0087",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_123348",
+      "session": "run01",
+      "station_id": "S0088",
+      "physical_station_id": "run01/S0088",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_123421",
+      "session": "run01",
+      "station_id": "S0089",
+      "physical_station_id": "run01/S0089",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_123447",
+      "session": "run01",
+      "station_id": "S0090",
+      "physical_station_id": "run01/S0090",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_123513",
+      "session": "run01",
+      "station_id": "S0091",
+      "physical_station_id": "run01/S0091",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_123540",
+      "session": "run01",
+      "station_id": "S0092",
+      "physical_station_id": "run01/S0092",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_123609",
+      "session": "run01",
+      "station_id": "S0093",
+      "physical_station_id": "run01/S0093",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_123646",
+      "session": "run01",
+      "station_id": "S0094",
+      "physical_station_id": "run01/S0094",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_123724",
+      "session": "run01",
+      "station_id": "S0095",
+      "physical_station_id": "run01/S0095",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_114036",
+      "session": "run01",
+      "station_id": "S0096",
+      "physical_station_id": "run01/S0096",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_114144",
+      "session": "run01",
+      "station_id": "S0097",
+      "physical_station_id": "run01/S0097",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_114212",
+      "session": "run01",
+      "station_id": "S0098",
+      "physical_station_id": "run01/S0098",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_114323",
+      "session": "run01",
+      "station_id": "S0099",
+      "physical_station_id": "run01/S0099",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_114350",
+      "session": "run01",
+      "station_id": "S0100",
+      "physical_station_id": "run01/S0100",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_114449",
+      "session": "run01",
+      "station_id": "S0101",
+      "physical_station_id": "run01/S0101",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_114517",
+      "session": "run01",
+      "station_id": "S0102",
+      "physical_station_id": "run01/S0102",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_114604",
+      "session": "run01",
+      "station_id": "S0103",
+      "physical_station_id": "run01/S0103",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_114719",
+      "session": "run01",
+      "station_id": "S0104",
+      "physical_station_id": "run01/S0104",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_114749",
+      "session": "run01",
+      "station_id": "S0105",
+      "physical_station_id": "run01/S0105",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_114849",
+      "session": "run01",
+      "station_id": "S0106",
+      "physical_station_id": "run01/S0106",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_115006",
+      "session": "run01",
+      "station_id": "S0107",
+      "physical_station_id": "run01/S0107",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_115033",
+      "session": "run01",
+      "station_id": "S0108",
+      "physical_station_id": "run01/S0108",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_115133",
+      "session": "run01",
+      "station_id": "S0109",
+      "physical_station_id": "run01/S0109",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_115157",
+      "session": "run01",
+      "station_id": "S0110",
+      "physical_station_id": "run01/S0110",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_115228",
+      "session": "run01",
+      "station_id": "S0111",
+      "physical_station_id": "run01/S0111",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_115253",
+      "session": "run01",
+      "station_id": "S0112",
+      "physical_station_id": "run01/S0112",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_115317",
+      "session": "run01",
+      "station_id": "S0113",
+      "physical_station_id": "run01/S0113",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_115344",
+      "session": "run01",
+      "station_id": "S0114",
+      "physical_station_id": "run01/S0114",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_115409",
+      "session": "run01",
+      "station_id": "S0115",
+      "physical_station_id": "run01/S0115",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_115437",
+      "session": "run01",
+      "station_id": "S0116",
+      "physical_station_id": "run01/S0116",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_115505",
+      "session": "run01",
+      "station_id": "S0117",
+      "physical_station_id": "run01/S0117",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_115531",
+      "session": "run01",
+      "station_id": "S0118",
+      "physical_station_id": "run01/S0118",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_115557",
+      "session": "run01",
+      "station_id": "S0119",
+      "physical_station_id": "run01/S0119",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_115630",
+      "session": "run01",
+      "station_id": "S0120",
+      "physical_station_id": "run01/S0120",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_115718",
+      "session": "run01",
+      "station_id": "S0121",
+      "physical_station_id": "run01/S0121",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_115742",
+      "session": "run01",
+      "station_id": "S0122",
+      "physical_station_id": "run01/S0122",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_115854",
+      "session": "run01",
+      "station_id": "S0123",
+      "physical_station_id": "run01/S0123",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_115923",
+      "session": "run01",
+      "station_id": "S0124",
+      "physical_station_id": "run01/S0124",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_115957",
+      "session": "run01",
+      "station_id": "S0125",
+      "physical_station_id": "run01/S0125",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_123612",
+      "session": "run01",
+      "station_id": "S0126",
+      "physical_station_id": "run01/S0126",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_123721",
+      "session": "run01",
+      "station_id": "S0127",
+      "physical_station_id": "run01/S0127",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_123757",
+      "session": "run01",
+      "station_id": "S0128",
+      "physical_station_id": "run01/S0128",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_123843",
+      "session": "run01",
+      "station_id": "S0129",
+      "physical_station_id": "run01/S0129",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_123919",
+      "session": "run01",
+      "station_id": "S0130",
+      "physical_station_id": "run01/S0130",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_123945",
+      "session": "run01",
+      "station_id": "S0131",
+      "physical_station_id": "run01/S0131",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124019",
+      "session": "run01",
+      "station_id": "S0132",
+      "physical_station_id": "run01/S0132",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124104",
+      "session": "run01",
+      "station_id": "S0133",
+      "physical_station_id": "run01/S0133",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124131",
+      "session": "run01",
+      "station_id": "S0134",
+      "physical_station_id": "run01/S0134",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124159",
+      "session": "run01",
+      "station_id": "S0135",
+      "physical_station_id": "run01/S0135",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124227",
+      "session": "run01",
+      "station_id": "S0136",
+      "physical_station_id": "run01/S0136",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124255",
+      "session": "run01",
+      "station_id": "S0137",
+      "physical_station_id": "run01/S0137",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124323",
+      "session": "run01",
+      "station_id": "S0138",
+      "physical_station_id": "run01/S0138",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124350",
+      "session": "run01",
+      "station_id": "S0139",
+      "physical_station_id": "run01/S0139",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124414",
+      "session": "run01",
+      "station_id": "S0140",
+      "physical_station_id": "run01/S0140",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124441",
+      "session": "run01",
+      "station_id": "S0141",
+      "physical_station_id": "run01/S0141",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124505",
+      "session": "run01",
+      "station_id": "S0142",
+      "physical_station_id": "run01/S0142",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124530",
+      "session": "run01",
+      "station_id": "S0143",
+      "physical_station_id": "run01/S0143",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124555",
+      "session": "run01",
+      "station_id": "S0144",
+      "physical_station_id": "run01/S0144",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124621",
+      "session": "run01",
+      "station_id": "S0145",
+      "physical_station_id": "run01/S0145",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124647",
+      "session": "run01",
+      "station_id": "S0146",
+      "physical_station_id": "run01/S0146",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124716",
+      "session": "run01",
+      "station_id": "S0147",
+      "physical_station_id": "run01/S0147",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124741",
+      "session": "run01",
+      "station_id": "S0148",
+      "physical_station_id": "run01/S0148",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124805",
+      "session": "run01",
+      "station_id": "S0149",
+      "physical_station_id": "run01/S0149",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124831",
+      "session": "run01",
+      "station_id": "S0150",
+      "physical_station_id": "run01/S0150",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124856",
+      "session": "run01",
+      "station_id": "S0151",
+      "physical_station_id": "run01/S0151",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124920",
+      "session": "run01",
+      "station_id": "S0152",
+      "physical_station_id": "run01/S0152",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_124944",
+      "session": "run01",
+      "station_id": "S0153",
+      "physical_station_id": "run01/S0153",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_125006",
+      "session": "run01",
+      "station_id": "S0154",
+      "physical_station_id": "run01/S0154",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_125029",
+      "session": "run01",
+      "station_id": "S0155",
+      "physical_station_id": "run01/S0155",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_125107",
+      "session": "run01",
+      "station_id": "S0156",
+      "physical_station_id": "run01/S0156",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_125144",
+      "session": "run01",
+      "station_id": "S0157",
+      "physical_station_id": "run01/S0157",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_125212",
+      "session": "run01",
+      "station_id": "S0158",
+      "physical_station_id": "run01/S0158",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_125246",
+      "session": "run01",
+      "station_id": "S0159",
+      "physical_station_id": "run01/S0159",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_125314",
+      "session": "run01",
+      "station_id": "S0160",
+      "physical_station_id": "run01/S0160",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_125338",
+      "session": "run01",
+      "station_id": "S0161",
+      "physical_station_id": "run01/S0161",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_125406",
+      "session": "run01",
+      "station_id": "S0162",
+      "physical_station_id": "run01/S0162",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_125430",
+      "session": "run01",
+      "station_id": "S0163",
+      "physical_station_id": "run01/S0163",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_125459",
+      "session": "run01",
+      "station_id": "S0164",
+      "physical_station_id": "run01/S0164",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_125524",
+      "session": "run01",
+      "station_id": "S0165",
+      "physical_station_id": "run01/S0165",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_125549",
+      "session": "run01",
+      "station_id": "S0166",
+      "physical_station_id": "run01/S0166",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_125610",
+      "session": "run01",
+      "station_id": "S0167",
+      "physical_station_id": "run01/S0167",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_125641",
+      "session": "run01",
+      "station_id": "S0168",
+      "physical_station_id": "run01/S0168",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_125705",
+      "session": "run01",
+      "station_id": "S0169",
+      "physical_station_id": "run01/S0169",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_125854",
+      "session": "run01",
+      "station_id": "S0170",
+      "physical_station_id": "run01/S0170",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_125920",
+      "session": "run01",
+      "station_id": "S0171",
+      "physical_station_id": "run01/S0171",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_130022",
+      "session": "run01",
+      "station_id": "S0172",
+      "physical_station_id": "run01/S0172",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_130104",
+      "session": "run01",
+      "station_id": "S0173",
+      "physical_station_id": "run01/S0173",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_130148",
+      "session": "run01",
+      "station_id": "S0174",
+      "physical_station_id": "run01/S0174",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_130213",
+      "session": "run01",
+      "station_id": "S0175",
+      "physical_station_id": "run01/S0175",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_130236",
+      "session": "run01",
+      "station_id": "S0176",
+      "physical_station_id": "run01/S0176",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_130304",
+      "session": "run01",
+      "station_id": "S0177",
+      "physical_station_id": "run01/S0177",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_130339",
+      "session": "run01",
+      "station_id": "S0178",
+      "physical_station_id": "run01/S0178",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_130404",
+      "session": "run01",
+      "station_id": "S0179",
+      "physical_station_id": "run01/S0179",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_130434",
+      "session": "run01",
+      "station_id": "S0180",
+      "physical_station_id": "run01/S0180",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_130614",
+      "session": "run01",
+      "station_id": "S0181",
+      "physical_station_id": "run01/S0181",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_130645",
+      "session": "run01",
+      "station_id": "S0182",
+      "physical_station_id": "run01/S0182",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_130714",
+      "session": "run01",
+      "station_id": "S0183",
+      "physical_station_id": "run01/S0183",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_130738",
+      "session": "run01",
+      "station_id": "S0184",
+      "physical_station_id": "run01/S0184",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_130818",
+      "session": "run01",
+      "station_id": "S0185",
+      "physical_station_id": "run01/S0185",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_130851",
+      "session": "run01",
+      "station_id": "S0186",
+      "physical_station_id": "run01/S0186",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_130924",
+      "session": "run01",
+      "station_id": "S0187",
+      "physical_station_id": "run01/S0187",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_130950",
+      "session": "run01",
+      "station_id": "S0188",
+      "physical_station_id": "run01/S0188",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_131019",
+      "session": "run01",
+      "station_id": "S0189",
+      "physical_station_id": "run01/S0189",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_131043",
+      "session": "run01",
+      "station_id": "S0190",
+      "physical_station_id": "run01/S0190",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_131107",
+      "session": "run01",
+      "station_id": "S0191",
+      "physical_station_id": "run01/S0191",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_131132",
+      "session": "run01",
+      "station_id": "S0192",
+      "physical_station_id": "run01/S0192",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_131202",
+      "session": "run01",
+      "station_id": "S0193",
+      "physical_station_id": "run01/S0193",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_131233",
+      "session": "run01",
+      "station_id": "S0194",
+      "physical_station_id": "run01/S0194",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_131257",
+      "session": "run01",
+      "station_id": "S0195",
+      "physical_station_id": "run01/S0195",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_131335",
+      "session": "run01",
+      "station_id": "S0196",
+      "physical_station_id": "run01/S0196",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_131401",
+      "session": "run01",
+      "station_id": "S0197",
+      "physical_station_id": "run01/S0197",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_131424",
+      "session": "run01",
+      "station_id": "S0198",
+      "physical_station_id": "run01/S0198",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_131449",
+      "session": "run01",
+      "station_id": "S0199",
+      "physical_station_id": "run01/S0199",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_131514",
+      "session": "run01",
+      "station_id": "S0200",
+      "physical_station_id": "run01/S0200",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_131553",
+      "session": "run01",
+      "station_id": "S0201",
+      "physical_station_id": "run01/S0201",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_131623",
+      "session": "run01",
+      "station_id": "S0202",
+      "physical_station_id": "run01/S0202",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_131650",
+      "session": "run01",
+      "station_id": "S0203",
+      "physical_station_id": "run01/S0203",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_131716",
+      "session": "run01",
+      "station_id": "S0204",
+      "physical_station_id": "run01/S0204",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_131739",
+      "session": "run01",
+      "station_id": "S0205",
+      "physical_station_id": "run01/S0205",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_131802",
+      "session": "run01",
+      "station_id": "S0206",
+      "physical_station_id": "run01/S0206",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_131827",
+      "session": "run01",
+      "station_id": "S0207",
+      "physical_station_id": "run01/S0207",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_131852",
+      "session": "run01",
+      "station_id": "S0208",
+      "physical_station_id": "run01/S0208",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_133055",
+      "session": "run01",
+      "station_id": "S0209",
+      "physical_station_id": "run01/S0209",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_133129",
+      "session": "run01",
+      "station_id": "S0210",
+      "physical_station_id": "run01/S0210",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_133153",
+      "session": "run01",
+      "station_id": "S0211",
+      "physical_station_id": "run01/S0211",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_133218",
+      "session": "run01",
+      "station_id": "S0212",
+      "physical_station_id": "run01/S0212",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_133243",
+      "session": "run01",
+      "station_id": "S0213",
+      "physical_station_id": "run01/S0213",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_133307",
+      "session": "run01",
+      "station_id": "S0214",
+      "physical_station_id": "run01/S0214",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_133342",
+      "session": "run01",
+      "station_id": "S0215",
+      "physical_station_id": "run01/S0215",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261117_133440",
+      "session": "run01",
+      "station_id": "S0216",
+      "physical_station_id": "run01/S0216",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_134240",
+      "session": "run02",
+      "station_id": "S0000",
+      "physical_station_id": "run02/S0000",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_134310",
+      "session": "run02",
+      "station_id": "S0001",
+      "physical_station_id": "run02/S0001",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_134337",
+      "session": "run02",
+      "station_id": "S0002",
+      "physical_station_id": "run02/S0002",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_134400",
+      "session": "run02",
+      "station_id": "S0003",
+      "physical_station_id": "run02/S0003",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_134424",
+      "session": "run02",
+      "station_id": "S0004",
+      "physical_station_id": "run02/S0004",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_134502",
+      "session": "run02",
+      "station_id": "S0005",
+      "physical_station_id": "run02/S0005",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_134532",
+      "session": "run02",
+      "station_id": "S0006",
+      "physical_station_id": "run02/S0006",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_134554",
+      "session": "run02",
+      "station_id": "S0007",
+      "physical_station_id": "run02/S0007",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_134618",
+      "session": "run02",
+      "station_id": "S0008",
+      "physical_station_id": "run02/S0008",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_134647",
+      "session": "run02",
+      "station_id": "S0009",
+      "physical_station_id": "run02/S0009",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_134712",
+      "session": "run02",
+      "station_id": "S0010",
+      "physical_station_id": "run02/S0010",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_134751",
+      "session": "run02",
+      "station_id": "S0011",
+      "physical_station_id": "run02/S0011",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_134813",
+      "session": "run02",
+      "station_id": "S0012",
+      "physical_station_id": "run02/S0012",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_134839",
+      "session": "run02",
+      "station_id": "S0013",
+      "physical_station_id": "run02/S0013",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_134905",
+      "session": "run02",
+      "station_id": "S0014",
+      "physical_station_id": "run02/S0014",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_134933",
+      "session": "run02",
+      "station_id": "S0015",
+      "physical_station_id": "run02/S0015",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_135004",
+      "session": "run02",
+      "station_id": "S0016",
+      "physical_station_id": "run02/S0016",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_135028",
+      "session": "run02",
+      "station_id": "S0017",
+      "physical_station_id": "run02/S0017",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_135052",
+      "session": "run02",
+      "station_id": "S0018",
+      "physical_station_id": "run02/S0018",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_135122",
+      "session": "run02",
+      "station_id": "S0019",
+      "physical_station_id": "run02/S0019",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_135149",
+      "session": "run02",
+      "station_id": "S0020",
+      "physical_station_id": "run02/S0020",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_135232",
+      "session": "run02",
+      "station_id": "S0021",
+      "physical_station_id": "run02/S0021",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_135259",
+      "session": "run02",
+      "station_id": "S0022",
+      "physical_station_id": "run02/S0022",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_135323",
+      "session": "run02",
+      "station_id": "S0023",
+      "physical_station_id": "run02/S0023",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_135346",
+      "session": "run02",
+      "station_id": "S0024",
+      "physical_station_id": "run02/S0024",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_135411",
+      "session": "run02",
+      "station_id": "S0025",
+      "physical_station_id": "run02/S0025",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_135433",
+      "session": "run02",
+      "station_id": "S0026",
+      "physical_station_id": "run02/S0026",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_135459",
+      "session": "run02",
+      "station_id": "S0027",
+      "physical_station_id": "run02/S0027",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_135521",
+      "session": "run02",
+      "station_id": "S0028",
+      "physical_station_id": "run02/S0028",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_135542",
+      "session": "run02",
+      "station_id": "S0029",
+      "physical_station_id": "run02/S0029",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_135605",
+      "session": "run02",
+      "station_id": "S0030",
+      "physical_station_id": "run02/S0030",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_135829",
+      "session": "run02",
+      "station_id": "S0031",
+      "physical_station_id": "run02/S0031",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_135853",
+      "session": "run02",
+      "station_id": "S0032",
+      "physical_station_id": "run02/S0032",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_135916",
+      "session": "run02",
+      "station_id": "S0033",
+      "physical_station_id": "run02/S0033",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_135942",
+      "session": "run02",
+      "station_id": "S0034",
+      "physical_station_id": "run02/S0034",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140003",
+      "session": "run02",
+      "station_id": "S0035",
+      "physical_station_id": "run02/S0035",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140023",
+      "session": "run02",
+      "station_id": "S0036",
+      "physical_station_id": "run02/S0036",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140046",
+      "session": "run02",
+      "station_id": "S0037",
+      "physical_station_id": "run02/S0037",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140122",
+      "session": "run02",
+      "station_id": "S0038",
+      "physical_station_id": "run02/S0038",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140152",
+      "session": "run02",
+      "station_id": "S0039",
+      "physical_station_id": "run02/S0039",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140214",
+      "session": "run02",
+      "station_id": "S0040",
+      "physical_station_id": "run02/S0040",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140246",
+      "session": "run02",
+      "station_id": "S0041",
+      "physical_station_id": "run02/S0041",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140310",
+      "session": "run02",
+      "station_id": "S0042",
+      "physical_station_id": "run02/S0042",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140335",
+      "session": "run02",
+      "station_id": "S0043",
+      "physical_station_id": "run02/S0043",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140356",
+      "session": "run02",
+      "station_id": "S0044",
+      "physical_station_id": "run02/S0044",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140419",
+      "session": "run02",
+      "station_id": "S0045",
+      "physical_station_id": "run02/S0045",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140444",
+      "session": "run02",
+      "station_id": "S0046",
+      "physical_station_id": "run02/S0046",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140515",
+      "session": "run02",
+      "station_id": "S0047",
+      "physical_station_id": "run02/S0047",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140539",
+      "session": "run02",
+      "station_id": "S0048",
+      "physical_station_id": "run02/S0048",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140614",
+      "session": "run02",
+      "station_id": "S0049",
+      "physical_station_id": "run02/S0049",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140641",
+      "session": "run02",
+      "station_id": "S0050",
+      "physical_station_id": "run02/S0050",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140736",
+      "session": "run02",
+      "station_id": "S0051",
+      "physical_station_id": "run02/S0051",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140805",
+      "session": "run02",
+      "station_id": "S0052",
+      "physical_station_id": "run02/S0052",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140830",
+      "session": "run02",
+      "station_id": "S0053",
+      "physical_station_id": "run02/S0053",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140855",
+      "session": "run02",
+      "station_id": "S0054",
+      "physical_station_id": "run02/S0054",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140923",
+      "session": "run02",
+      "station_id": "S0055",
+      "physical_station_id": "run02/S0055",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_140954",
+      "session": "run02",
+      "station_id": "S0056",
+      "physical_station_id": "run02/S0056",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_141026",
+      "session": "run02",
+      "station_id": "S0057",
+      "physical_station_id": "run02/S0057",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_141051",
+      "session": "run02",
+      "station_id": "S0058",
+      "physical_station_id": "run02/S0058",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_141124",
+      "session": "run02",
+      "station_id": "S0059",
+      "physical_station_id": "run02/S0059",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_141153",
+      "session": "run02",
+      "station_id": "S0060",
+      "physical_station_id": "run02/S0060",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_141217",
+      "session": "run02",
+      "station_id": "S0061",
+      "physical_station_id": "run02/S0061",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_141243",
+      "session": "run02",
+      "station_id": "S0062",
+      "physical_station_id": "run02/S0062",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_141311",
+      "session": "run02",
+      "station_id": "S0063",
+      "physical_station_id": "run02/S0063",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_141352",
+      "session": "run02",
+      "station_id": "S0064",
+      "physical_station_id": "run02/S0064",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_141418",
+      "session": "run02",
+      "station_id": "S0065",
+      "physical_station_id": "run02/S0065",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_141442",
+      "session": "run02",
+      "station_id": "S0066",
+      "physical_station_id": "run02/S0066",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_141507",
+      "session": "run02",
+      "station_id": "S0067",
+      "physical_station_id": "run02/S0067",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_141532",
+      "session": "run02",
+      "station_id": "S0068",
+      "physical_station_id": "run02/S0068",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_141557",
+      "session": "run02",
+      "station_id": "S0069",
+      "physical_station_id": "run02/S0069",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_141623",
+      "session": "run02",
+      "station_id": "S0070",
+      "physical_station_id": "run02/S0070",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_141715",
+      "session": "run02",
+      "station_id": "S0071",
+      "physical_station_id": "run02/S0071",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_141755",
+      "session": "run02",
+      "station_id": "S0072",
+      "physical_station_id": "run02/S0072",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_141831",
+      "session": "run02",
+      "station_id": "S0073",
+      "physical_station_id": "run02/S0073",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_141900",
+      "session": "run02",
+      "station_id": "S0074",
+      "physical_station_id": "run02/S0074",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_141927",
+      "session": "run02",
+      "station_id": "S0075",
+      "physical_station_id": "run02/S0075",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_142024",
+      "session": "run02",
+      "station_id": "S0076",
+      "physical_station_id": "run02/S0076",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_142048",
+      "session": "run02",
+      "station_id": "S0077",
+      "physical_station_id": "run02/S0077",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_142112",
+      "session": "run02",
+      "station_id": "S0078",
+      "physical_station_id": "run02/S0078",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_142134",
+      "session": "run02",
+      "station_id": "S0079",
+      "physical_station_id": "run02/S0079",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_142204",
+      "session": "run02",
+      "station_id": "S0080",
+      "physical_station_id": "run02/S0080",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_142232",
+      "session": "run02",
+      "station_id": "S0081",
+      "physical_station_id": "run02/S0081",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_142256",
+      "session": "run02",
+      "station_id": "S0082",
+      "physical_station_id": "run02/S0082",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_142321",
+      "session": "run02",
+      "station_id": "S0083",
+      "physical_station_id": "run02/S0083",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_142346",
+      "session": "run02",
+      "station_id": "S0084",
+      "physical_station_id": "run02/S0084",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_142412",
+      "session": "run02",
+      "station_id": "S0085",
+      "physical_station_id": "run02/S0085",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_142549",
+      "session": "run02",
+      "station_id": "S0086",
+      "physical_station_id": "run02/S0086",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_142615",
+      "session": "run02",
+      "station_id": "S0087",
+      "physical_station_id": "run02/S0087",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_142640",
+      "session": "run02",
+      "station_id": "S0088",
+      "physical_station_id": "run02/S0088",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_142704",
+      "session": "run02",
+      "station_id": "S0089",
+      "physical_station_id": "run02/S0089",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_142733",
+      "session": "run02",
+      "station_id": "S0090",
+      "physical_station_id": "run02/S0090",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_142758",
+      "session": "run02",
+      "station_id": "S0091",
+      "physical_station_id": "run02/S0091",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_142821",
+      "session": "run02",
+      "station_id": "S0092",
+      "physical_station_id": "run02/S0092",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_142849",
+      "session": "run02",
+      "station_id": "S0093",
+      "physical_station_id": "run02/S0093",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_142917",
+      "session": "run02",
+      "station_id": "S0094",
+      "physical_station_id": "run02/S0094",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_142942",
+      "session": "run02",
+      "station_id": "S0095",
+      "physical_station_id": "run02/S0095",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_143003",
+      "session": "run02",
+      "station_id": "S0096",
+      "physical_station_id": "run02/S0096",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_143031",
+      "session": "run02",
+      "station_id": "S0097",
+      "physical_station_id": "run02/S0097",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_143056",
+      "session": "run02",
+      "station_id": "S0098",
+      "physical_station_id": "run02/S0098",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_143201",
+      "session": "run02",
+      "station_id": "S0099",
+      "physical_station_id": "run02/S0099",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_143228",
+      "session": "run02",
+      "station_id": "S0100",
+      "physical_station_id": "run02/S0100",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_143250",
+      "session": "run02",
+      "station_id": "S0101",
+      "physical_station_id": "run02/S0101",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_143311",
+      "session": "run02",
+      "station_id": "S0102",
+      "physical_station_id": "run02/S0102",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_143345",
+      "session": "run02",
+      "station_id": "S0103",
+      "physical_station_id": "run02/S0103",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_143406",
+      "session": "run02",
+      "station_id": "S0104",
+      "physical_station_id": "run02/S0104",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_143444",
+      "session": "run02",
+      "station_id": "S0105",
+      "physical_station_id": "run02/S0105",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_143507",
+      "session": "run02",
+      "station_id": "S0106",
+      "physical_station_id": "run02/S0106",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_143530",
+      "session": "run02",
+      "station_id": "S0107",
+      "physical_station_id": "run02/S0107",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_143554",
+      "session": "run02",
+      "station_id": "S0108",
+      "physical_station_id": "run02/S0108",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_143619",
+      "session": "run02",
+      "station_id": "S0109",
+      "physical_station_id": "run02/S0109",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_143641",
+      "session": "run02",
+      "station_id": "S0110",
+      "physical_station_id": "run02/S0110",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_143702",
+      "session": "run02",
+      "station_id": "S0111",
+      "physical_station_id": "run02/S0111",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_143726",
+      "session": "run02",
+      "station_id": "S0112",
+      "physical_station_id": "run02/S0112",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_143807",
+      "session": "run02",
+      "station_id": "S0113",
+      "physical_station_id": "run02/S0113",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_143831",
+      "session": "run02",
+      "station_id": "S0114",
+      "physical_station_id": "run02/S0114",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_143904",
+      "session": "run02",
+      "station_id": "S0115",
+      "physical_station_id": "run02/S0115",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_143931",
+      "session": "run02",
+      "station_id": "S0116",
+      "physical_station_id": "run02/S0116",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_144040",
+      "session": "run02",
+      "station_id": "S0117",
+      "physical_station_id": "run02/S0117",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_144105",
+      "session": "run02",
+      "station_id": "S0118",
+      "physical_station_id": "run02/S0118",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_144131",
+      "session": "run02",
+      "station_id": "S0119",
+      "physical_station_id": "run02/S0119",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_144157",
+      "session": "run02",
+      "station_id": "S0120",
+      "physical_station_id": "run02/S0120",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_144222",
+      "session": "run02",
+      "station_id": "S0121",
+      "physical_station_id": "run02/S0121",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_144247",
+      "session": "run02",
+      "station_id": "S0122",
+      "physical_station_id": "run02/S0122",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_144406",
+      "session": "run02",
+      "station_id": "S0123",
+      "physical_station_id": "run02/S0123",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_144429",
+      "session": "run02",
+      "station_id": "S0124",
+      "physical_station_id": "run02/S0124",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_144459",
+      "session": "run02",
+      "station_id": "S0125",
+      "physical_station_id": "run02/S0125",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_144525",
+      "session": "run02",
+      "station_id": "S0126",
+      "physical_station_id": "run02/S0126",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_144600",
+      "session": "run02",
+      "station_id": "S0127",
+      "physical_station_id": "run02/S0127",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_145238",
+      "session": "run02",
+      "station_id": "S0128",
+      "physical_station_id": "run02/S0128",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_145313",
+      "session": "run02",
+      "station_id": "S0129",
+      "physical_station_id": "run02/S0129",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_145353",
+      "session": "run02",
+      "station_id": "S0130",
+      "physical_station_id": "run02/S0130",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_145531",
+      "session": "run02",
+      "station_id": "S0131",
+      "physical_station_id": "run02/S0131",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_145601",
+      "session": "run02",
+      "station_id": "S0132",
+      "physical_station_id": "run02/S0132",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_145629",
+      "session": "run02",
+      "station_id": "S0133",
+      "physical_station_id": "run02/S0133",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_145731",
+      "session": "run02",
+      "station_id": "S0134",
+      "physical_station_id": "run02/S0134",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_145813",
+      "session": "run02",
+      "station_id": "S0135",
+      "physical_station_id": "run02/S0135",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_145903",
+      "session": "run02",
+      "station_id": "S0136",
+      "physical_station_id": "run02/S0136",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_150000",
+      "session": "run02",
+      "station_id": "S0137",
+      "physical_station_id": "run02/S0137",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_150028",
+      "session": "run02",
+      "station_id": "S0138",
+      "physical_station_id": "run02/S0138",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_150111",
+      "session": "run02",
+      "station_id": "S0139",
+      "physical_station_id": "run02/S0139",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_150136",
+      "session": "run02",
+      "station_id": "S0140",
+      "physical_station_id": "run02/S0140",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_150203",
+      "session": "run02",
+      "station_id": "S0141",
+      "physical_station_id": "run02/S0141",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_150234",
+      "session": "run02",
+      "station_id": "S0142",
+      "physical_station_id": "run02/S0142",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_150332",
+      "session": "run02",
+      "station_id": "S0143",
+      "physical_station_id": "run02/S0143",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_150412",
+      "session": "run02",
+      "station_id": "S0144",
+      "physical_station_id": "run02/S0144",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_150544",
+      "session": "run02",
+      "station_id": "S0145",
+      "physical_station_id": "run02/S0145",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_151247",
+      "session": "run02",
+      "station_id": "S0146",
+      "physical_station_id": "run02/S0146",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_151309",
+      "session": "run02",
+      "station_id": "S0147",
+      "physical_station_id": "run02/S0147",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_151336",
+      "session": "run02",
+      "station_id": "S0148",
+      "physical_station_id": "run02/S0148",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_151436",
+      "session": "run02",
+      "station_id": "S0149",
+      "physical_station_id": "run02/S0149",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_151501",
+      "session": "run02",
+      "station_id": "S0150",
+      "physical_station_id": "run02/S0150",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_151521",
+      "session": "run02",
+      "station_id": "S0151",
+      "physical_station_id": "run02/S0151",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_151554",
+      "session": "run02",
+      "station_id": "S0152",
+      "physical_station_id": "run02/S0152",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_151620",
+      "session": "run02",
+      "station_id": "S0153",
+      "physical_station_id": "run02/S0153",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_151642",
+      "session": "run02",
+      "station_id": "S0154",
+      "physical_station_id": "run02/S0154",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_151715",
+      "session": "run02",
+      "station_id": "S0155",
+      "physical_station_id": "run02/S0155",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_151743",
+      "session": "run02",
+      "station_id": "S0156",
+      "physical_station_id": "run02/S0156",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_151820",
+      "session": "run02",
+      "station_id": "S0157",
+      "physical_station_id": "run02/S0157",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_151844",
+      "session": "run02",
+      "station_id": "S0158",
+      "physical_station_id": "run02/S0158",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_151934",
+      "session": "run02",
+      "station_id": "S0159",
+      "physical_station_id": "run02/S0159",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run02/S000_20261117_153005",
+      "session": "run02",
+      "station_id": "S0160",
+      "physical_station_id": "run02/S0160",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_153232",
+      "session": "run03",
+      "station_id": "S0000",
+      "physical_station_id": "run03/S0000",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_153302",
+      "session": "run03",
+      "station_id": "S0001",
+      "physical_station_id": "run03/S0001",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_153330",
+      "session": "run03",
+      "station_id": "S0002",
+      "physical_station_id": "run03/S0002",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_153357",
+      "session": "run03",
+      "station_id": "S0003",
+      "physical_station_id": "run03/S0003",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_153457",
+      "session": "run03",
+      "station_id": "S0004",
+      "physical_station_id": "run03/S0004",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_153519",
+      "session": "run03",
+      "station_id": "S0005",
+      "physical_station_id": "run03/S0005",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_153540",
+      "session": "run03",
+      "station_id": "S0006",
+      "physical_station_id": "run03/S0006",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_153648",
+      "session": "run03",
+      "station_id": "S0007",
+      "physical_station_id": "run03/S0007",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_153716",
+      "session": "run03",
+      "station_id": "S0008",
+      "physical_station_id": "run03/S0008",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_153811",
+      "session": "run03",
+      "station_id": "S0009",
+      "physical_station_id": "run03/S0009",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_153853",
+      "session": "run03",
+      "station_id": "S0010",
+      "physical_station_id": "run03/S0010",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_153958",
+      "session": "run03",
+      "station_id": "S0011",
+      "physical_station_id": "run03/S0011",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_154024",
+      "session": "run03",
+      "station_id": "S0012",
+      "physical_station_id": "run03/S0012",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_154048",
+      "session": "run03",
+      "station_id": "S0013",
+      "physical_station_id": "run03/S0013",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_154147",
+      "session": "run03",
+      "station_id": "S0014",
+      "physical_station_id": "run03/S0014",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_154214",
+      "session": "run03",
+      "station_id": "S0015",
+      "physical_station_id": "run03/S0015",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_154235",
+      "session": "run03",
+      "station_id": "S0016",
+      "physical_station_id": "run03/S0016",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_154301",
+      "session": "run03",
+      "station_id": "S0017",
+      "physical_station_id": "run03/S0017",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_154355",
+      "session": "run03",
+      "station_id": "S0018",
+      "physical_station_id": "run03/S0018",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_154430",
+      "session": "run03",
+      "station_id": "S0019",
+      "physical_station_id": "run03/S0019",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_154453",
+      "session": "run03",
+      "station_id": "S0020",
+      "physical_station_id": "run03/S0020",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_154602",
+      "session": "run03",
+      "station_id": "S0021",
+      "physical_station_id": "run03/S0021",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_154627",
+      "session": "run03",
+      "station_id": "S0022",
+      "physical_station_id": "run03/S0022",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_154652",
+      "session": "run03",
+      "station_id": "S0023",
+      "physical_station_id": "run03/S0023",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_154716",
+      "session": "run03",
+      "station_id": "S0024",
+      "physical_station_id": "run03/S0024",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_154742",
+      "session": "run03",
+      "station_id": "S0025",
+      "physical_station_id": "run03/S0025",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_154851",
+      "session": "run03",
+      "station_id": "S0026",
+      "physical_station_id": "run03/S0026",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_154934",
+      "session": "run03",
+      "station_id": "S0027",
+      "physical_station_id": "run03/S0027",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_155007",
+      "session": "run03",
+      "station_id": "S0028",
+      "physical_station_id": "run03/S0028",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_155027",
+      "session": "run03",
+      "station_id": "S0029",
+      "physical_station_id": "run03/S0029",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_155052",
+      "session": "run03",
+      "station_id": "S0030",
+      "physical_station_id": "run03/S0030",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_155113",
+      "session": "run03",
+      "station_id": "S0031",
+      "physical_station_id": "run03/S0031",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_155135",
+      "session": "run03",
+      "station_id": "S0032",
+      "physical_station_id": "run03/S0032",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_155157",
+      "session": "run03",
+      "station_id": "S0033",
+      "physical_station_id": "run03/S0033",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_155219",
+      "session": "run03",
+      "station_id": "S0034",
+      "physical_station_id": "run03/S0034",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_155239",
+      "session": "run03",
+      "station_id": "S0035",
+      "physical_station_id": "run03/S0035",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_155339",
+      "session": "run03",
+      "station_id": "S0036",
+      "physical_station_id": "run03/S0036",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_155406",
+      "session": "run03",
+      "station_id": "S0037",
+      "physical_station_id": "run03/S0037",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_155447",
+      "session": "run03",
+      "station_id": "S0038",
+      "physical_station_id": "run03/S0038",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_155517",
+      "session": "run03",
+      "station_id": "S0039",
+      "physical_station_id": "run03/S0039",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_155602",
+      "session": "run03",
+      "station_id": "S0040",
+      "physical_station_id": "run03/S0040",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_155701",
+      "session": "run03",
+      "station_id": "S0041",
+      "physical_station_id": "run03/S0041",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_155724",
+      "session": "run03",
+      "station_id": "S0042",
+      "physical_station_id": "run03/S0042",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_155801",
+      "session": "run03",
+      "station_id": "S0043",
+      "physical_station_id": "run03/S0043",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_155909",
+      "session": "run03",
+      "station_id": "S0044",
+      "physical_station_id": "run03/S0044",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_155949",
+      "session": "run03",
+      "station_id": "S0045",
+      "physical_station_id": "run03/S0045",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_160013",
+      "session": "run03",
+      "station_id": "S0046",
+      "physical_station_id": "run03/S0046",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_160107",
+      "session": "run03",
+      "station_id": "S0047",
+      "physical_station_id": "run03/S0047",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_160129",
+      "session": "run03",
+      "station_id": "S0048",
+      "physical_station_id": "run03/S0048",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_160237",
+      "session": "run03",
+      "station_id": "S0049",
+      "physical_station_id": "run03/S0049",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_160319",
+      "session": "run03",
+      "station_id": "S0050",
+      "physical_station_id": "run03/S0050",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_160446",
+      "session": "run03",
+      "station_id": "S0051",
+      "physical_station_id": "run03/S0051",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_160509",
+      "session": "run03",
+      "station_id": "S0052",
+      "physical_station_id": "run03/S0052",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_160533",
+      "session": "run03",
+      "station_id": "S0053",
+      "physical_station_id": "run03/S0053",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_160553",
+      "session": "run03",
+      "station_id": "S0054",
+      "physical_station_id": "run03/S0054",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_160620",
+      "session": "run03",
+      "station_id": "S0055",
+      "physical_station_id": "run03/S0055",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_160640",
+      "session": "run03",
+      "station_id": "S0056",
+      "physical_station_id": "run03/S0056",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_160704",
+      "session": "run03",
+      "station_id": "S0057",
+      "physical_station_id": "run03/S0057",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_160730",
+      "session": "run03",
+      "station_id": "S0058",
+      "physical_station_id": "run03/S0058",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_160757",
+      "session": "run03",
+      "station_id": "S0059",
+      "physical_station_id": "run03/S0059",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_160822",
+      "session": "run03",
+      "station_id": "S0060",
+      "physical_station_id": "run03/S0060",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_160845",
+      "session": "run03",
+      "station_id": "S0061",
+      "physical_station_id": "run03/S0061",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_160908",
+      "session": "run03",
+      "station_id": "S0062",
+      "physical_station_id": "run03/S0062",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_160934",
+      "session": "run03",
+      "station_id": "S0063",
+      "physical_station_id": "run03/S0063",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_160956",
+      "session": "run03",
+      "station_id": "S0064",
+      "physical_station_id": "run03/S0064",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_161020",
+      "session": "run03",
+      "station_id": "S0065",
+      "physical_station_id": "run03/S0065",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_161042",
+      "session": "run03",
+      "station_id": "S0066",
+      "physical_station_id": "run03/S0066",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_161103",
+      "session": "run03",
+      "station_id": "S0067",
+      "physical_station_id": "run03/S0067",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_161134",
+      "session": "run03",
+      "station_id": "S0068",
+      "physical_station_id": "run03/S0068",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_161203",
+      "session": "run03",
+      "station_id": "S0069",
+      "physical_station_id": "run03/S0069",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_161240",
+      "session": "run03",
+      "station_id": "S0070",
+      "physical_station_id": "run03/S0070",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_161314",
+      "session": "run03",
+      "station_id": "S0071",
+      "physical_station_id": "run03/S0071",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_161341",
+      "session": "run03",
+      "station_id": "S0072",
+      "physical_station_id": "run03/S0072",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_161420",
+      "session": "run03",
+      "station_id": "S0073",
+      "physical_station_id": "run03/S0073",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_161506",
+      "session": "run03",
+      "station_id": "S0074",
+      "physical_station_id": "run03/S0074",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_161533",
+      "session": "run03",
+      "station_id": "S0075",
+      "physical_station_id": "run03/S0075",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_161609",
+      "session": "run03",
+      "station_id": "S0076",
+      "physical_station_id": "run03/S0076",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_161647",
+      "session": "run03",
+      "station_id": "S0077",
+      "physical_station_id": "run03/S0077",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_161741",
+      "session": "run03",
+      "station_id": "S0078",
+      "physical_station_id": "run03/S0078",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_161815",
+      "session": "run03",
+      "station_id": "S0079",
+      "physical_station_id": "run03/S0079",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_161844",
+      "session": "run03",
+      "station_id": "S0080",
+      "physical_station_id": "run03/S0080",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_161906",
+      "session": "run03",
+      "station_id": "S0081",
+      "physical_station_id": "run03/S0081",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_161944",
+      "session": "run03",
+      "station_id": "S0082",
+      "physical_station_id": "run03/S0082",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_162015",
+      "session": "run03",
+      "station_id": "S0083",
+      "physical_station_id": "run03/S0083",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_162043",
+      "session": "run03",
+      "station_id": "S0084",
+      "physical_station_id": "run03/S0084",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_162124",
+      "session": "run03",
+      "station_id": "S0085",
+      "physical_station_id": "run03/S0085",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_162147",
+      "session": "run03",
+      "station_id": "S0086",
+      "physical_station_id": "run03/S0086",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_162212",
+      "session": "run03",
+      "station_id": "S0087",
+      "physical_station_id": "run03/S0087",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_162238",
+      "session": "run03",
+      "station_id": "S0088",
+      "physical_station_id": "run03/S0088",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_162303",
+      "session": "run03",
+      "station_id": "S0089",
+      "physical_station_id": "run03/S0089",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_162331",
+      "session": "run03",
+      "station_id": "S0090",
+      "physical_station_id": "run03/S0090",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_162352",
+      "session": "run03",
+      "station_id": "S0091",
+      "physical_station_id": "run03/S0091",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_162413",
+      "session": "run03",
+      "station_id": "S0092",
+      "physical_station_id": "run03/S0092",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_162449",
+      "session": "run03",
+      "station_id": "S0093",
+      "physical_station_id": "run03/S0093",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_162534",
+      "session": "run03",
+      "station_id": "S0094",
+      "physical_station_id": "run03/S0094",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_163158",
+      "session": "run03",
+      "station_id": "S0095",
+      "physical_station_id": "run03/S0095",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_163236",
+      "session": "run03",
+      "station_id": "S0096",
+      "physical_station_id": "run03/S0096",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_163331",
+      "session": "run03",
+      "station_id": "S0097",
+      "physical_station_id": "run03/S0097",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_163403",
+      "session": "run03",
+      "station_id": "S0098",
+      "physical_station_id": "run03/S0098",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_163440",
+      "session": "run03",
+      "station_id": "S0099",
+      "physical_station_id": "run03/S0099",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_163504",
+      "session": "run03",
+      "station_id": "S0100",
+      "physical_station_id": "run03/S0100",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_163529",
+      "session": "run03",
+      "station_id": "S0101",
+      "physical_station_id": "run03/S0101",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_163601",
+      "session": "run03",
+      "station_id": "S0102",
+      "physical_station_id": "run03/S0102",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_163628",
+      "session": "run03",
+      "station_id": "S0103",
+      "physical_station_id": "run03/S0103",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_163700",
+      "session": "run03",
+      "station_id": "S0104",
+      "physical_station_id": "run03/S0104",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_163757",
+      "session": "run03",
+      "station_id": "S0105",
+      "physical_station_id": "run03/S0105",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_163824",
+      "session": "run03",
+      "station_id": "S0106",
+      "physical_station_id": "run03/S0106",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_164052",
+      "session": "run03",
+      "station_id": "S0107",
+      "physical_station_id": "run03/S0107",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_164147",
+      "session": "run03",
+      "station_id": "S0108",
+      "physical_station_id": "run03/S0108",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_164216",
+      "session": "run03",
+      "station_id": "S0109",
+      "physical_station_id": "run03/S0109",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_164243",
+      "session": "run03",
+      "station_id": "S0110",
+      "physical_station_id": "run03/S0110",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_164312",
+      "session": "run03",
+      "station_id": "S0111",
+      "physical_station_id": "run03/S0111",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_164339",
+      "session": "run03",
+      "station_id": "S0112",
+      "physical_station_id": "run03/S0112",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_164401",
+      "session": "run03",
+      "station_id": "S0113",
+      "physical_station_id": "run03/S0113",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_164433",
+      "session": "run03",
+      "station_id": "S0114",
+      "physical_station_id": "run03/S0114",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_164505",
+      "session": "run03",
+      "station_id": "S0115",
+      "physical_station_id": "run03/S0115",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_164534",
+      "session": "run03",
+      "station_id": "S0116",
+      "physical_station_id": "run03/S0116",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_164603",
+      "session": "run03",
+      "station_id": "S0117",
+      "physical_station_id": "run03/S0117",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_164639",
+      "session": "run03",
+      "station_id": "S0118",
+      "physical_station_id": "run03/S0118",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_164704",
+      "session": "run03",
+      "station_id": "S0119",
+      "physical_station_id": "run03/S0119",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_164738",
+      "session": "run03",
+      "station_id": "S0120",
+      "physical_station_id": "run03/S0120",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_164844",
+      "session": "run03",
+      "station_id": "S0121",
+      "physical_station_id": "run03/S0121",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_164906",
+      "session": "run03",
+      "station_id": "S0122",
+      "physical_station_id": "run03/S0122",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_164932",
+      "session": "run03",
+      "station_id": "S0123",
+      "physical_station_id": "run03/S0123",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_165005",
+      "session": "run03",
+      "station_id": "S0124",
+      "physical_station_id": "run03/S0124",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_165035",
+      "session": "run03",
+      "station_id": "S0125",
+      "physical_station_id": "run03/S0125",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_165218",
+      "session": "run03",
+      "station_id": "S0126",
+      "physical_station_id": "run03/S0126",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_165239",
+      "session": "run03",
+      "station_id": "S0127",
+      "physical_station_id": "run03/S0127",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_165320",
+      "session": "run03",
+      "station_id": "S0128",
+      "physical_station_id": "run03/S0128",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_165358",
+      "session": "run03",
+      "station_id": "S0129",
+      "physical_station_id": "run03/S0129",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_165442",
+      "session": "run03",
+      "station_id": "S0130",
+      "physical_station_id": "run03/S0130",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_165512",
+      "session": "run03",
+      "station_id": "S0131",
+      "physical_station_id": "run03/S0131",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_165545",
+      "session": "run03",
+      "station_id": "S0132",
+      "physical_station_id": "run03/S0132",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_165614",
+      "session": "run03",
+      "station_id": "S0133",
+      "physical_station_id": "run03/S0133",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_165646",
+      "session": "run03",
+      "station_id": "S0134",
+      "physical_station_id": "run03/S0134",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_165716",
+      "session": "run03",
+      "station_id": "S0135",
+      "physical_station_id": "run03/S0135",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_165746",
+      "session": "run03",
+      "station_id": "S0136",
+      "physical_station_id": "run03/S0136",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_165838",
+      "session": "run03",
+      "station_id": "S0137",
+      "physical_station_id": "run03/S0137",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03/S000_20261117_165955",
+      "session": "run03",
+      "station_id": "S0138",
+      "physical_station_id": "run03/S0138",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_154559",
+      "session": "run03_01",
+      "station_id": "S0000",
+      "physical_station_id": "run03_01/S0000",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_154653",
+      "session": "run03_01",
+      "station_id": "S0001",
+      "physical_station_id": "run03_01/S0001",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_154739",
+      "session": "run03_01",
+      "station_id": "S0002",
+      "physical_station_id": "run03_01/S0002",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_154808",
+      "session": "run03_01",
+      "station_id": "S0003",
+      "physical_station_id": "run03_01/S0003",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_154836",
+      "session": "run03_01",
+      "station_id": "S0004",
+      "physical_station_id": "run03_01/S0004",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_154901",
+      "session": "run03_01",
+      "station_id": "S0005",
+      "physical_station_id": "run03_01/S0005",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_154928",
+      "session": "run03_01",
+      "station_id": "S0006",
+      "physical_station_id": "run03_01/S0006",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_154958",
+      "session": "run03_01",
+      "station_id": "S0007",
+      "physical_station_id": "run03_01/S0007",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_155025",
+      "session": "run03_01",
+      "station_id": "S0008",
+      "physical_station_id": "run03_01/S0008",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_155053",
+      "session": "run03_01",
+      "station_id": "S0009",
+      "physical_station_id": "run03_01/S0009",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_155146",
+      "session": "run03_01",
+      "station_id": "S0010",
+      "physical_station_id": "run03_01/S0010",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_155226",
+      "session": "run03_01",
+      "station_id": "S0011",
+      "physical_station_id": "run03_01/S0011",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_155256",
+      "session": "run03_01",
+      "station_id": "S0012",
+      "physical_station_id": "run03_01/S0012",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_155341",
+      "session": "run03_01",
+      "station_id": "S0013",
+      "physical_station_id": "run03_01/S0013",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_155409",
+      "session": "run03_01",
+      "station_id": "S0014",
+      "physical_station_id": "run03_01/S0014",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_155432",
+      "session": "run03_01",
+      "station_id": "S0015",
+      "physical_station_id": "run03_01/S0015",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_155553",
+      "session": "run03_01",
+      "station_id": "S0016",
+      "physical_station_id": "run03_01/S0016",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_155619",
+      "session": "run03_01",
+      "station_id": "S0017",
+      "physical_station_id": "run03_01/S0017",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_155643",
+      "session": "run03_01",
+      "station_id": "S0018",
+      "physical_station_id": "run03_01/S0018",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_155706",
+      "session": "run03_01",
+      "station_id": "S0019",
+      "physical_station_id": "run03_01/S0019",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_155732",
+      "session": "run03_01",
+      "station_id": "S0020",
+      "physical_station_id": "run03_01/S0020",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_155810",
+      "session": "run03_01",
+      "station_id": "S0021",
+      "physical_station_id": "run03_01/S0021",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_155835",
+      "session": "run03_01",
+      "station_id": "S0022",
+      "physical_station_id": "run03_01/S0022",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_155904",
+      "session": "run03_01",
+      "station_id": "S0023",
+      "physical_station_id": "run03_01/S0023",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_155925",
+      "session": "run03_01",
+      "station_id": "S0024",
+      "physical_station_id": "run03_01/S0024",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_155948",
+      "session": "run03_01",
+      "station_id": "S0025",
+      "physical_station_id": "run03_01/S0025",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_160011",
+      "session": "run03_01",
+      "station_id": "S0026",
+      "physical_station_id": "run03_01/S0026",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_160033",
+      "session": "run03_01",
+      "station_id": "S0027",
+      "physical_station_id": "run03_01/S0027",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_160108",
+      "session": "run03_01",
+      "station_id": "S0028",
+      "physical_station_id": "run03_01/S0028",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_160134",
+      "session": "run03_01",
+      "station_id": "S0029",
+      "physical_station_id": "run03_01/S0029",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_160211",
+      "session": "run03_01",
+      "station_id": "S0030",
+      "physical_station_id": "run03_01/S0030",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_160247",
+      "session": "run03_01",
+      "station_id": "S0031",
+      "physical_station_id": "run03_01/S0031",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_160348",
+      "session": "run03_01",
+      "station_id": "S0032",
+      "physical_station_id": "run03_01/S0032",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_160411",
+      "session": "run03_01",
+      "station_id": "S0033",
+      "physical_station_id": "run03_01/S0033",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_160440",
+      "session": "run03_01",
+      "station_id": "S0034",
+      "physical_station_id": "run03_01/S0034",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_160535",
+      "session": "run03_01",
+      "station_id": "S0035",
+      "physical_station_id": "run03_01/S0035",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_160608",
+      "session": "run03_01",
+      "station_id": "S0036",
+      "physical_station_id": "run03_01/S0036",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_160629",
+      "session": "run03_01",
+      "station_id": "S0037",
+      "physical_station_id": "run03_01/S0037",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_160652",
+      "session": "run03_01",
+      "station_id": "S0038",
+      "physical_station_id": "run03_01/S0038",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_160718",
+      "session": "run03_01",
+      "station_id": "S0039",
+      "physical_station_id": "run03_01/S0039",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_160755",
+      "session": "run03_01",
+      "station_id": "S0040",
+      "physical_station_id": "run03_01/S0040",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_160822",
+      "session": "run03_01",
+      "station_id": "S0041",
+      "physical_station_id": "run03_01/S0041",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_160845",
+      "session": "run03_01",
+      "station_id": "S0042",
+      "physical_station_id": "run03_01/S0042",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_160908",
+      "session": "run03_01",
+      "station_id": "S0043",
+      "physical_station_id": "run03_01/S0043",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_160934",
+      "session": "run03_01",
+      "station_id": "S0044",
+      "physical_station_id": "run03_01/S0044",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_161012",
+      "session": "run03_01",
+      "station_id": "S0045",
+      "physical_station_id": "run03_01/S0045",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_161043",
+      "session": "run03_01",
+      "station_id": "S0046",
+      "physical_station_id": "run03_01/S0046",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_161106",
+      "session": "run03_01",
+      "station_id": "S0047",
+      "physical_station_id": "run03_01/S0047",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_161131",
+      "session": "run03_01",
+      "station_id": "S0048",
+      "physical_station_id": "run03_01/S0048",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_161155",
+      "session": "run03_01",
+      "station_id": "S0049",
+      "physical_station_id": "run03_01/S0049",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_161245",
+      "session": "run03_01",
+      "station_id": "S0050",
+      "physical_station_id": "run03_01/S0050",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_161312",
+      "session": "run03_01",
+      "station_id": "S0051",
+      "physical_station_id": "run03_01/S0051",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_161337",
+      "session": "run03_01",
+      "station_id": "S0052",
+      "physical_station_id": "run03_01/S0052",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_161402",
+      "session": "run03_01",
+      "station_id": "S0053",
+      "physical_station_id": "run03_01/S0053",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_161434",
+      "session": "run03_01",
+      "station_id": "S0054",
+      "physical_station_id": "run03_01/S0054",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_161456",
+      "session": "run03_01",
+      "station_id": "S0055",
+      "physical_station_id": "run03_01/S0055",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_161524",
+      "session": "run03_01",
+      "station_id": "S0056",
+      "physical_station_id": "run03_01/S0056",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_161548",
+      "session": "run03_01",
+      "station_id": "S0057",
+      "physical_station_id": "run03_01/S0057",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_161613",
+      "session": "run03_01",
+      "station_id": "S0058",
+      "physical_station_id": "run03_01/S0058",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_161637",
+      "session": "run03_01",
+      "station_id": "S0059",
+      "physical_station_id": "run03_01/S0059",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_161723",
+      "session": "run03_01",
+      "station_id": "S0060",
+      "physical_station_id": "run03_01/S0060",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_161757",
+      "session": "run03_01",
+      "station_id": "S0061",
+      "physical_station_id": "run03_01/S0061",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_161827",
+      "session": "run03_01",
+      "station_id": "S0062",
+      "physical_station_id": "run03_01/S0062",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_161853",
+      "session": "run03_01",
+      "station_id": "S0063",
+      "physical_station_id": "run03_01/S0063",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_161927",
+      "session": "run03_01",
+      "station_id": "S0064",
+      "physical_station_id": "run03_01/S0064",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_161956",
+      "session": "run03_01",
+      "station_id": "S0065",
+      "physical_station_id": "run03_01/S0065",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_162028",
+      "session": "run03_01",
+      "station_id": "S0066",
+      "physical_station_id": "run03_01/S0066",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_162100",
+      "session": "run03_01",
+      "station_id": "S0067",
+      "physical_station_id": "run03_01/S0067",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_162135",
+      "session": "run03_01",
+      "station_id": "S0068",
+      "physical_station_id": "run03_01/S0068",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_162200",
+      "session": "run03_01",
+      "station_id": "S0069",
+      "physical_station_id": "run03_01/S0069",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_162228",
+      "session": "run03_01",
+      "station_id": "S0070",
+      "physical_station_id": "run03_01/S0070",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_162301",
+      "session": "run03_01",
+      "station_id": "S0071",
+      "physical_station_id": "run03_01/S0071",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_162331",
+      "session": "run03_01",
+      "station_id": "S0072",
+      "physical_station_id": "run03_01/S0072",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_162357",
+      "session": "run03_01",
+      "station_id": "S0073",
+      "physical_station_id": "run03_01/S0073",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_162421",
+      "session": "run03_01",
+      "station_id": "S0074",
+      "physical_station_id": "run03_01/S0074",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_162443",
+      "session": "run03_01",
+      "station_id": "S0075",
+      "physical_station_id": "run03_01/S0075",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_162518",
+      "session": "run03_01",
+      "station_id": "S0076",
+      "physical_station_id": "run03_01/S0076",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_162555",
+      "session": "run03_01",
+      "station_id": "S0077",
+      "physical_station_id": "run03_01/S0077",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_162626",
+      "session": "run03_01",
+      "station_id": "S0078",
+      "physical_station_id": "run03_01/S0078",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_162700",
+      "session": "run03_01",
+      "station_id": "S0079",
+      "physical_station_id": "run03_01/S0079",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_162728",
+      "session": "run03_01",
+      "station_id": "S0080",
+      "physical_station_id": "run03_01/S0080",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_162756",
+      "session": "run03_01",
+      "station_id": "S0081",
+      "physical_station_id": "run03_01/S0081",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_162828",
+      "session": "run03_01",
+      "station_id": "S0082",
+      "physical_station_id": "run03_01/S0082",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_162852",
+      "session": "run03_01",
+      "station_id": "S0083",
+      "physical_station_id": "run03_01/S0083",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_162916",
+      "session": "run03_01",
+      "station_id": "S0084",
+      "physical_station_id": "run03_01/S0084",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_162954",
+      "session": "run03_01",
+      "station_id": "S0085",
+      "physical_station_id": "run03_01/S0085",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_163030",
+      "session": "run03_01",
+      "station_id": "S0086",
+      "physical_station_id": "run03_01/S0086",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_163055",
+      "session": "run03_01",
+      "station_id": "S0087",
+      "physical_station_id": "run03_01/S0087",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_163129",
+      "session": "run03_01",
+      "station_id": "S0088",
+      "physical_station_id": "run03_01/S0088",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_163205",
+      "session": "run03_01",
+      "station_id": "S0089",
+      "physical_station_id": "run03_01/S0089",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_163232",
+      "session": "run03_01",
+      "station_id": "S0090",
+      "physical_station_id": "run03_01/S0090",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_163259",
+      "session": "run03_01",
+      "station_id": "S0091",
+      "physical_station_id": "run03_01/S0091",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_163512",
+      "session": "run03_01",
+      "station_id": "S0092",
+      "physical_station_id": "run03_01/S0092",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_163613",
+      "session": "run03_01",
+      "station_id": "S0093",
+      "physical_station_id": "run03_01/S0093",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_163639",
+      "session": "run03_01",
+      "station_id": "S0094",
+      "physical_station_id": "run03_01/S0094",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_163706",
+      "session": "run03_01",
+      "station_id": "S0095",
+      "physical_station_id": "run03_01/S0095",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_163735",
+      "session": "run03_01",
+      "station_id": "S0096",
+      "physical_station_id": "run03_01/S0096",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_163755",
+      "session": "run03_01",
+      "station_id": "S0097",
+      "physical_station_id": "run03_01/S0097",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_165620",
+      "session": "run03_01",
+      "station_id": "S0098",
+      "physical_station_id": "run03_01/S0098",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_165736",
+      "session": "run03_01",
+      "station_id": "S0099",
+      "physical_station_id": "run03_01/S0099",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_165800",
+      "session": "run03_01",
+      "station_id": "S0100",
+      "physical_station_id": "run03_01/S0100",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_165825",
+      "session": "run03_01",
+      "station_id": "S0101",
+      "physical_station_id": "run03_01/S0101",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_165850",
+      "session": "run03_01",
+      "station_id": "S0102",
+      "physical_station_id": "run03_01/S0102",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_165912",
+      "session": "run03_01",
+      "station_id": "S0103",
+      "physical_station_id": "run03_01/S0103",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_165933",
+      "session": "run03_01",
+      "station_id": "S0104",
+      "physical_station_id": "run03_01/S0104",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_165953",
+      "session": "run03_01",
+      "station_id": "S0105",
+      "physical_station_id": "run03_01/S0105",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_170013",
+      "session": "run03_01",
+      "station_id": "S0106",
+      "physical_station_id": "run03_01/S0106",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_170038",
+      "session": "run03_01",
+      "station_id": "S0107",
+      "physical_station_id": "run03_01/S0107",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_170100",
+      "session": "run03_01",
+      "station_id": "S0108",
+      "physical_station_id": "run03_01/S0108",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_170123",
+      "session": "run03_01",
+      "station_id": "S0109",
+      "physical_station_id": "run03_01/S0109",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_170204",
+      "session": "run03_01",
+      "station_id": "S0110",
+      "physical_station_id": "run03_01/S0110",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_170226",
+      "session": "run03_01",
+      "station_id": "S0111",
+      "physical_station_id": "run03_01/S0111",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_170249",
+      "session": "run03_01",
+      "station_id": "S0112",
+      "physical_station_id": "run03_01/S0112",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_170312",
+      "session": "run03_01",
+      "station_id": "S0113",
+      "physical_station_id": "run03_01/S0113",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_170337",
+      "session": "run03_01",
+      "station_id": "S0114",
+      "physical_station_id": "run03_01/S0114",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_170449",
+      "session": "run03_01",
+      "station_id": "S0115",
+      "physical_station_id": "run03_01/S0115",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_170519",
+      "session": "run03_01",
+      "station_id": "S0116",
+      "physical_station_id": "run03_01/S0116",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_170546",
+      "session": "run03_01",
+      "station_id": "S0117",
+      "physical_station_id": "run03_01/S0117",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_170613",
+      "session": "run03_01",
+      "station_id": "S0118",
+      "physical_station_id": "run03_01/S0118",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_170638",
+      "session": "run03_01",
+      "station_id": "S0119",
+      "physical_station_id": "run03_01/S0119",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_170702",
+      "session": "run03_01",
+      "station_id": "S0120",
+      "physical_station_id": "run03_01/S0120",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_170806",
+      "session": "run03_01",
+      "station_id": "S0121",
+      "physical_station_id": "run03_01/S0121",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_170831",
+      "session": "run03_01",
+      "station_id": "S0122",
+      "physical_station_id": "run03_01/S0122",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_170857",
+      "session": "run03_01",
+      "station_id": "S0123",
+      "physical_station_id": "run03_01/S0123",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_170928",
+      "session": "run03_01",
+      "station_id": "S0124",
+      "physical_station_id": "run03_01/S0124",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_170955",
+      "session": "run03_01",
+      "station_id": "S0125",
+      "physical_station_id": "run03_01/S0125",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_171025",
+      "session": "run03_01",
+      "station_id": "S0126",
+      "physical_station_id": "run03_01/S0126",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_171045",
+      "session": "run03_01",
+      "station_id": "S0127",
+      "physical_station_id": "run03_01/S0127",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_171109",
+      "session": "run03_01",
+      "station_id": "S0128",
+      "physical_station_id": "run03_01/S0128",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_171131",
+      "session": "run03_01",
+      "station_id": "S0129",
+      "physical_station_id": "run03_01/S0129",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_171152",
+      "session": "run03_01",
+      "station_id": "S0130",
+      "physical_station_id": "run03_01/S0130",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_171213",
+      "session": "run03_01",
+      "station_id": "S0131",
+      "physical_station_id": "run03_01/S0131",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_171231",
+      "session": "run03_01",
+      "station_id": "S0132",
+      "physical_station_id": "run03_01/S0132",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_171252",
+      "session": "run03_01",
+      "station_id": "S0133",
+      "physical_station_id": "run03_01/S0133",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_171320",
+      "session": "run03_01",
+      "station_id": "S0134",
+      "physical_station_id": "run03_01/S0134",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_171342",
+      "session": "run03_01",
+      "station_id": "S0135",
+      "physical_station_id": "run03_01/S0135",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_171403",
+      "session": "run03_01",
+      "station_id": "S0136",
+      "physical_station_id": "run03_01/S0136",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_171429",
+      "session": "run03_01",
+      "station_id": "S0137",
+      "physical_station_id": "run03_01/S0137",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_171500",
+      "session": "run03_01",
+      "station_id": "S0138",
+      "physical_station_id": "run03_01/S0138",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_171528",
+      "session": "run03_01",
+      "station_id": "S0139",
+      "physical_station_id": "run03_01/S0139",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_171624",
+      "session": "run03_01",
+      "station_id": "S0140",
+      "physical_station_id": "run03_01/S0140",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_171647",
+      "session": "run03_01",
+      "station_id": "S0141",
+      "physical_station_id": "run03_01/S0141",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_171729",
+      "session": "run03_01",
+      "station_id": "S0142",
+      "physical_station_id": "run03_01/S0142",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_171754",
+      "session": "run03_01",
+      "station_id": "S0143",
+      "physical_station_id": "run03_01/S0143",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_171830",
+      "session": "run03_01",
+      "station_id": "S0144",
+      "physical_station_id": "run03_01/S0144",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_171900",
+      "session": "run03_01",
+      "station_id": "S0145",
+      "physical_station_id": "run03_01/S0145",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_171952",
+      "session": "run03_01",
+      "station_id": "S0146",
+      "physical_station_id": "run03_01/S0146",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_172115",
+      "session": "run03_01",
+      "station_id": "S0147",
+      "physical_station_id": "run03_01/S0147",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_172138",
+      "session": "run03_01",
+      "station_id": "S0148",
+      "physical_station_id": "run03_01/S0148",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_172159",
+      "session": "run03_01",
+      "station_id": "S0149",
+      "physical_station_id": "run03_01/S0149",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_172221",
+      "session": "run03_01",
+      "station_id": "S0150",
+      "physical_station_id": "run03_01/S0150",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_172243",
+      "session": "run03_01",
+      "station_id": "S0151",
+      "physical_station_id": "run03_01/S0151",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_172308",
+      "session": "run03_01",
+      "station_id": "S0152",
+      "physical_station_id": "run03_01/S0152",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_172331",
+      "session": "run03_01",
+      "station_id": "S0153",
+      "physical_station_id": "run03_01/S0153",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_172354",
+      "session": "run03_01",
+      "station_id": "S0154",
+      "physical_station_id": "run03_01/S0154",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_172415",
+      "session": "run03_01",
+      "station_id": "S0155",
+      "physical_station_id": "run03_01/S0155",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_172442",
+      "session": "run03_01",
+      "station_id": "S0156",
+      "physical_station_id": "run03_01/S0156",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_172503",
+      "session": "run03_01",
+      "station_id": "S0157",
+      "physical_station_id": "run03_01/S0157",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_172525",
+      "session": "run03_01",
+      "station_id": "S0158",
+      "physical_station_id": "run03_01/S0158",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_172546",
+      "session": "run03_01",
+      "station_id": "S0159",
+      "physical_station_id": "run03_01/S0159",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_172607",
+      "session": "run03_01",
+      "station_id": "S0160",
+      "physical_station_id": "run03_01/S0160",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_172713",
+      "session": "run03_01",
+      "station_id": "S0161",
+      "physical_station_id": "run03_01/S0161",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_172744",
+      "session": "run03_01",
+      "station_id": "S0162",
+      "physical_station_id": "run03_01/S0162",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_172817",
+      "session": "run03_01",
+      "station_id": "S0163",
+      "physical_station_id": "run03_01/S0163",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_172849",
+      "session": "run03_01",
+      "station_id": "S0164",
+      "physical_station_id": "run03_01/S0164",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_172913",
+      "session": "run03_01",
+      "station_id": "S0165",
+      "physical_station_id": "run03_01/S0165",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_172940",
+      "session": "run03_01",
+      "station_id": "S0166",
+      "physical_station_id": "run03_01/S0166",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_173005",
+      "session": "run03_01",
+      "station_id": "S0167",
+      "physical_station_id": "run03_01/S0167",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_173027",
+      "session": "run03_01",
+      "station_id": "S0168",
+      "physical_station_id": "run03_01/S0168",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_173051",
+      "session": "run03_01",
+      "station_id": "S0169",
+      "physical_station_id": "run03_01/S0169",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_173153",
+      "session": "run03_01",
+      "station_id": "S0170",
+      "physical_station_id": "run03_01/S0170",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_173215",
+      "session": "run03_01",
+      "station_id": "S0171",
+      "physical_station_id": "run03_01/S0171",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_173239",
+      "session": "run03_01",
+      "station_id": "S0172",
+      "physical_station_id": "run03_01/S0172",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_173306",
+      "session": "run03_01",
+      "station_id": "S0173",
+      "physical_station_id": "run03_01/S0173",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_173334",
+      "session": "run03_01",
+      "station_id": "S0174",
+      "physical_station_id": "run03_01/S0174",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_173404",
+      "session": "run03_01",
+      "station_id": "S0175",
+      "physical_station_id": "run03_01/S0175",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_173444",
+      "session": "run03_01",
+      "station_id": "S0176",
+      "physical_station_id": "run03_01/S0176",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_173510",
+      "session": "run03_01",
+      "station_id": "S0177",
+      "physical_station_id": "run03_01/S0177",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_173531",
+      "session": "run03_01",
+      "station_id": "S0178",
+      "physical_station_id": "run03_01/S0178",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_173638",
+      "session": "run03_01",
+      "station_id": "S0179",
+      "physical_station_id": "run03_01/S0179",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_173709",
+      "session": "run03_01",
+      "station_id": "S0180",
+      "physical_station_id": "run03_01/S0180",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_173732",
+      "session": "run03_01",
+      "station_id": "S0181",
+      "physical_station_id": "run03_01/S0181",
+      "lidar_topic": "/rslidar_points"
+    },
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run03_01/S000_20261118_173800",
+      "session": "run03_01",
+      "station_id": "S0182",
+      "physical_station_id": "run03_01/S0182",
+      "lidar_topic": "/rslidar_points"
+    }
+  ],
+  "reference_registration_build": "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_surfacefast_698/build_report.json",
+  "excluded_bags": [
+    {
+      "bag": "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_113912",
+      "session": "run01",
+      "station_id": "S0034",
+      "physical_station_id": "run01/S0034",
+      "lidar_topic": "/rslidar_points"
+    }
+  ],
+  "source_manifests_sha256": {
+    "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/capture_manifest.json": "8d4ccdd3146c2719f25260087ccd069ff41fb01edbb4d811ff59af1e9f48e802",
+    "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/capture_manifest_run03_01.json": "a5af5daae507ed4eed7cfa0622f51d2398666e71876c60aad7ac5e38ccb82e5b"
+  }
+}

@@ -1,0 +1,4503 @@
+{
+  "schema": "work_runs_migration_audit_v1",
+  "created_utc": "2026-11-20T12:26:10.364481+00:00",
+  "scope": {
+    "old_work_runs": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs",
+    "old_fast_retry": "/home/cnne/codex/campus_three_runs_20261117/fast_retry",
+    "formal_clean": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean",
+    "optimization_staging": "/home/cnne/codex/registration_opt_20261120/project",
+    "read_only_sources": true,
+    "full_mapping_or_gpu_started": false
+  },
+  "summary": "存在运行/恢复/监控辅助入口漏接；最终射线、图与融合数值优化已迁。新优化副本正在补逐pair前缀journal，不能宣称已覆盖全部旧控制器或旧checkpoint格式。",
+  "actual_history": [
+    {
+      "path": "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698/build_report.json",
+      "sha256": "5cdd23fbeda44b97e5ea5d885a54a1ff5faaf54f0695741928b17e51df924404",
+      "status": "failed",
+      "stage": "registration",
+      "commands": [
+        [
+          "/usr/bin/python3",
+          "-u",
+          "/home/cnne/codex/campus_four_runs_20261118/controller/registration_checkpoint_launcher.py",
+          "--project",
+          "/home/cnne/codex/campus_four_runs_20261118/graph_source",
+          "--output-dir",
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698/registration",
+          "--initialization",
+          "overlap",
+          "--level-prior-deg",
+          "0",
+          "--require-cross-session-redundancy",
+          "--graph-selection",
+          "joint",
+          "--global-search",
+          "height-yaw",
+          "--visibility-source",
+          "raw-frames",
+          "--ray-consistency",
+          "--no-closed",
+          "--registration-workers",
+          "16",
+          "--cache-size",
+          "80",
+          "--session",
+          "run01=/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698/stations/run01_station_clouds.json",
+          "--session",
+          "run02=/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698/stations/run02_station_clouds.json",
+          "--session",
+          "run03=/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698/stations/run03_station_clouds.json",
+          "--session",
+          "run03_01=/data/HD_Map_Generation_Stop_Go_Results/campus_run03_01_20261118_import/sessions/run03_01/station_clouds.json",
+          "--resume-candidates",
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117_retry01/registration/joint_candidates.json",
+          "--resume-build-report",
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117_retry01/build_report.json",
+          "--resume-build-report-sha256",
+          "9d55691cb7de8e2d34c5a9303c67518f3ff567380694afa1bd6987fbb99f2290",
+          "--resume-failure-report-sha256",
+          "4afcd61a439c13b2a2569d77db300c832c71a104f5ab86a1703966cd5bf32eea",
+          "--resume-component",
+          "run01/S0000",
+          "--resume-append-plan",
+          "/home/cnne/codex/campus_four_runs_20261118/controller/append_plan.json",
+          "--resume-append-plan-sha256",
+          "6f512669331a629d8d7cf3278d08d2ad804c6d477bbdba25ed1042648ad396c5"
+        ]
+      ],
+      "controller": "/home/cnne/codex/campus_four_runs_20261118/controller/controller.py",
+      "registration_execution": {
+        "numeric_entry_point": "/home/cnne/codex/campus_four_runs_20261118/graph_source/tools/stop_go/register_stations.py",
+        "resource_adapter": "/home/cnne/codex/campus_four_runs_20261118/controller/run_registration_resource_stage.py",
+        "checkpoint_launcher": "/home/cnne/codex/campus_four_runs_20261118/controller/registration_checkpoint_launcher.py",
+        "registration_workers": 16,
+        "cache_size": 80,
+        "quality_thresholds_changed_by_adapter": false,
+        "resource_adapter_invocation": "controller calls adapt in-process immediately before executing returned argv",
+        "per_pair_checkpoints_are_validation_certificates": false,
+        "checkpoint_scope": "new-session pair searches only; old pair evidence remains in bound parent audit"
+      },
+      "source_projects": {
+        "registration_source_project": "/home/cnne/codex/campus_four_runs_20261118/graph_source",
+        "source_project": "/home/cnne/codex/campus_four_runs_20261118/graph_source"
+      }
+    },
+    {
+      "path": "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_surfacefast_698/build_report.json",
+      "sha256": "6346d8ce4ef0078857264766075e396e50a43473046ab8beb447c7ee4fdb4e83",
+      "status": "registration_complete",
+      "stage": "registration_complete",
+      "commands": [
+        [
+          "/usr/bin/python3",
+          "-u",
+          "/home/cnne/codex/campus_four_runs_20261118/surface_fast_source_20261119/tools/stop_go/register_stations.py",
+          "--output-dir",
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_surfacefast_698/registration",
+          "--initialization",
+          "overlap",
+          "--level-prior-deg",
+          "0",
+          "--require-cross-session-redundancy",
+          "--graph-selection",
+          "joint",
+          "--global-search",
+          "height-yaw",
+          "--visibility-source",
+          "raw-frames",
+          "--ray-consistency",
+          "--no-closed",
+          "--registration-workers",
+          "16",
+          "--cache-size",
+          "80",
+          "--session",
+          "run01=/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698/stations/run01_station_clouds.json",
+          "--session",
+          "run02=/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698/stations/run02_station_clouds.json",
+          "--session",
+          "run03=/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698/stations/run03_station_clouds.json",
+          "--session",
+          "run03_01=/data/HD_Map_Generation_Stop_Go_Results/campus_run03_01_20261118_import/sessions/run03_01/station_clouds.json",
+          "--resume-candidates",
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698/registration/joint_candidates.json",
+          "--resume-build-report",
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698/build_report.json",
+          "--resume-build-report-sha256",
+          "5cdd23fbeda44b97e5ea5d885a54a1ff5faaf54f0695741928b17e51df924404",
+          "--resume-failure-report-sha256",
+          "427a6cdf30ce62da06936cda34d5873cd480cf4e1b3d3d2e056d1ecea7007f49"
+        ]
+      ],
+      "controller": "/home/cnne/codex/campus_four_runs_20261118/surface_fast_resume_20261119/controller.py",
+      "registration_execution": null,
+      "source_projects": {
+        "registration_source_project": "/home/cnne/codex/campus_four_runs_20261118/surface_fast_source_20261119",
+        "source_project": "/home/cnne/codex/campus_four_runs_20261118/surface_fast_source_20261119"
+      }
+    },
+    {
+      "path": "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_surfacefast_698/fusion_build_report.json",
+      "sha256": "60249b14c80ccae414d376b129bed6f5c7c1296099117c22662d1d0cd000b9e9",
+      "status": "candidate_map_complete",
+      "stage": "complete",
+      "commands": [
+        [
+          "/usr/bin/python3",
+          "-u",
+          "/home/cnne/codex/campus_four_runs_20261118/surface_fast_source_20261119/tools/stop_go/register_stations.py",
+          "--output-dir",
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_surfacefast_698/registration",
+          "--initialization",
+          "overlap",
+          "--level-prior-deg",
+          "0",
+          "--require-cross-session-redundancy",
+          "--graph-selection",
+          "joint",
+          "--global-search",
+          "height-yaw",
+          "--visibility-source",
+          "raw-frames",
+          "--ray-consistency",
+          "--no-closed",
+          "--registration-workers",
+          "16",
+          "--cache-size",
+          "80",
+          "--session",
+          "run01=/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698/stations/run01_station_clouds.json",
+          "--session",
+          "run02=/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698/stations/run02_station_clouds.json",
+          "--session",
+          "run03=/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698/stations/run03_station_clouds.json",
+          "--session",
+          "run03_01=/data/HD_Map_Generation_Stop_Go_Results/campus_run03_01_20261118_import/sessions/run03_01/station_clouds.json",
+          "--resume-candidates",
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698/registration/joint_candidates.json",
+          "--resume-build-report",
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698/build_report.json",
+          "--resume-build-report-sha256",
+          "5cdd23fbeda44b97e5ea5d885a54a1ff5faaf54f0695741928b17e51df924404",
+          "--resume-failure-report-sha256",
+          "427a6cdf30ce62da06936cda34d5873cd480cf4e1b3d3d2e056d1ecea7007f49"
+        ],
+        [
+          "/usr/bin/python3",
+          "-u",
+          "/home/cnne/codex/campus_four_runs_20261118/fusion_surface_source_20261120/tools/stop_go/fuse_station_map.py",
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_surfacefast_698/registration/station_poses.csv",
+          "--output-dir",
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_surfacefast_698/maps",
+          "--maximum-ndt-range",
+          "100",
+          "--minimum-sessions",
+          "2",
+          "--visibility-index",
+          "/home/cnne/codex/campus_four_runs_20261118/fusion_surface_run_20261120/visibility_index.json",
+          "--visibility-index-sha256",
+          "587817938dd99f51ac9e50503b0d9b8c98f60ef3b8effdcc8c0796c9cf5110a2"
+        ]
+      ],
+      "controller": "/home/cnne/codex/campus_four_runs_20261118/surface_fast_resume_20261119/controller.py",
+      "registration_execution": null,
+      "source_projects": {
+        "registration_source_project": "/home/cnne/codex/campus_four_runs_20261118/surface_fast_source_20261119",
+        "fusion_source_project": "/home/cnne/codex/campus_four_runs_20261118/fusion_surface_source_20261120",
+        "source_project": "/home/cnne/codex/campus_four_runs_20261118/surface_fast_source_20261119"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "per_pair_durable_checkpoint",
+      "category": "2_runtime_gap_with_staging_replacement",
+      "conclusion": "正式Clean未接入旧逐pair精确备份/中断前缀恢复；优化副本已新增journal与collector，但不兼容旧pair_checkpoints格式。",
+      "old_evidence": [
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/fast_retry/registration_checkpoint_launcher.py",
+          "exists": true,
+          "sha256": "bdb2cc6045cd47380f51684f6a91e6c63fd5275b25752715e8131cd8e6491656",
+          "line": 278,
+          "needle": "class PrefixResume"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/controller/registration_checkpoint_launcher.py",
+          "exists": true,
+          "sha256": "03cb0447766af558abd61c99dfe4af385dc4d8921cb81a4a1d48c01007034069",
+          "line": 90,
+          "needle": "class PairCheckpoints"
+        }
+      ],
+      "current_evidence": [
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/candidate_journal.py",
+          "exists": false
+        },
+        {
+          "path": "/home/cnne/codex/registration_opt_20261120/project/tools/stop_go/candidate_journal.py",
+          "exists": true,
+          "sha256": "b5cfab458f5816093e1ab9f66055450a81c520bbf5de8fcebab7404cd1f25dd5",
+          "line": 28,
+          "needle": "class CandidateJournal"
+        },
+        {
+          "path": "/home/cnne/codex/registration_opt_20261120/project/tools/stop_go/checkpoint_collection.py",
+          "exists": true,
+          "sha256": "d108c8af9bceb058a9e25b0459b54aa5d8b9d069c2c2f3900527ae082da79cd3",
+          "line": 93,
+          "needle": "def collect_checkpointed"
+        },
+        {
+          "path": "/home/cnne/codex/registration_opt_20261120/project/tools/stop_go/joint_registration.py",
+          "exists": true,
+          "sha256": "3634115713cec3e2789ef767f3486d858df91b1b6cdb0b623331f585e377d078",
+          "line": 521,
+          "needle": "collect_checkpointed("
+        }
+      ],
+      "recommendation": "完成副本集成/回归后正式迁入；旧格式只允许保留原launcher受绑定恢复或另做显式验证转换，不能把新API宣称为旧checkpoint兼容。",
+      "priority": "high",
+      "limitation": null
+    },
+    {
+      "id": "complete_candidate_graph_resume",
+      "category": "1_algorithm_present_2_controller_gap",
+      "conclusion": "完整候选审计的图恢复/分组件/增量会话算法已在tools；旧源停止核验、恢复计划生成、prepare/registration控制器未迁入通用正式入口。",
+      "old_evidence": [
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/surface_fast_resume_20261119/controller.py",
+          "exists": true,
+          "sha256": "74a33c1c933093233b3c8bc0be8e6f31acff8069a0e3c372daa0bad966bb80e9",
+          "line": 200,
+          "needle": "def resume_command"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/controller/controller.py",
+          "exists": true,
+          "sha256": "d7af1058cfda37c9f7bf92847ead8093c60b4282014a7aff6b17f06a65252f00",
+          "line": 455,
+          "needle": "def prepare"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/fast_retry/freeze_checkpoint_prefix.py",
+          "exists": true,
+          "sha256": "30a040bbadc4140657945cb563d531c2e6c5a9d3ebbe44e4c76db1ff0175e11e",
+          "line": 12,
+          "needle": "def main"
+        }
+      ],
+      "current_evidence": [
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/candidate_recovery.py",
+          "exists": true,
+          "sha256": "8cbcf321ca682e3e7762c3c2e7cd83af5757f120944e762d994c0e761b63c204",
+          "line": 429,
+          "needle": "def load_recovery"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/register_stations.py",
+          "exists": true,
+          "sha256": "1c9caa1f972ace1142768d7e029ad46138f0b648a08cacec07aee0f7e11c9978",
+          "line": 821,
+          "needle": "parser.add_argument('--resume-candidates'"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/joint_registration.py",
+          "exists": true,
+          "sha256": "2b2a7fea7065a9532b27b9b3a311e9555dca57958582ec3fafb8d8ed6be7df5c",
+          "line": 370,
+          "needle": "def recovery_pair_results"
+        }
+      ],
+      "recommendation": "抽取参数化的分阶段恢复入口，保留source/input/命令/停止状态绑定；不要直接复制固定698站controller。",
+      "priority": "high",
+      "limitation": null
+    },
+    {
+      "id": "fusion_only_retry",
+      "category": "2_runtime_gap_algorithm_present",
+      "conclusion": "最终698站融合专用控制器复用已验收配准、归档旧失败输出、重新验证绑定后仅启动融合；正式有融合算法/命令，但无该通用控制器。",
+      "old_evidence": [
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/fusion_surface_run_20261120/controller.py",
+          "exists": true,
+          "sha256": "aed23c0c9abe83c7ffe4ec3f539f0fbe746c75d7c439719d026d9cef75f9e6eb",
+          "line": 74,
+          "needle": "def verify_registration"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/fusion_surface_run_20261120/switch.py",
+          "exists": true,
+          "sha256": "0e7c235dde70bb09ce1d4fb676733bb2375b71be239c44c79d2c78cb5872a004",
+          "line": 17,
+          "needle": "def main"
+        }
+      ],
+      "current_evidence": [
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/fuse_station_map.py",
+          "exists": true,
+          "sha256": "1a750489d994f121765737b6c47a65fcf1fcd1c55a262214776fc3b4cd06360c",
+          "line": 182,
+          "needle": "def main"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/build_vehicle_map.py",
+          "exists": true,
+          "sha256": "462fb5652b995e7c2d0d48fed25fd1648f272abbab2ed194f7f591f5326a53a8",
+          "line": 152,
+          "needle": "def main"
+        }
+      ],
+      "recommendation": "提供显式fusion-only继续入口，读取并验证已完成配准的SHA/验收状态；保留失败历史，不自动越过质量失败。",
+      "priority": "high",
+      "limitation": null
+    },
+    {
+      "id": "parallel_stage_resources",
+      "category": "1_migrated_resource_functions",
+      "conclusion": "原资源adapter的registration_workers=16/cache_size=80与线程限制已由正式CLI/scripts覆盖；导入、最终射线、法向和投票并行已在tools。",
+      "old_evidence": [
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/controller/run_registration_resource_stage.py",
+          "exists": true,
+          "sha256": "487249e24708acd077a49e26877010d03c764746421734ce9aa4986e81dd08b1",
+          "line": 13,
+          "needle": "def adapt"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/parallel_import.py",
+          "exists": true,
+          "sha256": "fc1c00c0251e85f56bcaa033fc93a93e2d431df57175a13894458d75672b3f23",
+          "line": 212,
+          "needle": "def run_import"
+        }
+      ],
+      "current_evidence": [
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/scripts/build_selected_four_runs.sh",
+          "exists": true,
+          "sha256": "5a19b879c389e72b12a30c2583b8d8c91aa6dcfaf45eeaa79775ffead270d499",
+          "line": 21,
+          "needle": "REGISTRATION_WORKERS="
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/import_vehicle_bags.py",
+          "exists": true,
+          "sha256": "610d33c5c5572ec3824f9eb92657f7627bcb4d745e55ae5cc3223cbb8df0ff0e",
+          "line": 549,
+          "needle": "def iter_imported_stations"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/final_ray_model_validation.py",
+          "exists": true,
+          "sha256": "bc845643abb355928ae3472526113f9a319b91c1d2264deb1c8ceb562a7f8879",
+          "line": 17,
+          "needle": "def _ordered_forward_pairs"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/fusion_support.py",
+          "exists": true,
+          "sha256": "b266d2f61749b0a54c4749104757835c1f3e1142895a997f855d0f6f550ebecb",
+          "line": 316,
+          "needle": "def _prepared_pieces"
+        }
+      ],
+      "recommendation": "无需搬旧固定16/80 adapter；可以把实际阶段资源设置统一写入报告。没有证据表明旧adapter提供了额外自动CPU亲和/内存限额能力。",
+      "priority": "normal",
+      "limitation": null
+    },
+    {
+      "id": "ray_and_fusion_acceleration",
+      "category": "1_numerics_migrated",
+      "conclusion": "最终射线边界/短路/有限面确认、图求解及融合向量化/4线程优化已迁入；8个最终源模块共60个顶层定义，59个AST相同，仅final_direction_check增加GPU provider调用。",
+      "old_evidence": [
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/surface_fast_source_20261119/tools/stop_go/final_ray_model_validation.py",
+          "exists": true,
+          "sha256": "bc845643abb355928ae3472526113f9a319b91c1d2264deb1c8ceb562a7f8879",
+          "line": 66,
+          "needle": "def validate_pose_rays"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/fusion_surface_source_20261120/tools/stop_go/fusion_support.py",
+          "exists": true,
+          "sha256": "b266d2f61749b0a54c4749104757835c1f3e1142895a997f855d0f6f550ebecb",
+          "line": 107,
+          "needle": "def _geometric_vote_arrays"
+        }
+      ],
+      "current_evidence": [
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/joint_registration.py",
+          "exists": true,
+          "sha256": "2b2a7fea7065a9532b27b9b3a311e9555dca57958582ec3fafb8d8ed6be7df5c",
+          "line": 199,
+          "needle": "def make_ray_pose_validator"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/final_surface_visibility.py",
+          "exists": true,
+          "sha256": "8fd2f2953145cc3b48084b622d2e4de0a87fa1c26d6d51994207a7b4d93eb001",
+          "line": 232,
+          "needle": "target_evidence.frame_masks"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/fusion_support.py",
+          "exists": true,
+          "sha256": "b266d2f61749b0a54c4749104757835c1f3e1142895a997f855d0f6f550ebecb",
+          "line": 330,
+          "needle": "def geometric_fusion"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/fusion_visibility.py",
+          "exists": true,
+          "sha256": "5ad30b46ac9721c9fc47d7bf299481d671db3cfe7320f651659dbfd48c61c047",
+          "line": 23,
+          "needle": "def "
+        }
+      ],
+      "recommendation": "不要重复搬历史数值快照；保留当前已验证实现与新增GPU选项。",
+      "priority": "normal",
+      "limitation": null
+    },
+    {
+      "id": "process_monitor_and_service",
+      "category": "2_runtime_gap",
+      "conclusion": "旧控制器有process.json PID/boot/source记录、systemd停止核验，quiet_stage_monitor会在服务结束时写单次事件；正式build只同步Popen/日志与失败状态，未提供相同服务/监视入口。",
+      "old_evidence": [
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/quiet_stage_monitor.py",
+          "exists": true,
+          "sha256": "63414c5c6cb566d4d31a72901dfe5475d1768ac5f346b8fc0a8d92aa1366bbae",
+          "line": 10,
+          "needle": "def main"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/controller/controller.py",
+          "exists": true,
+          "sha256": "d7af1058cfda37c9f7bf92847ead8093c60b4282014a7aff6b17f06a65252f00",
+          "line": 206,
+          "needle": "def stop_evidence"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/surface_fast_resume_20261119/controller.py",
+          "exists": true,
+          "sha256": "74a33c1c933093233b3c8bc0be8e6f31acff8069a0e3c372daa0bad966bb80e9",
+          "line": 404,
+          "needle": "write(output/'process.json'"
+        }
+      ],
+      "current_evidence": [
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/build_vehicle_map.py",
+          "exists": true,
+          "sha256": "462fb5652b995e7c2d0d48fed25fd1648f272abbab2ed194f7f591f5326a53a8",
+          "line": 291,
+          "needle": "with subprocess.Popen"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/scripts/build_selected_four_runs.sh",
+          "exists": true,
+          "sha256": "5a19b879c389e72b12a30c2583b8d8c91aa6dcfaf45eeaa79775ffead270d499",
+          "line": 103,
+          "needle": "exec \"${COMMAND[@]}\""
+        }
+      ],
+      "recommendation": "如需脱离会话运行，抽取可复用PID/退出事件与服务包装；不要复制旧unit、PID、固定结果路径。",
+      "priority": "normal",
+      "limitation": null
+    },
+    {
+      "id": "station_receipts_and_diagnostic_qc",
+      "category": "2_auxiliary_gap_not_a_missing_quality_gate",
+      "conclusion": "旧并行导入每站写record/station/result及SHA；旧stationary_qc/full_temporal_qc依赖其首末原始帧做运动/雨天诊断。正式并行已迁，但逐站receipt格式和这套诊断未迁；旧导入明确No resume，不能宣传原来有自动导入续跑。",
+      "old_evidence": [
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/parallel_import.py",
+          "exists": true,
+          "sha256": "fc1c00c0251e85f56bcaa033fc93a93e2d431df57175a13894458d75672b3f23",
+          "line": 78,
+          "needle": "def checkpoint_directory"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/stationary_qc.py",
+          "exists": true,
+          "sha256": "c4f35e8324db3235397968cc8b66cc466dbcc1b4c6c26ff10938459f8236797b",
+          "line": 44,
+          "needle": "def preflight"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/full_temporal_qc.py",
+          "exists": true,
+          "sha256": "fb857eebd34e62b8eca70f967bb0a2873c0c4c3845e1e0044b57d74b09b8d87c",
+          "line": 51,
+          "needle": "def validate_and_compute"
+        }
+      ],
+      "current_evidence": [
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/import_vehicle_bags.py",
+          "exists": true,
+          "sha256": "610d33c5c5572ec3824f9eb92657f7627bcb4d745e55ae5cc3223cbb8df0ff0e",
+          "line": 519,
+          "needle": "def import_station"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/audit_environment_campaign.py",
+          "exists": true,
+          "sha256": "fc8f745952d1572fa0110d92996eadf1be58abaf6d3198d82725c1625c2b2def",
+          "line": 12,
+          "needle": "def main"
+        }
+      ],
+      "recommendation": "可参数化补逐站receipt及独立诊断工具；不要把旧雨时刻/车道标签硬编码复制，不把诊断当自动删除或验收门槛。",
+      "priority": "normal",
+      "limitation": null
+    },
+    {
+      "id": "environment_and_binding_checks",
+      "category": "1_partial_replacement_2_optional_control_gap",
+      "conclusion": "正式脚本核验source_snapshot/manifest，build有GPU预检/道路采集预检，bag_reader_compat解决ROS格式；旧控制器额外验证服务停止与全过程固定来源。当前环境标签审计不等同运行环境或运动诊断。",
+      "old_evidence": [
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/run_campaign.py",
+          "exists": true,
+          "sha256": "b17973e7d14c95d694201689f453d9e0421d364b393a015869a3544329b1dbe2",
+          "line": 28,
+          "needle": "def verify_sources"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/controller/controller.py",
+          "exists": true,
+          "sha256": "d7af1058cfda37c9f7bf92847ead8093c60b4282014a7aff6b17f06a65252f00",
+          "line": 559,
+          "needle": "def verify_context"
+        }
+      ],
+      "current_evidence": [
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/scripts/build_campus_698.sh",
+          "exists": true,
+          "sha256": "116ad3e6039896ec59d7d4e32f3ff7eec34d7989b01ac9947a20b9c2fa12d486",
+          "line": 37,
+          "needle": "'Pinned mapping code changed'"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/build_vehicle_map.py",
+          "exists": true,
+          "sha256": "462fb5652b995e7c2d0d48fed25fd1648f272abbab2ed194f7f591f5326a53a8",
+          "line": 312,
+          "needle": "run('gpu_preflight'"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/bag_reader_compat.py",
+          "exists": true,
+          "sha256": "47cfb0a6dbcd8a16e89b73986e9281fccc80a5526005f6e7df5e64457dee5990",
+          "line": 21,
+          "needle": "def reader_uri"
+        },
+        {
+          "path": "/home/cnne/codex/registration_opt_20261120/project/tools/stop_go/checkpoint_collection.py",
+          "exists": true,
+          "sha256": "d108c8af9bceb058a9e25b0459b54aa5d8b9d069c2c2f3900527ae082da79cd3",
+          "line": 20,
+          "needle": "def make_binding"
+        }
+      ],
+      "recommendation": "补通用恢复控制器时复用现有来源绑定，明确运行环境版本及进程身份；原现场固定SHA审查计划不能直接用于新数据。",
+      "priority": "normal",
+      "limitation": null
+    },
+    {
+      "id": "historical_snapshots_simulation_probes",
+      "category": "3_archive_or_data_specific_not_required_to_move",
+      "conclusion": "大量work_runs代码是冻结工具快照、CARLA采集/真值评估、固定33/61/96站诊断、图/射线/融合benchmark；这些文件不是因为不在Clean同名位置就等于核心算法缺失。",
+      "old_evidence": [
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/registration_recovery_source_v4/tools/stop_go/carla_collect_stations.py",
+          "exists": true,
+          "sha256": "689495547bfb8fb0bfcf342d267881275cb708c8a12e17693ad0643435c97731",
+          "line": 140,
+          "needle": "def main"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/raw_pose_review.py",
+          "exists": true,
+          "sha256": "c4de6a41520bc815b58b88e878ceeb1469ac7073d4112802b11c995a26a362ce",
+          "line": 183,
+          "needle": "def main"
+        },
+        {
+          "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/gpu_probe/native_gicp_benchmark.py",
+          "exists": true,
+          "sha256": "ef265368f509ed10b21e3d94a99b08aab8d8824b1cbb9e6746c2f2c15619d11e"
+        }
+      ],
+      "current_evidence": [],
+      "recommendation": "保留历史证据/实验目录，不作为生产依赖整体搬入；只迁移已确认通用且被正式调用的辅助功能。",
+      "priority": "normal",
+      "limitation": null
+    }
+  ],
+  "selected_final_numerical_ast_comparisons": [
+    {
+      "old": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/surface_fast_source_20261119/tools/stop_go/final_ray_model_validation.py",
+      "current": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/final_ray_model_validation.py",
+      "old_sha256": "bc845643abb355928ae3472526113f9a319b91c1d2264deb1c8ceb562a7f8879",
+      "current_sha256": "bc845643abb355928ae3472526113f9a319b91c1d2264deb1c8ceb562a7f8879",
+      "same_definitions": [
+        "_ordered_forward_pairs",
+        "validate_pose_rays"
+      ],
+      "changed_definitions": [],
+      "missing_definitions": []
+    },
+    {
+      "old": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/surface_fast_source_20261119/tools/stop_go/final_surface_visibility.py",
+      "current": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/final_surface_visibility.py",
+      "old_sha256": "14e86611a8d875a7159d24d6ae9a34a4da6bbd2d81aed8a49af38c7b1e924c0f",
+      "current_sha256": "8fd2f2953145cc3b48084b622d2e4de0a87fa1c26d6d51994207a7b4d93eb001",
+      "same_definitions": [
+        "_require",
+        "_LocalPatch",
+        "_cone",
+        "_source_trees",
+        "audit_query"
+      ],
+      "changed_definitions": [
+        "final_direction_check"
+      ],
+      "missing_definitions": []
+    },
+    {
+      "old": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/surface_fast_source_20261119/tools/stop_go/ray_model_validation.py",
+      "current": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/ray_model_validation.py",
+      "old_sha256": "4330b2a013b7796ac86a72cf04830206fb5355729d27e561080f17a70c79beee",
+      "current_sha256": "4330b2a013b7796ac86a72cf04830206fb5355729d27e561080f17a70c79beee",
+      "same_definitions": [
+        "summarize_ray_bounds",
+        "_validate_bound_options",
+        "_world_bound",
+        "_no_contradiction_bound",
+        "_physical_id",
+        "_original_ray_implementation",
+        "validate_pose_rays"
+      ],
+      "changed_definitions": [],
+      "missing_definitions": []
+    },
+    {
+      "old": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/surface_fast_source_20261119/tools/stop_go/pose_graph_optimizer.py",
+      "current": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/pose_graph_optimizer.py",
+      "old_sha256": "4ee4962d8a2adf7745a0fd765dcffebaf3cd88305e39cc70f5a639d99409025d",
+      "current_sha256": "4ee4962d8a2adf7745a0fd765dcffebaf3cd88305e39cc70f5a639d99409025d",
+      "same_definitions": [
+        "information_sqrt",
+        "_validate",
+        "_surface_factors",
+        "_normalize_surface_factors",
+        "optimize"
+      ],
+      "changed_definitions": [],
+      "missing_definitions": []
+    },
+    {
+      "old": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/surface_fast_source_20261119/tools/stop_go/joint_hypotheses.py",
+      "current": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/joint_hypotheses.py",
+      "old_sha256": "4fce83ed13328e8311350ba842372642ffe62354fd7387d35600a7067bbb7f5e",
+      "current_sha256": "4fce83ed13328e8311350ba842372642ffe62354fd7387d35600a7067bbb7f5e",
+      "same_definitions": [
+        "_value",
+        "_inverse",
+        "_error",
+        "_close",
+        "_matching",
+        "_connected_without",
+        "_prepare",
+        "_candidate_components",
+        "_translation_bound_data",
+        "_translation_support_upper_bound",
+        "_session_models",
+        "_equivalent",
+        "_alignment_options",
+        "_connected_model",
+        "_check_refined_poses",
+        "_global_tree_initialization",
+        "solve_joint"
+      ],
+      "changed_definitions": [],
+      "missing_definitions": []
+    },
+    {
+      "old": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/fusion_surface_source_20261120/tools/stop_go/fusion_support.py",
+      "current": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/fusion_support.py",
+      "old_sha256": "b266d2f61749b0a54c4749104757835c1f3e1142895a997f855d0f6f550ebecb",
+      "current_sha256": "b266d2f61749b0a54c4749104757835c1f3e1142895a997f855d0f6f550ebecb",
+      "same_definitions": [
+        "route_neighbourhood_diagnostic",
+        "estimate_normals",
+        "_geometric_vote_arrays",
+        "_prepare_piece",
+        "_prepared_pieces",
+        "geometric_fusion"
+      ],
+      "changed_definitions": [],
+      "missing_definitions": []
+    },
+    {
+      "old": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/fusion_surface_source_20261120/tools/stop_go/fuse_station_map.py",
+      "current": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/fuse_station_map.py",
+      "old_sha256": "1a750489d994f121765737b6c47a65fcf1fcd1c55a262214776fc3b4cd06360c",
+      "current_sha256": "1a750489d994f121765737b6c47a65fcf1fcd1c55a262214776fc3b4cd06360c",
+      "same_definitions": [
+        "read_poses",
+        "transform",
+        "per_node_voxel",
+        "merge_sources",
+        "static_cloud",
+        "digest",
+        "measured_voxel_representatives",
+        "fusion_visibility_index",
+        "main"
+      ],
+      "changed_definitions": [],
+      "missing_definitions": []
+    },
+    {
+      "old": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/fusion_surface_source_20261120/tools/stop_go/fusion_visibility.py",
+      "current": "/home/cnne/workplace/HD_Map_Generation_Stop_Go_Clean/tools/stop_go/fusion_visibility.py",
+      "old_sha256": "5ad30b46ac9721c9fc47d7bf299481d671db3cfe7320f651659dbfd48c61c047",
+      "current_sha256": "5ad30b46ac9721c9fc47d7bf299481d671db3cfe7320f651659dbfd48c61c047",
+      "same_definitions": [
+        "CandidateSpool",
+        "_unit_normals",
+        "_tangent_basis",
+        "patch_interior_radii",
+        "MeasuredRayFrame",
+        "frame_patch_masks",
+        "verify_patch_frames",
+        "verify_candidates"
+      ],
+      "changed_definitions": [],
+      "missing_definitions": []
+    }
+  ],
+  "traversal": {
+    "code_files_total": 1646,
+    "counts": {
+      "external_helper": 127,
+      "tests": 341,
+      "archived_tool_snapshot": 1178
+    },
+    "external_helpers": [
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/benchmark_fusion_fast.py",
+        "sha256": "b596bc3b971a041fb41f6db54a9151b6c5419720652ea637e54bc08611aafa6c",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Bounded real-data voting benchmark: eight full sources, 698 exact boxes.",
+        "definitions": {
+          "out": 14
+        },
+        "main_guard": false,
+        "imports": [
+          "csv",
+          "hdmap_common.pcd_io",
+          "json",
+          "numpy",
+          "os",
+          "pathlib",
+          "resource",
+          "scipy.spatial",
+          "scipy.spatial.transform",
+          "sys",
+          "test_fusion_fast_kernel",
+          "time"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_surfacefast_698/registration/station_poses.csv"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/benchmark_fusion_fast_sustained.py",
+        "sha256": "96c822ec9cf37cd734a4a9e3b109bd219a8bfc688d67b6ac999c5d946de87cfa",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Bounded real-data voting benchmark: sixteen full sources with repeated real query blocks.",
+        "definitions": {
+          "out": 14
+        },
+        "main_guard": false,
+        "imports": [
+          "csv",
+          "hdmap_common.pcd_io",
+          "json",
+          "numpy",
+          "os",
+          "pathlib",
+          "resource",
+          "scipy.spatial",
+          "scipy.spatial.transform",
+          "sys",
+          "test_fusion_fast_kernel",
+          "time"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_surfacefast_698/registration/station_poses.csv"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/controller/controller.py",
+        "sha256": "d7af1058cfda37c9f7bf92847ead8093c60b4282014a7aff6b17f06a65252f00",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Explicit four-run recovery: old whole component plus complete new session.\n\nThis controller is inert until explicitly invoked. It never changes the parent\nbuild, bags or extracted evidence. A successful result is a partial candidate\nmap, with independent validation still not run.",
+        "definitions": {
+          "require": 34,
+          "now": 39,
+          "sha": 43,
+          "read_bound": 51,
+          "write": 58,
+          "normal": 69,
+          "strict_json": 79,
+          "restore_checkpoint": 102,
+          "json_exact": 159,
+          "decode_arguments": 164,
+          "verify_policy": 181,
+          "modules": 195,
+          "stop_evidence": 206,
+          "check_stopped": 214,
+          "output_safety": 224,
+          "complete_components": 236,
+          "bind_visibility": 262,
+          "inspect_parent": 281,
+          "registration_command": 366,
+          "recovery_args": 391,
+          "resource_adapter": 403,
+          "inspect_new_import": 411,
+          "prepare": 455,
+          "verify_context": 559,
+          "registration_acceptance": 643,
+          "checkpoint_acceptance": 716,
+          "fusion_command": 820,
+          "fusion_acceptance": 826,
+          "_execute_stage_locked": 862,
+          "execute_stage": 917,
+          "main": 924
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "base64",
+          "collections",
+          "copy",
+          "csv",
+          "datetime",
+          "fcntl",
+          "hashlib",
+          "importlib",
+          "importlib.util",
+          "joint_registration",
+          "json",
+          "math",
+          "numpy",
+          "os",
+          "pathlib",
+          "re",
+          "struct",
+          "subprocess",
+          "sys",
+          "types",
+          "uuid",
+          "visibility_evidence"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module",
+          "subprocess.Popen",
+          "subprocess.run"
+        ],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/controller/registration_checkpoint_launcher.py",
+        "sha256": "03cb0447766af558abd61c99dfe4af385dc4d8921cb81a4a1d48c01007034069",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Back up unchanged pair-generator results; this is not a resume mechanism.",
+        "definitions": {
+          "sha256": 18,
+          "exact_json": 26,
+          "atomic_json": 64,
+          "PairCheckpoints": 90,
+          "verify_binding": 165,
+          "main": 172
+        },
+        "main_guard": true,
+        "imports": [
+          "__future__",
+          "argparse",
+          "base64",
+          "datetime",
+          "hashlib",
+          "importlib",
+          "json",
+          "math",
+          "numpy",
+          "os",
+          "pathlib",
+          "struct",
+          "sys",
+          "tempfile"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/controller/run_registration_resource_stage.py",
+        "sha256": "487249e24708acd077a49e26877010d03c764746421734ce9aa4986e81dd08b1",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Called by the four-run controller; records the actual checkpoint launcher.",
+        "definitions": {
+          "sha": 9,
+          "adapt": 13
+        },
+        "main_guard": false,
+        "imports": [
+          "hashlib",
+          "pathlib"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/finalize_fusion_source_review.py",
+        "sha256": "0e6ce395d951a1af6b8d965cb9ca1d89cafda8ea0b2f1e5062dfd3bf7cf0861e",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Read-only input/header audit and freeze of reviewed fusion-only lifecycle edits.",
+        "definitions": {
+          "sha": 17,
+          "write": 18,
+          "RemoveLogging": 23,
+          "main": 58
+        },
+        "main_guard": true,
+        "imports": [
+          "ast",
+          "collections",
+          "csv",
+          "datetime",
+          "hashlib",
+          "json",
+          "os",
+          "pathlib"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_surfacefast_698"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/fusion_controller/adapter.py",
+        "sha256": "59b824cadc4e75dfdfab2af0159398c5de2fb2b115bd0563df6cb9295cc85c67",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Run only reviewed fusion through the unchanged four-run controller gates.",
+        "definitions": {
+          "require": 18,
+          "sha": 23,
+          "read_binding": 31,
+          "verify_binding": 51,
+          "load_original": 76,
+          "execute": 85,
+          "main": 156
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "hashlib",
+          "importlib.util",
+          "json",
+          "pathlib",
+          "re"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module"
+        ],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/fusion_fast_run_20261119/controller.py",
+        "sha256": "93e868d7ff0f2b6d4bd4d29f609a21790b92ee3e214dc1f8dfd83c6d7eb46dd0",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "One bound fusion plus automatic internal QC; no registration or publication.",
+        "definitions": {
+          "require": 21,
+          "sha": 25,
+          "read": 32,
+          "write": 43,
+          "load_module": 48,
+          "verify_binding": 53,
+          "verify_registration": 73,
+          "release_verification_memory": 89,
+          "fusion_command": 98,
+          "fusion_acceptance": 107,
+          "internal_qc": 114,
+          "stage_log": 134,
+          "execute": 140,
+          "main": 218
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "copy",
+          "ctypes",
+          "datetime",
+          "fcntl",
+          "gc",
+          "hashlib",
+          "importlib.util",
+          "json",
+          "os",
+          "pathlib",
+          "subprocess",
+          "sys"
+        ],
+        "execution_calls": [
+          "load_module",
+          "spec.loader.exec_module",
+          "subprocess.Popen"
+        ],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/fusion_fast_run_20261119/finalize.py",
+        "sha256": "7b479b4dfe18f1c1933e844de9f0cdee72b79b7599bd6ff5aea441471a20cd4a",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Bind the tested accelerated source to the unchanged registration result.",
+        "definitions": {
+          "sha": 12,
+          "write": 16,
+          "main": 22
+        },
+        "main_guard": true,
+        "imports": [
+          "datetime",
+          "hashlib",
+          "json",
+          "pathlib"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/fusion_fast_run_20261119/switch.py",
+        "sha256": "baac5082dc47bd5424d3f64f38a7ab0756c3b3c4ef28c42d69d8d25574b294ac",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Archive an unfinished fusion attempt and launch the bound accelerated one.",
+        "definitions": {
+          "main": 16
+        },
+        "main_guard": true,
+        "imports": [
+          "datetime",
+          "fcntl",
+          "hashlib",
+          "importlib.util",
+          "json",
+          "pathlib",
+          "subprocess"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module",
+          "subprocess.check_output",
+          "subprocess.check_output(['systemctl', '--user', 'show', NEW_UNIT, '-p', 'ActiveState', '--value'], text=True).strip",
+          "subprocess.check_output(['systemctl', '--user', 'show', OLD_UNIT, '-p', 'MainPID', '--value'], text=True).strip",
+          "subprocess.run"
+        ],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_surfacefast_698"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/fusion_normals_run_20261119/controller.py",
+        "sha256": "93e868d7ff0f2b6d4bd4d29f609a21790b92ee3e214dc1f8dfd83c6d7eb46dd0",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "One bound fusion plus automatic internal QC; no registration or publication.",
+        "definitions": {
+          "require": 21,
+          "sha": 25,
+          "read": 32,
+          "write": 43,
+          "load_module": 48,
+          "verify_binding": 53,
+          "verify_registration": 73,
+          "release_verification_memory": 89,
+          "fusion_command": 98,
+          "fusion_acceptance": 107,
+          "internal_qc": 114,
+          "stage_log": 134,
+          "execute": 140,
+          "main": 218
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "copy",
+          "ctypes",
+          "datetime",
+          "fcntl",
+          "gc",
+          "hashlib",
+          "importlib.util",
+          "json",
+          "os",
+          "pathlib",
+          "subprocess",
+          "sys"
+        ],
+        "execution_calls": [
+          "load_module",
+          "spec.loader.exec_module",
+          "subprocess.Popen"
+        ],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/fusion_normals_run_20261119/finalize.py",
+        "sha256": "c35048499d969d2a72b090f3cc96de2f262f363cef60d5a9b97a6bb6c30821ac",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Bind the tested accelerated source to the unchanged registration result.",
+        "definitions": {
+          "sha": 12,
+          "write": 16,
+          "main": 22
+        },
+        "main_guard": true,
+        "imports": [
+          "datetime",
+          "hashlib",
+          "json",
+          "pathlib"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/fusion_normals_run_20261119/switch.py",
+        "sha256": "d9c3b0f7eb503ddabbebb37c41b82f078c96db09561ba3be00de183924482db5",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Archive an unfinished fusion attempt and launch the bound accelerated one.",
+        "definitions": {
+          "main": 17
+        },
+        "main_guard": true,
+        "imports": [
+          "datetime",
+          "fcntl",
+          "hashlib",
+          "importlib.util",
+          "json",
+          "pathlib",
+          "re",
+          "subprocess"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module",
+          "subprocess.check_output",
+          "subprocess.check_output(['systemctl', '--user', 'show', NEW_UNIT, '-p', 'ActiveState', '--value'], text=True).strip",
+          "subprocess.check_output(['systemctl', '--user', 'show', OLD_UNIT, '-p', 'MainPID', '--value'], text=True).strip",
+          "subprocess.run"
+        ],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_surfacefast_698"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/fusion_run_20261119/controller.py",
+        "sha256": "93e868d7ff0f2b6d4bd4d29f609a21790b92ee3e214dc1f8dfd83c6d7eb46dd0",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "One bound fusion plus automatic internal QC; no registration or publication.",
+        "definitions": {
+          "require": 21,
+          "sha": 25,
+          "read": 32,
+          "write": 43,
+          "load_module": 48,
+          "verify_binding": 53,
+          "verify_registration": 73,
+          "release_verification_memory": 89,
+          "fusion_command": 98,
+          "fusion_acceptance": 107,
+          "internal_qc": 114,
+          "stage_log": 134,
+          "execute": 140,
+          "main": 218
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "copy",
+          "ctypes",
+          "datetime",
+          "fcntl",
+          "gc",
+          "hashlib",
+          "importlib.util",
+          "json",
+          "os",
+          "pathlib",
+          "subprocess",
+          "sys"
+        ],
+        "execution_calls": [
+          "load_module",
+          "spec.loader.exec_module",
+          "subprocess.Popen"
+        ],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/fusion_surface_run_20261120/controller.py",
+        "sha256": "aed23c0c9abe83c7ffe4ec3f539f0fbe746c75d7c439719d026d9cef75f9e6eb",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "One bound fusion plus automatic internal QC; no registration or publication.",
+        "definitions": {
+          "require": 21,
+          "sha": 25,
+          "read": 32,
+          "write": 43,
+          "load_module": 48,
+          "verify_binding": 53,
+          "verify_registration": 74,
+          "release_verification_memory": 90,
+          "fusion_command": 99,
+          "fusion_acceptance": 108,
+          "internal_qc": 121,
+          "stage_log": 141,
+          "execute": 147,
+          "main": 226
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "copy",
+          "ctypes",
+          "datetime",
+          "fcntl",
+          "gc",
+          "hashlib",
+          "importlib.util",
+          "json",
+          "os",
+          "pathlib",
+          "subprocess",
+          "sys"
+        ],
+        "execution_calls": [
+          "load_module",
+          "spec.loader.exec_module",
+          "subprocess.Popen"
+        ],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/fusion_surface_run_20261120/finalize.py",
+        "sha256": "ff1a099ef291c8802089fd0558080abfd811af43a68d9f98bf74794d04610da5",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Freeze reviewed surface fusion, tests, real probe and immutable input index.",
+        "definitions": {
+          "sha": 9,
+          "write": 10,
+          "main": 14
+        },
+        "main_guard": true,
+        "imports": [
+          "ast",
+          "datetime",
+          "hashlib",
+          "json",
+          "pathlib"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/fusion_surface_run_20261120/install_project.py",
+        "sha256": "921c9eba6d4628d1cecae20e452126664d2ae62b46c77b7a90f7318314f3b199",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Install only the reviewed fusion files and portable focused tests.",
+        "definitions": {
+          "sha": 8,
+          "main": 10
+        },
+        "main_guard": true,
+        "imports": [
+          "hashlib",
+          "json",
+          "pathlib"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_surfacefast_698",
+          "/home/cnne/workplace/HD_Map_Generation_Stop_Go"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/fusion_surface_run_20261120/switch.py",
+        "sha256": "0e7c235dde70bb09ce1d4fb676733bb2375b71be239c44c79d2c78cb5872a004",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Archive an unfinished fusion attempt and launch the bound accelerated one.",
+        "definitions": {
+          "main": 17
+        },
+        "main_guard": true,
+        "imports": [
+          "datetime",
+          "fcntl",
+          "hashlib",
+          "importlib.util",
+          "json",
+          "pathlib",
+          "re",
+          "subprocess"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module",
+          "subprocess.check_output",
+          "subprocess.check_output(['systemctl', '--user', 'show', NEW_UNIT, '-p', 'ActiveState', '--value'], text=True).strip",
+          "subprocess.check_output(['systemctl', '--user', 'show', OLD_UNIT, '-p', 'MainPID', '--value'], text=True).strip",
+          "subprocess.run"
+        ],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_surfacefast_698"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/gpu_probe/benchmark.py",
+        "sha256": "1171231343c71968b89f2466322670cfc2156d1d77366b7dc6a8e28e55a8b050",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Isolated feasibility benchmark; never produces accepted registration evidence.",
+        "definitions": {
+          "unpack": 18,
+          "measured": 23,
+          "main": 31
+        },
+        "main_guard": true,
+        "imports": [
+          "base64",
+          "hashlib",
+          "json",
+          "numpy",
+          "open3d",
+          "pathlib",
+          "register_stations",
+          "sys",
+          "time"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698/registration/pair_checkpoints"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/gpu_probe/cupoch_runtime/cupoch/__init__.py",
+        "sha256": "3e602e708abfdd61fc587f6d40411d6858dff91f24ea1eead58223c7fef9e91c",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": null,
+        "definitions": {},
+        "main_guard": false,
+        "imports": [
+          "cupoch"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/gpu_probe/full_pair_benchmark.py",
+        "sha256": "9c499453014dc6b49f4cc81a4f3970ffbad1f0c1e98fd67cbfb6dbe86d54a45c",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Read-only real-pair CPU/GPU experiment; no production registration writes.",
+        "definitions": {
+          "sha": 28,
+          "numerical_sources": 32,
+          "verify_pair_sources": 37,
+          "run": 71,
+          "compare_results": 190,
+          "compare": 213,
+          "main": 218
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "ast",
+          "collections",
+          "copy",
+          "hashlib",
+          "importlib.util",
+          "joint_registration",
+          "json",
+          "numpy",
+          "open3d",
+          "pathlib",
+          "register_stations",
+          "sys",
+          "time",
+          "traceback"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module"
+        ],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/gpu_probe/native_gicp_benchmark.py",
+        "sha256": "ef265368f509ed10b21e3d94a99b08aab8d8824b1cbb9e6746c2f2c15619d11e",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Cupoch CUDA GICP experiment; no CPU GICP fallback or production writes.",
+        "definitions": {
+          "NativeGICP": 16,
+          "main": 53
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "cupoch",
+          "full_pair_benchmark",
+          "json",
+          "numpy",
+          "open3d",
+          "pathlib",
+          "sys",
+          "time"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/graph_local_budget_probe/full_graph/probe.py",
+        "sha256": "19ded04812c4615cb93d16e4c151a5d71c4b1b2a57ae301aac2ea111e68b2535",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "One complete cached-matrix initialization probe; no optimization or raw gate.",
+        "definitions": {
+          "sha": 24,
+          "sources": 31,
+          "save": 36,
+          "main": 43
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "candidate_recovery",
+          "hashlib",
+          "joint_hypotheses",
+          "joint_registration",
+          "json",
+          "numpy",
+          "pathlib",
+          "register_stations",
+          "signal",
+          "sys",
+          "time",
+          "traceback"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698/registration"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/graph_local_budget_probe/joint_hypotheses.py",
+        "sha256": "f541c7e6adc84984fe94187e98e7eb63c348c7d8bcdc6a826a9df20d1d557f46",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Bounded joint selection of geometrically accepted station hypotheses.\n\nCapture order proposes trees, never distances or headings. A bounded beam of\ngeometrically distinct tree-exchange modes is retained; this is a hypothesis\nsearch, not a certificate of exhaustive global uniqueness. Session alignment\nrequires several independent station pairs. The result is only an initialization and a selected measurement set:\nnormal pose-graph optimization and all final geometric gates still apply.",
+        "definitions": {
+          "_value": 18,
+          "_inverse": 22,
+          "_error": 29,
+          "_close": 35,
+          "_matching": 40,
+          "_connected_without": 61,
+          "_prepare": 78,
+          "_candidate_components": 103,
+          "_translation_bound_data": 124,
+          "_translation_support_upper_bound": 140,
+          "_session_models": 165,
+          "_equivalent": 310,
+          "_alignment_options": 315,
+          "_connected_model": 367,
+          "_check_refined_poses": 379,
+          "_global_tree_initialization": 402,
+          "solve_joint": 458
+        },
+        "main_guard": false,
+        "imports": [
+          "__future__",
+          "collections",
+          "itertools",
+          "math",
+          "numpy"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/graph_local_budget_probe/probe.py",
+        "sha256": "3be15d7ccc2d64228c72046e8664d3f55762dd21ed152342a3ebfef862943e1b",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "One bounded matrix-only run of the original run03_01 local search.",
+        "definitions": {
+          "sha": 22,
+          "save": 29,
+          "main": 36
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "candidate_recovery",
+          "hashlib",
+          "joint_hypotheses",
+          "json",
+          "numpy",
+          "pathlib",
+          "signal",
+          "sys",
+          "time",
+          "traceback"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698/registration"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/graph_resume_20261119/controller.py",
+        "sha256": "f9bf8b8be2de3a50247573953dc492743c9af4714ea16596c62cdb0f40946f93",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Zero-new-pair recovery of the complete, recursively bound four-run graph.",
+        "definitions": {
+          "bound_failure": 26,
+          "collector_evidence": 41,
+          "verify_sources": 117,
+          "validate_parent": 129,
+          "resume_command": 163,
+          "recovery_contract": 180,
+          "prepare": 197,
+          "verify_context": 218,
+          "registration_acceptance": 245,
+          "execute": 300,
+          "main": 329
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "candidate_recovery",
+          "copy",
+          "csv",
+          "fcntl",
+          "hashlib",
+          "importlib.util",
+          "joint_registration",
+          "json",
+          "math",
+          "os",
+          "pathlib",
+          "subprocess",
+          "sys"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module",
+          "subprocess.Popen"
+        ],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/graph_resume_20261119/make_plan.py",
+        "sha256": "3758c93a4fd837a10566e0604d202b47e4ae07f13fd086f079f3ce913f20e80d",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Write only a bound recovery plan in the control directory; never run recovery.",
+        "definitions": {
+          "main": 13
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "importlib.util",
+          "json",
+          "pathlib"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module"
+        ],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/inventory_run03_01.py",
+        "sha256": "2afdea31ae1e98d2e88fc5a93534d5d45833106da068387e199082783dfabe8a",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Read-only metadata/storage-boundary inventory; no complete MCAP scan.",
+        "definitions": {
+          "sha": 20,
+          "local": 24,
+          "summary": 28,
+          "write": 33,
+          "main": 39
+        },
+        "main_guard": true,
+        "imports": [
+          "__future__",
+          "collections",
+          "datetime",
+          "hashlib",
+          "import_vehicle_bags",
+          "json",
+          "pathlib",
+          "statistics",
+          "sys",
+          "yaml",
+          "zoneinfo"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Data/run03_01",
+          "/home/cnne/codex/campus_three_runs_20261117/source"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/measure_fusion_fast_workspace.py",
+        "sha256": "8f19fc8cb444101e71b6c915239f7f082356fd01cde4121d7d91e6e290401c50",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Measure NumPy/Python workspace for four dense 4096-row blocks, 698 sources.",
+        "definitions": {},
+        "main_guard": false,
+        "imports": [
+          "gc",
+          "json",
+          "numpy",
+          "os",
+          "scipy.spatial",
+          "test_fusion_fast_kernel",
+          "tracemalloc"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/parallel_import.py",
+        "sha256": "fc1c00c0251e85f56bcaa033fc93a93e2d431df57175a13894458d75672b3f23",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "One-off parallel orchestration of the project's unchanged stationary importer.\n\nRequires an explicit capture manifest and a fresh /data output directory. Every\nstation is checkpointed; failures remain in the report and fail the whole run.\nOnly complete sessions receive usable station_clouds.json manifests. No resume,\nautomatic station deletion, numerical filtering or registration is implemented.",
+        "definitions": {
+          "sha": 26,
+          "write_json": 34,
+          "now": 42,
+          "load_project": 46,
+          "source_bindings": 61,
+          "verify_bindings": 71,
+          "checkpoint_directory": 78,
+          "failed_checkpoint": 82,
+          "import_one": 103,
+          "read_checkpoint": 152,
+          "verify_station_files": 174,
+          "session_manifest": 196,
+          "run_import": 212,
+          "main": 322
+        },
+        "main_guard": true,
+        "imports": [
+          "__future__",
+          "argparse",
+          "collections",
+          "concurrent.futures",
+          "datetime",
+          "hashlib",
+          "importlib",
+          "json",
+          "multiprocessing",
+          "os",
+          "pathlib",
+          "sys",
+          "tempfile",
+          "types"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/parallel_resume_20261119/controller.py",
+        "sha256": "34abd917ac98167f1ec573a8560e483d7cc3a727d2be8cfd2f5778f65d2f38fa",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Bound final-visibility recheck; zero new pairs, registration only, no release.",
+        "definitions": {
+          "bound_failure": 33,
+          "collector_evidence": 48,
+          "verify_final_only_sources": 124,
+          "verify_sources": 151,
+          "validate_parent": 165,
+          "resume_command": 200,
+          "recovery_contract": 217,
+          "prepare": 234,
+          "verify_context": 257,
+          "registration_acceptance": 288,
+          "execute": 361,
+          "main": 390
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "ast",
+          "candidate_recovery",
+          "copy",
+          "csv",
+          "fcntl",
+          "hashlib",
+          "importlib.util",
+          "joint_registration",
+          "json",
+          "math",
+          "os",
+          "pathlib",
+          "subprocess",
+          "sys"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module",
+          "subprocess.Popen"
+        ],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/parallel_resume_20261119/freeze_source.py",
+        "sha256": "281598858e1ac661cba6b22fa397ef5630228dc6d76b2f3b702c8aa1b3e1e147",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Bind the completed reviewed final-only source; no preparation or execution.",
+        "definitions": {
+          "main": 13
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "importlib.util",
+          "json",
+          "pathlib"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module"
+        ],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/parallel_resume_20261119/make_plan.py",
+        "sha256": "891f2279e182cfd48ad954e014e44a8de05e375a8610f271bdfdc5e1a25d5916",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Write only a bound recovery plan in the control directory; never run recovery.",
+        "definitions": {
+          "main": 13
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "importlib.util",
+          "json",
+          "pathlib"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module"
+        ],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/performance_probe_20261119/frame_threads_probe.py",
+        "sha256": "e78bc5a03a095ba1f23a78c2509dce842f322323ce34baa59126bddeb7dbb601",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Read-only benchmark: exact original temporal report, ordered frame execution.\n\nNothing imports this experiment in the running campaign. The candidate function\nis generated from the SHA-bound original method, changing only validation's\nduplicate first query and dispatch; all reduction/report code remains verbatim.",
+        "definitions": {
+          "sha": 33,
+          "make_check": 37,
+          "rss_bytes": 66,
+          "measured": 73,
+          "main": 98
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "concurrent.futures",
+          "hashlib",
+          "inspect",
+          "json",
+          "numpy",
+          "os",
+          "pathlib",
+          "register_stations",
+          "resource",
+          "statistics",
+          "sys",
+          "textwrap",
+          "threading",
+          "time",
+          "visibility_evidence"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_resume_698"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/performance_probe_20261119/generated_candidate.py",
+        "sha256": "ddd919c229129888e7326c827db555f6fd656beb528e9e1ef31816a980b1b573",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": null,
+        "definitions": {
+          "check": 1
+        },
+        "main_guard": false,
+        "imports": [],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/performance_probe_20261119/pair_thread_bench.py",
+        "sha256": "bdb9c24876592e668f378bf9e4f777e34412de57cc6ab382a488cd4e4723ed75",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": null,
+        "definitions": {
+          "run_one": 31,
+          "digest": 32
+        },
+        "main_guard": false,
+        "imports": [
+          "concurrent.futures",
+          "hashlib",
+          "hdmap_common.pcd_io",
+          "json",
+          "numpy",
+          "os",
+          "pathlib",
+          "register_stations",
+          "resource",
+          "sys",
+          "time",
+          "visibility_evidence"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_visibility_698",
+          "/home/cnne/codex/campus_four_runs_20261118"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/performance_probe_20261119/traversal_bench.py",
+        "sha256": "8f1711b34e19410998d488d742dce1163f0e8ec40a86c9241c3c37d943807b99",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": null,
+        "definitions": {},
+        "main_guard": false,
+        "imports": [
+          "final_ray_model_validation",
+          "final_surface_visibility",
+          "hashlib",
+          "json",
+          "numpy",
+          "os",
+          "pathlib",
+          "register_stations",
+          "resource",
+          "sys",
+          "time",
+          "visibility_evidence"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_visibility_698",
+          "/home/cnne/codex/campus_four_runs_20261118"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/probe_fixed_reader.py",
+        "sha256": "0cc8440d8965247f755a4fa9497fb6ec89472f7c7f544f9aec7e3697a348ae9b",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Verify isolated fixed readers on first real frame; no station import.",
+        "definitions": {
+          "sha": 17,
+          "main": 21
+        },
+        "main_guard": true,
+        "imports": [
+          "hashlib",
+          "import_vehicle_bags",
+          "json",
+          "pathlib",
+          "rclpy.serialization",
+          "rosbag2_py",
+          "sensor_msgs.msg",
+          "sys",
+          "visibility_evidence"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/probe_jazzy_compatibility.py",
+        "sha256": "6106b0ec29e1cfc91bff6f50e77b52774ab714a343a575c34e6b06b9fc5a7346",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Decode one PointCloud2 with the existing Humble APIs; no import/registration.",
+        "definitions": {
+          "sha": 18,
+          "main": 22
+        },
+        "main_guard": true,
+        "imports": [
+          "hashlib",
+          "import_vehicle_bags",
+          "json",
+          "numpy",
+          "pathlib",
+          "rclpy.serialization",
+          "rosbag2_py",
+          "sensor_msgs.msg",
+          "sys"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/home/cnne/codex/campus_three_runs_20261117"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/review_fusion_ast.py",
+        "sha256": "e219eef24a9f1b8d4a91a7586c7c48fd1ee00627151f170045a650b54eb1c464",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Verify that approved lifecycle edits leave numerical AST unchanged.",
+        "definitions": {
+          "dump": 11,
+          "Normalize": 15
+        },
+        "main_guard": false,
+        "imports": [
+          "ast",
+          "copy",
+          "hashlib",
+          "json",
+          "pathlib"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/review_fusion_kernel_equivalence.py",
+        "sha256": "6b40624a029cd0f5f6243ed7dac53bba8cfad3d64cac1d99bff3b151aec9f162",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Independent small numerical fixtures, no real clouds or fusion stage.",
+        "definitions": {
+          "load": 13,
+          "exact": 21,
+          "pieces": 45
+        },
+        "main_guard": false,
+        "imports": [
+          "copy",
+          "hashlib",
+          "importlib.util",
+          "json",
+          "numpy",
+          "pathlib",
+          "types"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module"
+        ],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/run_graph_append_tests.py",
+        "sha256": "19a7792cdde8ae10c0e771c711ca685ce68f636369bffec84fc35d5683b956ac",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Run graph tests with the existing immutable campaign wrapper test fixture.",
+        "definitions": {
+          "bound_fixture": 15
+        },
+        "main_guard": true,
+        "imports": [
+          "importlib",
+          "pathlib",
+          "sys",
+          "test_candidate_recovery_wrapper",
+          "unittest"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/home/cnne/codex/campus_three_runs_20261117"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/stationary_qc.py",
+        "sha256": "c4f35e8324db3235397968cc8b66cc466dbcc1b4c6c26ff10938459f8236797b",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Post-import, hash-bound first/last visibility diagnostic; never a motion gate.",
+        "definitions": {
+          "load_module": 19,
+          "sha": 30,
+          "verify": 38,
+          "preflight": 44,
+          "worker": 92,
+          "full_frame_metadata": 98,
+          "run": 120,
+          "main": 173
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "collections",
+          "concurrent.futures",
+          "datetime",
+          "hashlib",
+          "importlib.util",
+          "json",
+          "multiprocessing",
+          "pathlib",
+          "re",
+          "sys"
+        ],
+        "execution_calls": [
+          "load_module",
+          "spec.loader.exec_module"
+        ],
+        "fixed_data_paths": [
+          "/home/cnne/codex/campus_three_runs_20261117"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/surface_fast_probe_20261119/footprint_real_benchmark.py",
+        "sha256": "96d5051a83d437f400039ea38403330ff23f49ca588304284b85a7a4f08684df",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Profile actual late-progress directions; isolate the LocalPatch-only change.",
+        "definitions": {
+          "module": 26,
+          "main": 32
+        },
+        "main_guard": true,
+        "imports": [
+          "cProfile",
+          "final_surface_visibility",
+          "importlib.util",
+          "io",
+          "json",
+          "numpy",
+          "pathlib",
+          "pstats",
+          "ray_consistency",
+          "register_stations",
+          "resource",
+          "sys",
+          "time",
+          "visibility_evidence"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module"
+        ],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_resume_698"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/surface_fast_probe_20261119/point_threads_probe.py",
+        "sha256": "d440fdcbbed76f354db88c70bdcc93ccd51f8db05f702d90e65d46b7f7e08a2a",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": null,
+        "definitions": {
+          "check": 26
+        },
+        "main_guard": false,
+        "imports": [
+          "concurrent.futures",
+          "final_surface_visibility",
+          "hashlib",
+          "json",
+          "numpy",
+          "os",
+          "pathlib",
+          "ray_consistency",
+          "register_stations",
+          "resource",
+          "sys",
+          "time",
+          "visibility_evidence"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_parallel_698",
+          "/home/cnne/codex/campus_four_runs_20261118"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/surface_fast_probe_20261119/reverse_gate_real_benchmark.py",
+        "sha256": "d35cf508c771beca0fc12bd55312a224288380291ca88a79c42b2e6973d14765",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": null,
+        "definitions": {
+          "load": 13
+        },
+        "main_guard": false,
+        "imports": [
+          "final_ray_model_validation",
+          "final_surface_visibility",
+          "hashlib",
+          "importlib.util",
+          "json",
+          "numpy",
+          "os",
+          "pathlib",
+          "register_stations",
+          "sys",
+          "time",
+          "visibility_evidence"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module"
+        ],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_parallel_698",
+          "/home/cnne/codex/campus_four_runs_20261118"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/surface_fast_resume_20261119/controller.py",
+        "sha256": "74a33c1c933093233b3c8bc0be8e6f31acff8069a0e3c372daa0bad966bb80e9",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Bound final-visibility recheck; zero new pairs, registration only, no release.",
+        "definitions": {
+          "bound_failure": 33,
+          "collector_evidence": 48,
+          "verify_final_only_sources": 124,
+          "verify_sources": 151,
+          "validate_parent": 165,
+          "resume_command": 200,
+          "recovery_contract": 217,
+          "prepare": 234,
+          "verify_context": 257,
+          "registration_acceptance": 288,
+          "execute": 387,
+          "main": 416
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "ast",
+          "candidate_recovery",
+          "copy",
+          "csv",
+          "fcntl",
+          "hashlib",
+          "importlib.util",
+          "joint_registration",
+          "json",
+          "math",
+          "os",
+          "pathlib",
+          "subprocess",
+          "sys"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module",
+          "subprocess.Popen"
+        ],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/surface_fast_resume_20261119/freeze_source.py",
+        "sha256": "281598858e1ac661cba6b22fa397ef5630228dc6d76b2f3b702c8aa1b3e1e147",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Bind the completed reviewed final-only source; no preparation or execution.",
+        "definitions": {
+          "main": 13
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "importlib.util",
+          "json",
+          "pathlib"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module"
+        ],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/surface_fast_resume_20261119/make_plan.py",
+        "sha256": "891f2279e182cfd48ad954e014e44a8de05e375a8610f271bdfdc5e1a25d5916",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Write only a bound recovery plan in the control directory; never run recovery.",
+        "definitions": {
+          "main": 13
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "importlib.util",
+          "json",
+          "pathlib"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module"
+        ],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/visibility_repair_20261119/finish_saved_initial_pose.py",
+        "sha256": "3e0a6f26138a3202a7dd1db8b98f8a7856b58f75142aa720fcd839fc2c22f24d",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Complete pose serialization from the already exactly reproduced initial mode.",
+        "definitions": {},
+        "main_guard": false,
+        "imports": [
+          "replay_checked_pose"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/visibility_repair_20261119/local_conflict_statistics.py",
+        "sha256": "229dd6c1a6efeb6dd64513671a3816e032642741950d31321f6565521aad0af9",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Fixed-pose descriptive neighborhoods; no pose estimation or acceptance.",
+        "definitions": {
+          "stat": 12,
+          "main": 17
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "json",
+          "numpy",
+          "pathlib",
+          "register_stations",
+          "scipy.spatial",
+          "sys",
+          "time",
+          "visibility_evidence"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_resume_698/build_report.json"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/visibility_repair_20261119/model_audit/evaluate_calibrated_final_surface.py",
+        "sha256": "d11974b6a4be277c7cac4f90b094a0c98552282d0d658630882874f8fdfc3a56",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Reevaluate the fixed 80 controls and all four original failure directions.",
+        "definitions": {
+          "main": 13
+        },
+        "main_guard": true,
+        "imports": [
+          "collections",
+          "final_surface_visibility",
+          "json",
+          "numpy",
+          "pathlib",
+          "real_conflict_patch_probe",
+          "time"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/visibility_repair_20261119/model_audit/final_surface_visibility.py",
+        "sha256": "73deadaf755fca0e45fdb0152c39cfb264f3a38e8f9cf980bc53708c19c2775f",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Final-graph-only conditional finite-surface/actual-beam confirmation.\n\nNever import this from pair workers. Original angular rejection is only a\ncandidate. Unknown surface/edge/hole evidence is counted, never certified as\nvisible or accurate. XYZ does not establish opacity or semantic permanence.",
+        "definitions": {
+          "_require": 31,
+          "_LocalPatch": 35,
+          "_cone": 138,
+          "_source_trees": 146,
+          "audit_query": 154,
+          "final_direction_check": 189
+        },
+        "main_guard": false,
+        "imports": [
+          "collections",
+          "copy",
+          "hashlib",
+          "json",
+          "numpy",
+          "ray_consistency",
+          "scipy.spatial",
+          "visibility_evidence"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/visibility_repair_20261119/model_audit/real_conflict_patch_probe.py",
+        "sha256": "c2c7b8ec21406195027206e10ab03240ded00da597c0edcc540cb4011297fe94",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Fixed-pose audit of EVERY original persistent conflict in four directions.\n\nThis does not replace any graph check, remove points, or accept a map. All local\nprototype parameters are fixed before the run; no search for favorable settings.",
+        "definitions": {
+          "sha": 33,
+          "candidate_rays": 40,
+          "classify": 49,
+          "audit_point": 64,
+          "main": 107
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "collections",
+          "hashlib",
+          "json",
+          "numpy",
+          "pathlib",
+          "register_stations",
+          "scipy.spatial",
+          "surface_crossing_prototype",
+          "sys",
+          "time",
+          "visibility_evidence"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_resume_698"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/visibility_repair_20261119/model_audit/real_identity_displacement_controls.py",
+        "sha256": "249a7a02f4aa66e6736b2cbd7722a03b08983f620e532b1c04ec756043f0fb92",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Independent real-surface controls; never selects from conflict masks.",
+        "definitions": {
+          "select_centers": 18,
+          "raw_statistics": 42,
+          "main": 53
+        },
+        "main_guard": true,
+        "imports": [
+          "collections",
+          "json",
+          "numpy",
+          "pathlib",
+          "real_conflict_patch_probe",
+          "scipy.spatial",
+          "time"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/visibility_repair_20261119/model_audit/surface_crossing_prototype.py",
+        "sha256": "25cf5a8622ce12ecc1059f198062da10ebc1d850e5383a83b111c72630698da9",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Experimental finite-patch/actual-beam evidence core, never map acceptance.\n\nInput points must be a LOCAL raw-observed source surface in one common frame.\nShort-edge triangles are conditional interpolation, not proof of solid material:\nunobserved sub-resolution perforations cannot be ruled out from XYZ alone.\nNo project module imports this prototype. Original pair gates remain unchanged.",
+        "definitions": {
+          "LocalSurfacePatch": 12,
+          "assess_patch": 84
+        },
+        "main_guard": false,
+        "imports": [
+          "numpy",
+          "scipy.spatial"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/visibility_repair_20261119/model_audit/synthetic_visibility_probe.py",
+        "sha256": "e1e7811713c4dd477462ac7ee3ab94cb5f8491f29e55edef031f4d6194468461",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Read-only numerical counterexamples: no real poses, clouds or gates changed.",
+        "definitions": {
+          "wall": 15,
+          "temporal": 20,
+          "actual_ray_rectangle_hits": 29,
+          "run": 36
+        },
+        "main_guard": true,
+        "imports": [
+          "hashlib",
+          "json",
+          "numpy",
+          "pathlib",
+          "sys",
+          "visibility_evidence"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/home/cnne/codex/campus_four_runs_20261118/graph_recovery_source_20261119"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/visibility_repair_20261119/plot_local_structures.py",
+        "sha256": "b2748d308ff3bfc8c9bab24548d53d193a31189511ffefdaa6a5983df48f4094",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Inspect local dimensionality and plot raw overlap at the fixed rejected pose.",
+        "definitions": {
+          "patch_stats": 11,
+          "crop": 29,
+          "main": 34
+        },
+        "main_guard": true,
+        "imports": [
+          "local_conflict_statistics",
+          "matplotlib",
+          "matplotlib.pyplot"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_resume_698/build_report.json"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/visibility_repair_20261119/replay_checked_pose.py",
+        "sha256": "e4ee059d1c767644e0c01a572a12a006fc3667d6b6fb569fd5cb94b74b0a109e",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Recover the already selected failed model, without new pairs or all-pairs rays.",
+        "definitions": {
+          "sha": 21,
+          "safe": 28,
+          "exact": 32,
+          "save": 36,
+          "Captured": 42,
+          "main": 46
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "candidate_recovery",
+          "hashlib",
+          "joint_hypotheses",
+          "joint_registration",
+          "json",
+          "numpy",
+          "pathlib",
+          "register_stations",
+          "sys",
+          "time",
+          "traceback"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_resume_698"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/visibility_repair_20261119/reproduce_two_pair_rays.py",
+        "sha256": "eef1199503b8a1411ccd5e30d88c1f0e2d802fb61057d5ef49b3b023691b0d4c",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Re-evaluate only the four directions that rejected the saved failed model.",
+        "definitions": {
+          "main": 19
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "hashlib",
+          "json",
+          "numpy",
+          "pathlib",
+          "ray_consistency",
+          "register_stations",
+          "sys",
+          "time",
+          "visibility_evidence"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261119_resume_698"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/visibility_resume_20261119/controller.py",
+        "sha256": "1709e0a04ac8ab331a1c6e2cd838a4902874f0a78f324b621f4dd1b3fa55bf9c",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Bound final-visibility recheck; zero new pairs, registration only, no release.",
+        "definitions": {
+          "bound_failure": 33,
+          "collector_evidence": 48,
+          "verify_final_only_sources": 124,
+          "verify_sources": 151,
+          "validate_parent": 165,
+          "resume_command": 200,
+          "recovery_contract": 217,
+          "prepare": 234,
+          "verify_context": 257,
+          "registration_acceptance": 288,
+          "execute": 361,
+          "main": 390
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "ast",
+          "candidate_recovery",
+          "copy",
+          "csv",
+          "fcntl",
+          "hashlib",
+          "importlib.util",
+          "joint_registration",
+          "json",
+          "math",
+          "os",
+          "pathlib",
+          "subprocess",
+          "sys"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module",
+          "subprocess.Popen"
+        ],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/visibility_resume_20261119/freeze_source.py",
+        "sha256": "281598858e1ac661cba6b22fa397ef5630228dc6d76b2f3b702c8aa1b3e1e147",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Bind the completed reviewed final-only source; no preparation or execution.",
+        "definitions": {
+          "main": 13
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "importlib.util",
+          "json",
+          "pathlib"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module"
+        ],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_four_runs_20261118/visibility_resume_20261119/make_plan.py",
+        "sha256": "891f2279e182cfd48ad954e014e44a8de05e375a8610f271bdfdc5e1a25d5916",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Write only a bound recovery plan in the control directory; never run recovery.",
+        "definitions": {
+          "main": 13
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "importlib.util",
+          "json",
+          "pathlib"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module"
+        ],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_four_runs_20261118_698"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/check_v5_plane_interiors.py",
+        "sha256": "3782ee5a3f5c2c105303d32ae4089373e63aeb652d40cdddf60a29eb3bea9e1c",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Fixed-pose point-to-plane interior/edge discrimination; no registration.",
+        "definitions": {
+          "stats": 25,
+          "fit_patch": 29,
+          "series": 46,
+          "summarize": 57,
+          "analyze": 71,
+          "main": 103
+        },
+        "main_guard": true,
+        "imports": [
+          "datetime",
+          "json",
+          "matplotlib",
+          "matplotlib.pyplot",
+          "numpy",
+          "pathlib",
+          "ray_consistency",
+          "scipy.spatial",
+          "sys",
+          "visibility_evidence"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117/stations",
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117_component515_v5_20261118/registration",
+          "/home/cnne/codex/campus_three_runs_20261117"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/compare_ray_bounds_real33.py",
+        "sha256": "8e39a78720dfa2cabcbfb806bf0206d93d5d835b084f98b4a3d867b1e84585df",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Read-only same-data comparison of original versus certified bounded graph veto.",
+        "definitions": {},
+        "main_guard": false,
+        "imports": [
+          "csv",
+          "hashlib",
+          "importlib.util",
+          "json",
+          "numpy",
+          "pathlib",
+          "ray_model_validation",
+          "register_stations",
+          "scipy.spatial.transform",
+          "sys",
+          "time"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module"
+        ],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/real_first33_v4_20261116/stations/station_clouds.json",
+          "/data/HD_Map_Generation_Stop_Go_Results/real_first33_v51_20261117"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/compare_ray_bounds_real33_final.py",
+        "sha256": "826f689d4b2bd3496fc15f351def9cd17236ed27ca9a6bd1c35bd709e877e4f7",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Read-only same-data comparison of original versus certified bounded graph veto.",
+        "definitions": {},
+        "main_guard": false,
+        "imports": [
+          "csv",
+          "hashlib",
+          "importlib.util",
+          "json",
+          "numpy",
+          "pathlib",
+          "ray_model_validation",
+          "register_stations",
+          "scipy.spatial.transform",
+          "sys",
+          "time"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module"
+        ],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/real_first33_v4_20261116/stations/station_clouds.json",
+          "/data/HD_Map_Generation_Stop_Go_Results/real_first33_v51_20261117"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/compare_ray_graph_acceleration_real33.py",
+        "sha256": "9343ed4d8a7d649f4c2525f427e53691fdf82cf675353a6a1f09694024dbe08c",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Read-only graph veto equivalence: conservative bounds and one-way short circuit.",
+        "definitions": {},
+        "main_guard": false,
+        "imports": [
+          "csv",
+          "hashlib",
+          "importlib.util",
+          "json",
+          "numpy",
+          "pathlib",
+          "ray_model_validation",
+          "register_stations",
+          "scipy.spatial.transform",
+          "sys",
+          "time"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module"
+        ],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/real_first33_v4_20261116/stations/station_clouds.json",
+          "/data/HD_Map_Generation_Stop_Go_Results/real_first33_v51_20261117"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/component_recovery/controller.py",
+        "sha256": "9ad81ab4edc696fa841dfb1a5b174e364aba50da387f4b923982b71154b7e63f",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Explicit, staged recovery of the one approved whole-component shape.\n\nThis controller is inert until explicitly invoked. It never changes the parent\nbuild, bags or extracted evidence. A successful result is a partial candidate\nmap, with independent validation still not run.",
+        "definitions": {
+          "require": 31,
+          "now": 36,
+          "sha": 40,
+          "read_bound": 48,
+          "write": 55,
+          "normal": 66,
+          "decode_arguments": 76,
+          "verify_policy": 93,
+          "modules": 105,
+          "stop_evidence": 116,
+          "check_stopped": 124,
+          "output_safety": 134,
+          "complete_components": 145,
+          "bind_visibility": 171,
+          "inspect_parent": 190,
+          "registration_command": 275,
+          "recovery_args": 297,
+          "prepare": 308,
+          "verify_context": 383,
+          "registration_acceptance": 432,
+          "fusion_command": 492,
+          "fusion_acceptance": 498,
+          "_execute_stage_locked": 532,
+          "execute_stage": 577,
+          "main": 584
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "collections",
+          "copy",
+          "csv",
+          "datetime",
+          "fcntl",
+          "hashlib",
+          "importlib",
+          "json",
+          "math",
+          "os",
+          "pathlib",
+          "re",
+          "subprocess",
+          "sys",
+          "types",
+          "uuid",
+          "visibility_evidence"
+        ],
+        "execution_calls": [
+          "subprocess.Popen",
+          "subprocess.run"
+        ],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/component_recovery_v5/controller.py",
+        "sha256": "17f937b9edd91c261b1128fe74073f7d9ae049f142e797c0834efb6e60983514",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Explicit, staged recovery of the one approved whole-component shape.\n\nThis controller is inert until explicitly invoked. It never changes the parent\nbuild, bags or extracted evidence. A successful result is a partial candidate\nmap, with independent validation still not run.",
+        "definitions": {
+          "require": 31,
+          "now": 36,
+          "sha": 40,
+          "read_bound": 48,
+          "write": 55,
+          "normal": 66,
+          "decode_arguments": 76,
+          "verify_policy": 93,
+          "modules": 106,
+          "stop_evidence": 117,
+          "check_stopped": 125,
+          "output_safety": 135,
+          "complete_components": 146,
+          "bind_visibility": 172,
+          "inspect_parent": 191,
+          "registration_command": 276,
+          "recovery_args": 298,
+          "prepare": 309,
+          "verify_context": 384,
+          "registration_acceptance": 433,
+          "fusion_command": 493,
+          "fusion_acceptance": 499,
+          "_execute_stage_locked": 533,
+          "execute_stage": 578,
+          "main": 585
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "collections",
+          "copy",
+          "csv",
+          "datetime",
+          "fcntl",
+          "hashlib",
+          "importlib",
+          "json",
+          "math",
+          "os",
+          "pathlib",
+          "re",
+          "subprocess",
+          "sys",
+          "types",
+          "uuid",
+          "visibility_evidence"
+        ],
+        "execution_calls": [
+          "subprocess.Popen",
+          "subprocess.run"
+        ],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/fast_retry/freeze_checkpoint_prefix.py",
+        "sha256": "30a040bbadc4140657945cb563d531c2e6c5a9d3ebbe44e4c76db1ff0175e11e",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Freeze a continuous checkpoint prefix only after its source service stopped.",
+        "definitions": {
+          "main": 12
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "datetime",
+          "pathlib",
+          "registration_checkpoint_launcher",
+          "subprocess"
+        ],
+        "execution_calls": [
+          "subprocess.run"
+        ],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/fast_retry/registration_checkpoint_launcher.py",
+        "sha256": "bdb2cc6045cd47380f51684f6a91e6c63fd5275b25752715e8131cd8e6491656",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Back up pair results, optionally replaying a strictly bound stopped prefix.",
+        "definitions": {
+          "require": 27,
+          "sha256": 32,
+          "canonical": 40,
+          "_pairs": 45,
+          "valid_digest": 53,
+          "valid_boot_id": 57,
+          "read_json": 66,
+          "restore_exact": 78,
+          "same_args": 134,
+          "_full_file_set": 142,
+          "validate_old_bindings": 148,
+          "checkpoint_files": 216,
+          "make_plan": 225,
+          "validate_record": 264,
+          "PrefixResume": 278,
+          "exact_json": 369,
+          "atomic_json": 407,
+          "PairCheckpoints": 433,
+          "verify_binding": 537,
+          "main": 545
+        },
+        "main_guard": true,
+        "imports": [
+          "__future__",
+          "argparse",
+          "base64",
+          "datetime",
+          "hashlib",
+          "importlib",
+          "joint_registration",
+          "json",
+          "math",
+          "numpy",
+          "os",
+          "pathlib",
+          "struct",
+          "sys",
+          "tempfile",
+          "uuid"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/fast_retry/run_registration_resource_stage.py",
+        "sha256": "29ce5549741546a49582d6fd39911eb11f7776b582f90b74ad4a417cbd35482d",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Run the existing bound registration stage with measured resource settings.\n\nThe original campaign runner and extraction bindings remain immutable. This\nadapter records the actual worker/cache settings and the diagnostic checkpoint\nlauncher in the same build report; no numerical thresholds are changed.",
+        "definitions": {
+          "adapt": 17,
+          "main": 61
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "pathlib",
+          "run_campaign",
+          "sys"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/fast_retry_review_probe.py",
+        "sha256": "af8c046914a760d04e44277b58a813e594843c300b3beb4a4ca2f7dd95f04eac",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Independent read-only-code negative tests; every mutation uses a temp fixture.",
+        "definitions": {
+          "fixture": 22
+        },
+        "main_guard": false,
+        "imports": [
+          "candidate_recovery",
+          "checkpoint_resume",
+          "contextlib",
+          "copy",
+          "freeze_checkpoint_prefix",
+          "importlib",
+          "io",
+          "json",
+          "os",
+          "pathlib",
+          "registration_checkpoint_launcher",
+          "shutil",
+          "sys",
+          "test_checkpoint_prefix_resume",
+          "types",
+          "unittest.mock"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/fast_retry_review_probe_v2.py",
+        "sha256": "3ea0919e7cd611990c582e3036ba665982d90728c5e6932302a2f60357f4231c",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Independent read-only-code negative tests; every mutation uses a temp fixture.",
+        "definitions": {
+          "fixture": 22
+        },
+        "main_guard": false,
+        "imports": [
+          "candidate_recovery",
+          "contextlib",
+          "copy",
+          "freeze_checkpoint_prefix",
+          "importlib",
+          "io",
+          "json",
+          "os",
+          "pathlib",
+          "registration_checkpoint_launcher",
+          "shutil",
+          "sys",
+          "test_checkpoint_prefix_resume",
+          "types",
+          "unittest.mock"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/freeze_registration_source.py",
+        "sha256": "39dddcac5871fcfd8ef46eb5fef6a7d70ce4df64a43b1ea66f0b234eb63cc1b8",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Freeze reviewed graph source only after the real-data equivalence passes.",
+        "definitions": {},
+        "main_guard": false,
+        "imports": [
+          "datetime",
+          "hashlib",
+          "json",
+          "pathlib",
+          "re"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/full_temporal_qc.py",
+        "sha256": "fb857eebd34e62b8eca70f967bb0a2873c0c4c3845e1e0044b57d74b09b8d87c",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Incremental read-only first/last raw-frame QC for every completed import.\n\nDiagnostic review flags never remove a station or certify motion/rain absence.",
+        "definitions": {
+          "now": 24,
+          "sha": 25,
+          "read_bound": 30,
+          "write": 35,
+          "code_bindings": 39,
+          "weather_label": 42,
+          "validate_and_compute": 51,
+          "main": 118
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "concurrent.futures",
+          "datetime",
+          "hashlib",
+          "json",
+          "multiprocessing",
+          "numpy",
+          "os",
+          "pathlib",
+          "rain_sample_qc",
+          "sys",
+          "time",
+          "zoneinfo"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117/stations",
+          "/home/cnne/codex/campus_three_runs_20261117"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/graph_global_tree_probe_v5.py",
+        "sha256": "d5f6ea10b086a2f0f354b3b90ce7c98cd64b79bb1ac960cf54fb5e05f1c38812",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Development-only global tree proposal probe, not a map acceptance run.",
+        "definitions": {},
+        "main_guard": false,
+        "imports": [
+          "candidate_recovery",
+          "joint_hypotheses",
+          "json",
+          "numpy",
+          "pathlib",
+          "sys",
+          "time"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117_component515_20261118/registration/joint_candidates.json"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/graph_local_refinement_probe_v5.py",
+        "sha256": "e5234586bdd61141edfdee143db0060cfa92aa818e683b7cd85b20aa64cc0036",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Optimize saved local graph proposals only; no geometry or raw-ray calls.",
+        "definitions": {},
+        "main_guard": false,
+        "imports": [
+          "candidate_recovery",
+          "joint_hypotheses",
+          "json",
+          "numpy",
+          "pathlib",
+          "register_stations",
+          "sys",
+          "time",
+          "types"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117_component515_20261118/registration/joint_candidates.json"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/graph_scalability_probe_v5.py",
+        "sha256": "5b16bc2b9402358e68e09fc28ce6e4ff4f62044b9fae5f457e3bfcf5b0981162",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Graph-only scale probe; consumes saved matrices, never clouds or pair code.",
+        "definitions": {},
+        "main_guard": false,
+        "imports": [
+          "candidate_recovery",
+          "joint_hypotheses",
+          "json",
+          "numpy",
+          "os",
+          "pathlib",
+          "sys",
+          "time",
+          "types"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117_component515_20261118/registration/joint_candidates.json"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/graph_tree_bound_probe_v5.py",
+        "sha256": "5ac2c4e827d1f88af112cf60e65d92ece60ff652802dd097fff13a1492094ce2",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Conservative proposal-bound experiment; no registration/point-cloud calls.",
+        "definitions": {
+          "prepare_bound": 10,
+          "translation_upper_bound": 22,
+          "main": 58
+        },
+        "main_guard": true,
+        "imports": [
+          "candidate_recovery",
+          "inspect",
+          "joint_hypotheses",
+          "json",
+          "numpy",
+          "pathlib",
+          "sys",
+          "time"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117_component515_20261118/registration/joint_candidates.json"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/graph_v5_real_validation.py",
+        "sha256": "06ac71f27d048b28a6916b475838becc88fca7706996414b649e18cb056343f9",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Saved-candidate graph validation only; exports no accepted map or poses CSV.",
+        "definitions": {
+          "sha": 14,
+          "sources": 15
+        },
+        "main_guard": false,
+        "imports": [
+          "candidate_recovery",
+          "contextlib",
+          "hashlib",
+          "joint_hypotheses",
+          "joint_registration",
+          "json",
+          "numpy",
+          "pathlib",
+          "register_stations",
+          "sys",
+          "time",
+          "types"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117_component515_20261118/registration/joint_candidates.json"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/inspect_raw_ray_rejections.py",
+        "sha256": "b8cd4fdae467159983142bd3ed8a6684e0cba052aa3d14b1339c672aa8f95864",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Read-only fixed-pose evidence trace: never invokes registration or changes a gate.",
+        "definitions": {
+          "decode": 24,
+          "stat": 35,
+          "transform_detail": 40,
+          "trace": 46,
+          "plot_pair": 79,
+          "main": 101
+        },
+        "main_guard": true,
+        "imports": [
+          "base64",
+          "datetime",
+          "hashlib",
+          "json",
+          "math",
+          "matplotlib",
+          "matplotlib.pyplot",
+          "numpy",
+          "pathlib",
+          "ray_consistency",
+          "scipy.spatial",
+          "sys",
+          "visibility_evidence",
+          "zoneinfo"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117/stations",
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117_retry01/registration/pair_checkpoints",
+          "/home/cnne/codex/campus_three_runs_20261117"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/inspect_v5_post_surface_conflicts.py",
+        "sha256": "6df8fa08ad1f7bc63ad98837d89c4aab3894711786da7f1428fe0b37db22227f",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Trace 3 already-rejected pairs using hash-bound exact accepted surface poses.",
+        "definitions": {
+          "stat": 23,
+          "describe": 27,
+          "plane_trace": 36,
+          "trace": 60,
+          "plot": 83,
+          "main": 104
+        },
+        "main_guard": true,
+        "imports": [
+          "datetime",
+          "hashlib",
+          "json",
+          "matplotlib",
+          "matplotlib.pyplot",
+          "numpy",
+          "pathlib",
+          "ray_consistency",
+          "scipy.spatial",
+          "sys",
+          "visibility_evidence",
+          "zoneinfo"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117/stations",
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117_component515_v5_20261118/registration",
+          "/home/cnne/codex/campus_three_runs_20261117"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/inventory_metadata.py",
+        "sha256": "e456aedf316b6edfa6f388afc609a27965c25f64e5bbedb3e393fa699a66490b",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": null,
+        "definitions": {},
+        "main_guard": false,
+        "imports": [
+          "collections",
+          "datetime",
+          "hashlib",
+          "json",
+          "pathlib",
+          "statistics",
+          "yaml",
+          "zoneinfo"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Data",
+          "/data/HD_Map_Generation_Stop_Go_Results/real_partial_20261116_170132/stations/import_report.json",
+          "/home/cnne/codex/campus_three_runs_20261117"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/parallel_import.py",
+        "sha256": "fc1c00c0251e85f56bcaa033fc93a93e2d431df57175a13894458d75672b3f23",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "One-off parallel orchestration of the project's unchanged stationary importer.\n\nRequires an explicit capture manifest and a fresh /data output directory. Every\nstation is checkpointed; failures remain in the report and fail the whole run.\nOnly complete sessions receive usable station_clouds.json manifests. No resume,\nautomatic station deletion, numerical filtering or registration is implemented.",
+        "definitions": {
+          "sha": 26,
+          "write_json": 34,
+          "now": 42,
+          "load_project": 46,
+          "source_bindings": 61,
+          "verify_bindings": 71,
+          "checkpoint_directory": 78,
+          "failed_checkpoint": 82,
+          "import_one": 103,
+          "read_checkpoint": 152,
+          "verify_station_files": 174,
+          "session_manifest": 196,
+          "run_import": 212,
+          "main": 322
+        },
+        "main_guard": true,
+        "imports": [
+          "__future__",
+          "argparse",
+          "collections",
+          "concurrent.futures",
+          "datetime",
+          "hashlib",
+          "importlib",
+          "json",
+          "multiprocessing",
+          "os",
+          "pathlib",
+          "sys",
+          "tempfile",
+          "types"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/quiet_stage_monitor.py",
+        "sha256": "63414c5c6cb566d4d31a72901dfe5475d1768ac5f346b8fc0a8d92aa1366bbae",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Read-only local polling; emit one event when a mapping service stops.",
+        "definitions": {
+          "main": 10
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "datetime",
+          "json",
+          "pathlib",
+          "subprocess",
+          "time"
+        ],
+        "execution_calls": [
+          "subprocess.run"
+        ],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/rain_sample_qc.py",
+        "sha256": "2f95106133d24c4f4651fd573aadb12307792601bad77e2082d7f1d3f9dc3e4d",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Read-only nine-bag sample; no rain labels are used as point rejection rules.",
+        "definitions": {
+          "quantile": 22,
+          "histogram": 27,
+          "stats": 31,
+          "static_diagnostic": 57,
+          "main": 81
+        },
+        "main_guard": true,
+        "imports": [
+          "datetime",
+          "hashlib",
+          "import_vehicle_bags",
+          "json",
+          "numpy",
+          "open3d",
+          "pathlib",
+          "rclpy.serialization",
+          "rosbag2_py",
+          "scipy.spatial",
+          "scipy.spatial.transform",
+          "sensor_msgs.msg",
+          "sys",
+          "time"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/home/cnne/codex/campus_three_runs_20261117"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/registration_checkpoint_launcher.py",
+        "sha256": "03cb0447766af558abd61c99dfe4af385dc4d8921cb81a4a1d48c01007034069",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Back up unchanged pair-generator results; this is not a resume mechanism.",
+        "definitions": {
+          "sha256": 18,
+          "exact_json": 26,
+          "atomic_json": 64,
+          "PairCheckpoints": 90,
+          "verify_binding": 165,
+          "main": 172
+        },
+        "main_guard": true,
+        "imports": [
+          "__future__",
+          "argparse",
+          "base64",
+          "datetime",
+          "hashlib",
+          "importlib",
+          "json",
+          "math",
+          "numpy",
+          "os",
+          "pathlib",
+          "struct",
+          "sys",
+          "tempfile"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/run_campaign.py",
+        "sha256": "b17973e7d14c95d694201689f453d9e0421d364b393a015869a3544329b1dbe2",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Bound, staged execution of the 516-station campaign; never publishes a map.",
+        "definitions": {
+          "sha": 16,
+          "write": 22,
+          "now": 26,
+          "verify_sources": 28,
+          "verify_inputs": 32,
+          "execute": 40,
+          "main": 56
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "build_vehicle_map",
+          "datetime",
+          "hashlib",
+          "json",
+          "os",
+          "pathlib",
+          "subprocess",
+          "sys"
+        ],
+        "execution_calls": [
+          "subprocess.Popen"
+        ],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/run_registration_resource_stage.py",
+        "sha256": "cdfffbdc34fc6ccfcc40a822d1308f463e8520cc18cdc58d5799c6ac240f2c46",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Run the existing bound registration stage with measured resource settings.\n\nThe original campaign runner and extraction bindings remain immutable. This\nadapter records the actual worker/cache settings and the diagnostic checkpoint\nlauncher in the same build report; no numerical thresholds are changed.",
+        "definitions": {
+          "adapt": 16,
+          "main": 48
+        },
+        "main_guard": true,
+        "imports": [
+          "pathlib",
+          "run_campaign",
+          "sys"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/run_retry_campaign.py",
+        "sha256": "d476b7e82172bf1476a081b8e20ed2c145ddfdeb1838b9b55f7be1e5b46ab596",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Separate retry after an observed terminated process; reuse verified extraction.\n\nThe interrupted registration and all its checkpoints remain untouched. Only its\nstale running report is marked interrupted, with its previous bytes preserved.\nThis retry recomputes candidate pairs and never pretends partial work completed.",
+        "definitions": {
+          "prepare": 23,
+          "main": 95
+        },
+        "main_guard": true,
+        "imports": [
+          "copy",
+          "datetime",
+          "json",
+          "pathlib",
+          "run_campaign",
+          "run_registration_resource_stage",
+          "sys"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117",
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117_retry01"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/structure_coverage_probe_v5.py",
+        "sha256": "e000a143c29d2b1f146c112fefaba5ec356d8a59adcf01b63ac4276f40e8bcf8",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Read-only local factor eligibility at already recorded poses; no optimization.",
+        "definitions": {
+          "sha": 21,
+          "plain": 29,
+          "compact": 41,
+          "main": 61
+        },
+        "main_guard": true,
+        "imports": [
+          "collections",
+          "hashlib",
+          "json",
+          "numpy",
+          "pathlib",
+          "register_stations",
+          "stable_structure_constraints",
+          "sys",
+          "time",
+          "types",
+          "unittest.mock"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117_component515_v5_20261118"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/structure_coverage_probe_v6.py",
+        "sha256": "0704c6acbb688bc3484d5911397a08a981dbedd0b314fa382e00b88dffeb6cac",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Fixed-pose scheduling/qualification experiment; no optimizer or map export.",
+        "definitions": {
+          "sha": 20,
+          "plain": 28,
+          "main": 40
+        },
+        "main_guard": true,
+        "imports": [
+          "hashlib",
+          "importlib.util",
+          "json",
+          "numpy",
+          "pathlib",
+          "register_stations",
+          "stable_structure_constraints",
+          "sys",
+          "time",
+          "types"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module"
+        ],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117_component515_v5_20261118"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/structure_height_counterexamples_v6.py",
+        "sha256": "b16dcb7e15ec56bb06b81883c423bf1b6cd9901f80481cfd6d2291eb003cb92f",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Analytic true-height scenarios; diagnosis only, no real-pose correction.",
+        "definitions": {
+          "Cache": 10,
+          "road": 17,
+          "evaluate": 22,
+          "main": 42
+        },
+        "main_guard": true,
+        "imports": [
+          "json",
+          "numpy",
+          "structure_coverage_probe_v6",
+          "types"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/structure_neighbor_coverage_probe_v5.py",
+        "sha256": "18adf57b2e272c4e163056da64c0674816e721586163359fd4fac8dcc57acd7a",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Fixed-pose, original-gate eligibility for conflict endpoints and +/-1 stops.",
+        "definitions": {
+          "main": 14
+        },
+        "main_guard": true,
+        "imports": [
+          "itertools",
+          "json",
+          "numpy",
+          "pathlib",
+          "structure_coverage_probe_v5",
+          "time",
+          "types",
+          "unittest.mock"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/structure_surface_identity_probe_v6.py",
+        "sha256": "367f37ad46a2cb9124ed447495a24d6625133b473648649725f4ce46bc8e1a5a",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Fixed-pose support evidence; no physical-surface identity certification.",
+        "definitions": {
+          "main": 12
+        },
+        "main_guard": true,
+        "imports": [
+          "collections",
+          "json",
+          "numpy",
+          "pathlib",
+          "structure_coverage_probe_v6",
+          "types"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/summarize_full_temporal_qc.py",
+        "sha256": "ac5a97b263b4a3f2dc79f8de537ac0908e4794304d94f8ffb7e2a76d87afee9c",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Summarize hash-bound station diagnostics and small importer metadata only.",
+        "definitions": {
+          "digest": 22,
+          "bound_json": 26,
+          "distribution": 34,
+          "ratio": 41,
+          "metadata_row": 45,
+          "summarize_group": 109,
+          "main": 140
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "collections",
+          "datetime",
+          "hashlib",
+          "json",
+          "numpy",
+          "pathlib",
+          "zoneinfo"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117/stations",
+          "/home/cnne/codex/campus_three_runs_20261117"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/thread_probe/compare_metrics.py",
+        "sha256": "83bfe4b6730a97b0804dcc8a64f7cc2e5fd91e20cb85c90298a51b8590275176",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Small result-only comparison; never reruns geometric computations.",
+        "definitions": {
+          "compare": 11
+        },
+        "main_guard": true,
+        "imports": [
+          "json",
+          "math",
+          "numpy",
+          "pathlib",
+          "probe_pair"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117/registration/pair_checkpoints/000010.json"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/thread_probe/probe_pair.py",
+        "sha256": "cced224c2803726164376b8d476a50d72cfbc60fe6c7a8ea8a48f5a8ad7ade71",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Two explicitly selected single-pair native-thread probes, no production writes.",
+        "definitions": {
+          "sha": 26,
+          "write": 30,
+          "read_inputs": 34,
+          "restore": 44,
+          "libraries": 62,
+          "child": 68,
+          "sample": 118,
+          "monitor": 132
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "base64",
+          "hashlib",
+          "importlib.util",
+          "joint_registration",
+          "json",
+          "numpy",
+          "os",
+          "pathlib",
+          "register_stations",
+          "registration_checkpoint_launcher",
+          "resource",
+          "subprocess",
+          "sys",
+          "time"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module",
+          "subprocess.Popen"
+        ],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117/registration",
+          "/home/cnne/miniconda3/envs/streampetr-nucarla/lib/python3.10/site-packages/threadpoolctl.py"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/thread_probe/probe_tbb_pair.py",
+        "sha256": "3a1ae0fa227cdeb7d9d53742a2abdaae6a65ad590036f186502fd962a251bcf4",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Two explicitly selected single-pair native-thread probes, no production writes.",
+        "definitions": {
+          "sha": 27,
+          "write": 31,
+          "read_inputs": 35,
+          "restore": 45,
+          "libraries": 63,
+          "child": 69,
+          "sample": 136,
+          "monitor": 150
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "base64",
+          "ctypes",
+          "hashlib",
+          "importlib.util",
+          "joint_registration",
+          "json",
+          "numpy",
+          "os",
+          "pathlib",
+          "register_stations",
+          "registration_checkpoint_launcher",
+          "resource",
+          "subprocess",
+          "sys",
+          "time"
+        ],
+        "execution_calls": [
+          "spec.loader.exec_module",
+          "subprocess.Popen"
+        ],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/campus_three_runs_20261117/registration",
+          "/home/cnne/.local/lib/python3.10/site-packages/open3d/libtbb.so.12",
+          "/home/cnne/miniconda3/envs/streampetr-nucarla/lib/python3.10/site-packages/threadpoolctl.py"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/thread_probe/small_kernel.py",
+        "sha256": "d3edc6fa91af6a7e807b5b47cb35ff6d1d2f98f9134f07503260b79f1cddefef",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Confirm the actual bundled TBB library honors its public control object.",
+        "definitions": {
+          "measure": 23
+        },
+        "main_guard": false,
+        "imports": [
+          "ctypes",
+          "hashlib",
+          "json",
+          "open3d",
+          "os",
+          "pathlib",
+          "time"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/home/cnne/.local/lib/python3.10/site-packages/open3d/libtbb.so.12"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/move_mapping_workspace_20261120.py",
+        "sha256": "96d17ab8e6a44f9c19a76bfc9db585660783c847cf3e9cb4151be8eccd38b120",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Relocate the complete active Stop-Go dependency closure with hardlink aliases.",
+        "definitions": {
+          "sha": 17,
+          "inventory": 25,
+          "compatibility_tree": 41,
+          "main": 54
+        },
+        "main_guard": true,
+        "imports": [
+          "datetime",
+          "hashlib",
+          "json",
+          "os",
+          "pathlib",
+          "shutil"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/home/cnne/codex",
+          "/home/cnne/workplace/HD_Map_Generation_Stop_Go"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_build_20261116_170132/run_build.py",
+        "sha256": "5ae77ad97c3dbf99d3ada539573611ac94f5008485528c72a93d09b0ad2611bb",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Run the explicitly selected real captures and persist execution status.",
+        "definitions": {
+          "save": 21
+        },
+        "main_guard": false,
+        "imports": [
+          "datetime",
+          "json",
+          "os",
+          "pathlib",
+          "subprocess"
+        ],
+        "execution_calls": [
+          "subprocess.Popen"
+        ],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_build_20261116_170132/trash_confirmed_short_bag.py",
+        "sha256": "e606c7ef6ebf2e76d8105a726a1b74bb5ae9768cf08461443f70f7be6c7bf25a",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Remove only the user-authorized, previously excluded short capture.",
+        "definitions": {
+          "digest": 14,
+          "main": 21
+        },
+        "main_guard": true,
+        "imports": [
+          "datetime",
+          "hashlib",
+          "json",
+          "os",
+          "pathlib",
+          "subprocess"
+        ],
+        "execution_calls": [
+          "subprocess.run"
+        ],
+        "fixed_data_paths": [
+          "/data/.Trash",
+          "/data/HD_Map_Generation_Stop_Go_Data/run01/S000_20261116_113207"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/audit_raw_patch_sides.py",
+        "sha256": "8eb51d411a0436c27f1f70bd3d03854efe2f921f18629711f265428f95a49a76",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Append sensor-side evidence for existing plane patches; no fitting.",
+        "definitions": {
+          "sha": 13,
+          "safe": 15,
+          "summarize": 22,
+          "main": 34
+        },
+        "main_guard": true,
+        "imports": [
+          "hashlib",
+          "json",
+          "numpy",
+          "pathlib"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/home/cnne/codex/real_capture_recovery_20261116"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/audit_station_motion.py",
+        "sha256": "115c34a273f77835120b044c3bd324c060af801363a34e384500d984a2b548ed",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Read-only sampled intra-bag movement audit; never a map acceptance gate.",
+        "definitions": {
+          "pose_summary": 21,
+          "cloud": 25,
+          "register": 30,
+          "main": 42
+        },
+        "main_guard": true,
+        "imports": [
+          "hashlib",
+          "import_vehicle_bags",
+          "json",
+          "numpy",
+          "open3d",
+          "os",
+          "pathlib",
+          "rclpy.serialization",
+          "rosbag2_py",
+          "scipy.spatial.transform",
+          "sensor_msgs.msg",
+          "sys",
+          "time"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/real_partial_20261116_170132/stations/import_report.json",
+          "/home/cnne/codex/real_capture_build_20261116_170132/frozen_project/tools/stop_go"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/build_components_from_cache.py",
+        "sha256": "60d9f9ed4a2ee09c559e68d1a92edfb68090c19e645b6f749a14c94d130943b6",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Build separate candidate maps from complete, verified connected components.\n\nNo relative placement between components is inferred. Existing raw bags and the\noriginal failed build remain untouched. Numerical gates are inherited verbatim.",
+        "definitions": {
+          "digest": 23,
+          "write": 30,
+          "timestamp": 36,
+          "components": 39,
+          "main": 59
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "concurrent.futures",
+          "copy",
+          "datetime",
+          "hashlib",
+          "json",
+          "os",
+          "pathlib",
+          "subprocess",
+          "sys"
+        ],
+        "execution_calls": [
+          "subprocess.Popen"
+        ],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/real_partial_20261116_170132"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/diagnose_height_yaw96.py",
+        "sha256": "1d4da352c8c3d686850e89419eb5c6335f7039f0a1714d62d0c5b12378a15100",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Frozen-code diagnostics with expanded proposals and unchanged quality gates.",
+        "definitions": {
+          "init_worker": 24,
+          "run_pair": 31,
+          "main": 38
+        },
+        "main_guard": true,
+        "imports": [
+          "concurrent.futures",
+          "datetime",
+          "hashlib",
+          "joint_registration",
+          "json",
+          "multiprocessing",
+          "os",
+          "pathlib",
+          "register_stations",
+          "sys",
+          "time",
+          "types"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/real_partial_20261116_170132",
+          "/home/cnne/codex/real_capture_build_20261116_170132/frozen_project",
+          "/home/cnne/codex/real_capture_recovery_20261116/height_yaw96_diagnostic"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/diagnose_preoptimizer_ray_modes_33.py",
+        "sha256": "67662fe51049882ea18601a1320b20abfc8340ce758b466ac7652db67f1c717c",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Inspect both ambiguous 33-station modes without approving either one.",
+        "definitions": {
+          "save": 21,
+          "trajectory_metrics": 26,
+          "main": 40
+        },
+        "main_guard": true,
+        "imports": [
+          "datetime",
+          "diagnose_preoptimizer_rays_33",
+          "hashlib",
+          "joint_hypotheses",
+          "joint_registration",
+          "json",
+          "matplotlib",
+          "matplotlib.pyplot",
+          "numpy",
+          "os",
+          "pathlib",
+          "register_stations",
+          "sys",
+          "time",
+          "types"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/home/cnne/codex/real_capture_recovery_20261116/preoptimizer_ray_modes_33"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/diagnose_preoptimizer_rays_33.py",
+        "sha256": "29288aec79cdaf0aadd2f45d929b27e496874613f2425ca3b4dfaf2d32156e1e",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Diagnostic only: compare unchanged ray gates before/after original optimizer.\n\nNo station poses CSV, fusion input, map, or release certificate is produced.\nThe pre-optimizer ray validator is bypassed only to obtain the diagnostic\ninitialization; the exact validator is run both before and after optimization.",
+        "definitions": {
+          "save": 28,
+          "residuals": 33,
+          "main": 47
+        },
+        "main_guard": true,
+        "imports": [
+          "datetime",
+          "hashlib",
+          "joint_hypotheses",
+          "joint_registration",
+          "json",
+          "numpy",
+          "os",
+          "pathlib",
+          "register_stations",
+          "sys",
+          "time",
+          "types"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/real_partial_components_20261116_v2/segment_a_33_stations",
+          "/home/cnne/codex/real_capture_build_20261116_170132/frozen_project",
+          "/home/cnne/codex/real_capture_recovery_20261116/preoptimizer_ray_diagnostic_33.json"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/diagnose_preoptimizer_rays_61.py",
+        "sha256": "0c2ec08f76f96a25bd3be9f0b67aa9a3c235b5bd39b7cc7f6ba69d2073cface2",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Diagnostic only: optimize the rejected 61-node model, then rerun original gates.\n\nNever exports station poses, a map, or a successful build report. The production\npipeline and its failed artifacts are left untouched.",
+        "definitions": {
+          "digest": 26,
+          "dump": 32,
+          "pair_ray": 41,
+          "main": 50
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "candidate_recovery",
+          "cycle_hypotheses",
+          "hashlib",
+          "joint_hypotheses",
+          "joint_registration",
+          "json",
+          "numpy",
+          "os",
+          "pathlib",
+          "register_stations",
+          "sys",
+          "time"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/real_partial_components_20261116_v2/segment_b_61_stations"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/plot_station_near_surface.py",
+        "sha256": "377905b2b163d98be167829892f15ae7f0be3e305a19e070c69a8ba27e7f4137",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Compare three imported local-frame clouds using identical plotting rules.",
+        "definitions": {},
+        "main_guard": false,
+        "imports": [
+          "hashlib",
+          "hdmap_common.pcd_io",
+          "json",
+          "matplotlib",
+          "matplotlib.cm",
+          "matplotlib.colors",
+          "matplotlib.pyplot",
+          "numpy",
+          "os",
+          "pathlib",
+          "sys"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/real_partial_20261116_170132/stations/sessions/run01/station_clouds.json",
+          "/home/cnne/codex/real_capture_build_20261116_170132/frozen_project/tools"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/plot_unvalidated_modes.py",
+        "sha256": "0e96f281d80bc22439239c8c0f655fa859d680723cac99bcdfb49d3cc343bf2f",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Render diagnostic XY coordinates received over stdin; do not save poses.",
+        "definitions": {},
+        "main_guard": false,
+        "imports": [
+          "json",
+          "matplotlib",
+          "matplotlib.pyplot",
+          "numpy",
+          "os",
+          "pathlib",
+          "sys"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/preview_component_61.py",
+        "sha256": "95ec7087bbbcd9747aa579d96d6caf949f1dd9dc6da31204800db0964e163c0e",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Generate an explicitly limited local-map preview without changing build data.",
+        "definitions": {
+          "digest": 26,
+          "main": 32
+        },
+        "main_guard": true,
+        "imports": [
+          "csv",
+          "datetime",
+          "hashlib",
+          "hdmap_common.pcd_io",
+          "json",
+          "math",
+          "matplotlib",
+          "matplotlib.colors",
+          "matplotlib.pyplot",
+          "numpy",
+          "os",
+          "pathlib",
+          "sys"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/real_partial_components_20261116_v3/segment_b_61_stations"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/probe_bridge_candidates.py",
+        "sha256": "70791fca44645c3b78c601c91506da32ce4e6e0d6ea7db88a9d72ed70f8c1f65",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Compose rejected partial-view fits only as proposals; recheck full clouds.",
+        "definitions": {
+          "partial_proposals": 21,
+          "main": 34
+        },
+        "main_guard": true,
+        "imports": [
+          "argparse",
+          "joint_registration",
+          "json",
+          "numpy",
+          "os",
+          "pathlib",
+          "register_stations",
+          "sys",
+          "time"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/real_partial_20261116_170132",
+          "/home/cnne/codex/real_capture_build_20261116_170132/frozen_project"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/raw_frame_review/extract_frames.py",
+        "sha256": "83091da5938ff13c05eebbc961583b2396f3abdc27b6dd5a2b0b5766f62a64ec",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Copy verified raw PointCloud2 frames for conflict review, without editing bags.",
+        "definitions": {
+          "sha": 17,
+          "main": 23
+        },
+        "main_guard": true,
+        "imports": [
+          "datetime",
+          "hashlib",
+          "import_vehicle_bags",
+          "json",
+          "numpy",
+          "pathlib",
+          "rclpy.serialization",
+          "rosbag2_py",
+          "sensor_msgs.msg",
+          "sys"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/real_partial_20261116_170132/stations/import_report.json"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/raw_frame_review/plot_raw_context.py",
+        "sha256": "6a82d567d2f61f3ccf39a701b6f41232140ea8dbed58bd73d5b524810f318431",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Raw-frame projections under unvalidated diagnostic poses, not a map.",
+        "definitions": {
+          "points": 16,
+          "sample": 23,
+          "main": 26
+        },
+        "main_guard": true,
+        "imports": [
+          "json",
+          "matplotlib",
+          "matplotlib.pyplot",
+          "numpy",
+          "pathlib"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/raw_frame_review/ray_review/compare_full_source_rays.py",
+        "sha256": "1b70d373270d1c99d15947b6e394831e20802bcba0e137da19581f9a00adedbf",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Whole-source diagnostic control, without preselecting old contradictions.\n\nUses unchanged source station clouds, 20,000-point sampling, fixed diagnostic\nposes, and the same five target raw frames. Does not rerun or approve a map.",
+        "definitions": {
+          "main": 20
+        },
+        "main_guard": true,
+        "imports": [
+          "compare_raw_frame_rays",
+          "datetime",
+          "json",
+          "numpy",
+          "os",
+          "pathlib",
+          "time"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/raw_frame_review/ray_review/compare_raw_frame_rays.py",
+        "sha256": "adfec7fda361001a765d79090c4d82ae212a322cb203fc4ea255eadec7969e74",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Diagnostic only: revisit existing flagged points in five raw frames per bag.\n\nFixed previously estimated poses and previously flagged point subsets are used.\nNo production code, thresholds, data, poses, or approval status are changed.\nAbsent directional support is unknown, never inferred free space.",
+        "definitions": {
+          "sha": 30,
+          "quantiles": 34,
+          "frequency": 43,
+          "raw_xyz": 47,
+          "evaluate": 60,
+          "main": 131
+        },
+        "main_guard": true,
+        "imports": [
+          "datetime",
+          "hashlib",
+          "json",
+          "numpy",
+          "os",
+          "pathlib",
+          "ray_consistency",
+          "register_stations",
+          "scipy.spatial",
+          "sys",
+          "time"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/real_partial_20261116_170132/build_report.json"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/raw_frame_review/review_temporal_all_frames.py",
+        "sha256": "a589deb27b1a3754223580e6a8dffa65e2e73e446b961fc6839e5a0d8c8a4231",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Read only S0027 once in sequence and track existing regional return support.\n\nNo semantic object classification, ray free-space claim, map update, or motion\ninference is made. No whole frame is saved. Missing neighborhood support is\nunknown; only its timing and persistence are measured.",
+        "definitions": {
+          "valid_xyz": 25,
+          "support": 37,
+          "summarize": 50,
+          "main": 102
+        },
+        "main_guard": true,
+        "imports": [
+          "datetime",
+          "extract_frames",
+          "json",
+          "numpy",
+          "os",
+          "pathlib",
+          "rclpy.serialization",
+          "rosbag2_py",
+          "scipy.spatial",
+          "sensor_msgs.msg",
+          "time"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/raw_frame_review/review_temporal_region.py",
+        "sha256": "00b0386ad52c9e5d76578de8e8628dee3d38f45b55fea9e63f58492dc6f9ad82",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Exploratory S0027 return-change region; missing returns are not free space.",
+        "definitions": {
+          "main": 15
+        },
+        "main_guard": true,
+        "imports": [
+          "datetime",
+          "hashlib",
+          "json",
+          "matplotlib",
+          "matplotlib.pyplot",
+          "numpy",
+          "pathlib",
+          "plot_raw_context",
+          "scipy.spatial"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/raw_pose_review.py",
+        "sha256": "c4de6a41520bc815b58b88e878ceeb1469ac7073d4112802b11c995a26a362ce",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Bounded raw-frame pose diagnostic, with temporal/spatial reuse disclosed.",
+        "definitions": {
+          "safe": 21,
+          "write": 29,
+          "sha": 32,
+          "xyz": 34,
+          "cloud": 40,
+          "moved": 45,
+          "pose": 47,
+          "fit": 51,
+          "station_motion": 58,
+          "parity": 68,
+          "training_mask": 70,
+          "fit_plane": 74,
+          "grouping": 82,
+          "stable_patches": 88,
+          "residual_stats": 114,
+          "raw_metrics": 120,
+          "pair_review": 128,
+          "main": 183
+        },
+        "main_guard": true,
+        "imports": [
+          "collections",
+          "hashlib",
+          "json",
+          "numpy",
+          "open3d",
+          "os",
+          "pathlib",
+          "scipy.spatial",
+          "scipy.spatial.transform",
+          "time"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/home/cnne/codex/real_capture_recovery_20261116"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/summarize_raw_pose_review.py",
+        "sha256": "c04636e62e6f47b8cb5a3e9c690ff266673b2283e9574a54ab7f0e6063a6cad9",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Summarize already computed diagnostics without changing any registration.",
+        "definitions": {
+          "main": 8
+        },
+        "main_guard": true,
+        "imports": [
+          "json",
+          "numpy",
+          "pathlib"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/home/cnne/codex/real_capture_recovery_20261116/raw_frame_review/pose_review"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/u_route_followup/export_diagnostic_poses.py",
+        "sha256": "f80ca265a6e0f860505bd02b21a30c280db8f5c301af12f8bb7b5edf386a914d",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Export mode-0 diagnostic matrices only, never official station poses.\n\nCopies the unchanged candidate preparation, mode scoring, edge construction,\nand optimizer parameters of diagnose_preoptimizer_ray_modes_33.py. No ray\nvalidation, second-mode optimization, fusion, or plotting is performed here.",
+        "definitions": {
+          "sha256": 32,
+          "main": 36
+        },
+        "main_guard": true,
+        "imports": [
+          "datetime",
+          "hashlib",
+          "joint_hypotheses",
+          "joint_registration",
+          "json",
+          "numpy",
+          "os",
+          "pathlib",
+          "register_stations",
+          "sys",
+          "time",
+          "types"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/real_partial_components_20261116_v2/segment_a_33_stations",
+          "/home/cnne/codex/real_capture_build_20261116_170132/frozen_project",
+          "/home/cnne/codex/real_capture_recovery_20261116/diagnose_preoptimizer_ray_modes_33.py",
+          "/home/cnne/codex/real_capture_recovery_20261116/u_route_followup"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/u_route_followup/guided_pairs.py",
+        "sha256": "06240a058eb89f6955c3b8a25b691007d2b583c0c11bee9c33c5534024d24c1e",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Four diagnostic initial-pose registration checks; never approves a map.",
+        "definitions": {
+          "sha": 24,
+          "pair_old": 27,
+          "brief": 33,
+          "work": 44,
+          "main": 89
+        },
+        "main_guard": true,
+        "imports": [
+          "concurrent.futures",
+          "hashlib",
+          "joint_registration",
+          "json",
+          "numpy",
+          "os",
+          "pathlib",
+          "register_stations",
+          "sys",
+          "time",
+          "types"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/data/HD_Map_Generation_Stop_Go_Results/real_partial_20261116_170132/registration/joint_candidates.json",
+          "/data/HD_Map_Generation_Stop_Go_Results/real_partial_components_20261116_v3/segment_a_33_stations/registration/joint_candidates.json",
+          "/home/cnne/codex/real_capture_recovery_20261116"
+        ]
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/u_route_followup/locate_ray_conflicts.py",
+        "sha256": "88261280b484a1e979cb491cc8582bd7e21c8de3d3b5a7f501dbe8d887376775",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Localize existing ray flags without changing any pose or acceptance gate.",
+        "definitions": {
+          "sha": 20,
+          "quantiles": 24,
+          "localize": 31,
+          "main": 84
+        },
+        "main_guard": true,
+        "imports": [
+          "datetime",
+          "hashlib",
+          "json",
+          "numpy",
+          "os",
+          "pathlib",
+          "ray_consistency",
+          "register_stations",
+          "scipy.spatial",
+          "sys"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": []
+      },
+      {
+        "path": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/real_capture_recovery_20261116/u_route_followup/ray_model_audit/reproduce_angular_interpolation_limit.py",
+        "sha256": "dfc097357c0fb8547797a744a63968c3b8cba23f48f1d5580bc0c515904d4df6",
+        "review_scope": "entrypoint_static_inventory; functional classification requires findings above",
+        "module_docstring": "Exact-pose sampling counterexample, not an RS-EMX or real-map diagnosis.\n\nNo production source, thresholds, real bags, or estimated poses are modified.\nThe idealized point rays miss thin rods between sampled azimuth columns, while\nanother station samples the rods. Nearby background rays do not establish that\nthe intervening direction was observed free. This only exercises RayEvidence,\nnot the complete bidirectional / two-disjoint-pair model rejection rule.",
+        "definitions": {
+          "main": 26
+        },
+        "main_guard": true,
+        "imports": [
+          "json",
+          "numpy",
+          "pathlib",
+          "ray_consistency",
+          "sys"
+        ],
+        "execution_calls": [],
+        "fixed_data_paths": [
+          "/home/cnne/codex/real_capture_recovery_20261116/frozen_component_project_v3/tools/stop_go"
+        ]
+      }
+    ]
+  },
+  "fast_retry_alias_comparison": [
+    {
+      "original": "/home/cnne/codex/campus_three_runs_20261117/fast_retry/freeze_checkpoint_prefix.py",
+      "work_runs": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/fast_retry/freeze_checkpoint_prefix.py",
+      "same_bytes": true,
+      "same_inode": true
+    },
+    {
+      "original": "/home/cnne/codex/campus_three_runs_20261117/fast_retry/registration_checkpoint_launcher.py",
+      "work_runs": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/fast_retry/registration_checkpoint_launcher.py",
+      "same_bytes": true,
+      "same_inode": true
+    },
+    {
+      "original": "/home/cnne/codex/campus_three_runs_20261117/fast_retry/run_registration_resource_stage.py",
+      "work_runs": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/fast_retry/run_registration_resource_stage.py",
+      "same_bytes": true,
+      "same_inode": true
+    },
+    {
+      "original": "/home/cnne/codex/campus_three_runs_20261117/fast_retry/test_checkpoint_backup_compatibility.py",
+      "work_runs": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/fast_retry/test_checkpoint_backup_compatibility.py",
+      "same_bytes": true,
+      "same_inode": true
+    },
+    {
+      "original": "/home/cnne/codex/campus_three_runs_20261117/fast_retry/test_checkpoint_prefix_resume.py",
+      "work_runs": "/home/cnne/workplace/HD_Map_Generation_Stop_Go/work_runs/campus_three_runs_20261117/fast_retry/test_checkpoint_prefix_resume.py",
+      "same_bytes": true,
+      "same_inode": true
+    }
+  ],
+  "limitations": [
+    "本审计为静态与历史执行报告核查，不执行历史控制器或重建698站。",
+    "遍历全部代码路径并对127个外部辅助脚本提取入口/调用/固定数据依赖；没有宣称逐行验证所有历史实验。",
+    "优化副本可能仍由其他代理继续编辑；正式Clean审计时点以每条SHA为准。",
+    "未发现被正式调用的最终数值模块缺失，不代表所有实验功能都应迁移。"
+  ]
+}

@@ -1,0 +1,477 @@
+{
+  "scipy_version": "1.8.0",
+  "gpu_executed": false,
+  "full_mapping_started": false,
+  "points_scope": "Deterministic <=20k rows of saved imported station PCDs; no coarse voxelization/normals/FPFH/GICP. Both arms receive identical arrays.",
+  "timing_scope": "Whole height_yaw_hypotheses, including local cache allocation; file reads, sampling and output encoding excluded.",
+  "threads": 1,
+  "cases": [
+    {
+      "pair_index": 0,
+      "points": [
+        20000,
+        20000
+      ],
+      "runs": [
+        {
+          "repeat": 0,
+          "backend": "reference",
+          "seconds": 0.8296647750030388,
+          "complete_candidates_exact": true,
+          "count": 24,
+          "candidates_sha256": "0ea0d57ff2703b48f066fbd469404caa4a5d39b0a2a4652672d989c0e7484b7e",
+          "cache": {
+            "all_heights": {
+              "backend": "reference"
+            },
+            "elevated_structure": {
+              "backend": "reference"
+            }
+          }
+        },
+        {
+          "repeat": 0,
+          "backend": "cached-target",
+          "seconds": 0.6311160679979366,
+          "complete_candidates_exact": true,
+          "count": 24,
+          "candidates_sha256": "0ea0d57ff2703b48f066fbd469404caa4a5d39b0a2a4652672d989c0e7484b7e",
+          "cache": {
+            "all_heights": {
+              "calls": 288,
+              "hits": 264,
+              "misses": 24,
+              "reference_fallbacks": 0,
+              "evictions": 0,
+              "oversized_spectra_not_retained": 0,
+              "peak_retained_spectrum_bytes": 12523360,
+              "scipy_version": "1.8.0",
+              "verified_scipy_version": true,
+              "retained_spectra": 24,
+              "retained_spectrum_bytes": 12523360,
+              "maximum_spectrum_bytes": 33554432,
+              "target_snapshot_bytes": 486864
+            },
+            "elevated_structure": {
+              "calls": 288,
+              "hits": 264,
+              "misses": 24,
+              "reference_fallbacks": 0,
+              "evictions": 0,
+              "oversized_spectra_not_retained": 0,
+              "peak_retained_spectrum_bytes": 12523360,
+              "scipy_version": "1.8.0",
+              "verified_scipy_version": true,
+              "retained_spectra": 24,
+              "retained_spectrum_bytes": 12523360,
+              "maximum_spectrum_bytes": 33554432,
+              "target_snapshot_bytes": 486864
+            }
+          }
+        },
+        {
+          "repeat": 0,
+          "backend": "reference",
+          "seconds": 0.790678190998733,
+          "complete_candidates_exact": true,
+          "count": 24,
+          "candidates_sha256": "0ea0d57ff2703b48f066fbd469404caa4a5d39b0a2a4652672d989c0e7484b7e",
+          "cache": {
+            "all_heights": {
+              "backend": "reference"
+            },
+            "elevated_structure": {
+              "backend": "reference"
+            }
+          }
+        },
+        {
+          "repeat": 1,
+          "backend": "reference",
+          "seconds": 0.7844438699976308,
+          "complete_candidates_exact": true,
+          "count": 24,
+          "candidates_sha256": "0ea0d57ff2703b48f066fbd469404caa4a5d39b0a2a4652672d989c0e7484b7e",
+          "cache": {
+            "all_heights": {
+              "backend": "reference"
+            },
+            "elevated_structure": {
+              "backend": "reference"
+            }
+          }
+        },
+        {
+          "repeat": 1,
+          "backend": "cached-target",
+          "seconds": 0.6333031310059596,
+          "complete_candidates_exact": true,
+          "count": 24,
+          "candidates_sha256": "0ea0d57ff2703b48f066fbd469404caa4a5d39b0a2a4652672d989c0e7484b7e",
+          "cache": {
+            "all_heights": {
+              "calls": 288,
+              "hits": 264,
+              "misses": 24,
+              "reference_fallbacks": 0,
+              "evictions": 0,
+              "oversized_spectra_not_retained": 0,
+              "peak_retained_spectrum_bytes": 12523360,
+              "scipy_version": "1.8.0",
+              "verified_scipy_version": true,
+              "retained_spectra": 24,
+              "retained_spectrum_bytes": 12523360,
+              "maximum_spectrum_bytes": 33554432,
+              "target_snapshot_bytes": 486864
+            },
+            "elevated_structure": {
+              "calls": 288,
+              "hits": 264,
+              "misses": 24,
+              "reference_fallbacks": 0,
+              "evictions": 0,
+              "oversized_spectra_not_retained": 0,
+              "peak_retained_spectrum_bytes": 12523360,
+              "scipy_version": "1.8.0",
+              "verified_scipy_version": true,
+              "retained_spectra": 24,
+              "retained_spectrum_bytes": 12523360,
+              "maximum_spectrum_bytes": 33554432,
+              "target_snapshot_bytes": 486864
+            }
+          }
+        },
+        {
+          "repeat": 1,
+          "backend": "reference",
+          "seconds": 0.7957406240020646,
+          "complete_candidates_exact": true,
+          "count": 24,
+          "candidates_sha256": "0ea0d57ff2703b48f066fbd469404caa4a5d39b0a2a4652672d989c0e7484b7e",
+          "cache": {
+            "all_heights": {
+              "backend": "reference"
+            },
+            "elevated_structure": {
+              "backend": "reference"
+            }
+          }
+        },
+        {
+          "repeat": 2,
+          "backend": "reference",
+          "seconds": 0.8136864799962495,
+          "complete_candidates_exact": true,
+          "count": 24,
+          "candidates_sha256": "0ea0d57ff2703b48f066fbd469404caa4a5d39b0a2a4652672d989c0e7484b7e",
+          "cache": {
+            "all_heights": {
+              "backend": "reference"
+            },
+            "elevated_structure": {
+              "backend": "reference"
+            }
+          }
+        },
+        {
+          "repeat": 2,
+          "backend": "cached-target",
+          "seconds": 0.6265367820014944,
+          "complete_candidates_exact": true,
+          "count": 24,
+          "candidates_sha256": "0ea0d57ff2703b48f066fbd469404caa4a5d39b0a2a4652672d989c0e7484b7e",
+          "cache": {
+            "all_heights": {
+              "calls": 288,
+              "hits": 264,
+              "misses": 24,
+              "reference_fallbacks": 0,
+              "evictions": 0,
+              "oversized_spectra_not_retained": 0,
+              "peak_retained_spectrum_bytes": 12523360,
+              "scipy_version": "1.8.0",
+              "verified_scipy_version": true,
+              "retained_spectra": 24,
+              "retained_spectrum_bytes": 12523360,
+              "maximum_spectrum_bytes": 33554432,
+              "target_snapshot_bytes": 486864
+            },
+            "elevated_structure": {
+              "calls": 288,
+              "hits": 264,
+              "misses": 24,
+              "reference_fallbacks": 0,
+              "evictions": 0,
+              "oversized_spectra_not_retained": 0,
+              "peak_retained_spectrum_bytes": 12523360,
+              "scipy_version": "1.8.0",
+              "verified_scipy_version": true,
+              "retained_spectra": 24,
+              "retained_spectrum_bytes": 12523360,
+              "maximum_spectrum_bytes": 33554432,
+              "target_snapshot_bytes": 486864
+            }
+          }
+        },
+        {
+          "repeat": 2,
+          "backend": "reference",
+          "seconds": 0.7853273750006338,
+          "complete_candidates_exact": true,
+          "count": 24,
+          "candidates_sha256": "0ea0d57ff2703b48f066fbd469404caa4a5d39b0a2a4652672d989c0e7484b7e",
+          "cache": {
+            "all_heights": {
+              "backend": "reference"
+            },
+            "elevated_structure": {
+              "backend": "reference"
+            }
+          }
+        }
+      ],
+      "exact": true,
+      "reference_median_seconds": 0.7932094075003988,
+      "cached_median_seconds": 0.6311160679979366,
+      "speedup": 1.2568360206968967
+    },
+    {
+      "pair_index": 10,
+      "points": [
+        20000,
+        20000
+      ],
+      "runs": [
+        {
+          "repeat": 0,
+          "backend": "reference",
+          "seconds": 0.6999677330022678,
+          "complete_candidates_exact": true,
+          "count": 24,
+          "candidates_sha256": "db8d16a6feb4b48286da42261addb1bad7bceb68bbf21693682aeed42de00c37",
+          "cache": {
+            "all_heights": {
+              "backend": "reference"
+            },
+            "elevated_structure": {
+              "backend": "reference"
+            }
+          }
+        },
+        {
+          "repeat": 0,
+          "backend": "cached-target",
+          "seconds": 0.5561944020009832,
+          "complete_candidates_exact": true,
+          "count": 24,
+          "candidates_sha256": "db8d16a6feb4b48286da42261addb1bad7bceb68bbf21693682aeed42de00c37",
+          "cache": {
+            "all_heights": {
+              "calls": 288,
+              "hits": 268,
+              "misses": 20,
+              "reference_fallbacks": 0,
+              "evictions": 0,
+              "oversized_spectra_not_retained": 0,
+              "peak_retained_spectrum_bytes": 8593920,
+              "scipy_version": "1.8.0",
+              "verified_scipy_version": true,
+              "retained_spectra": 20,
+              "retained_spectrum_bytes": 8593920,
+              "maximum_spectrum_bytes": 33554432,
+              "target_snapshot_bytes": 390848
+            },
+            "elevated_structure": {
+              "calls": 288,
+              "hits": 268,
+              "misses": 20,
+              "reference_fallbacks": 0,
+              "evictions": 0,
+              "oversized_spectra_not_retained": 0,
+              "peak_retained_spectrum_bytes": 8593920,
+              "scipy_version": "1.8.0",
+              "verified_scipy_version": true,
+              "retained_spectra": 20,
+              "retained_spectrum_bytes": 8593920,
+              "maximum_spectrum_bytes": 33554432,
+              "target_snapshot_bytes": 390848
+            }
+          }
+        },
+        {
+          "repeat": 0,
+          "backend": "reference",
+          "seconds": 0.6905490400022245,
+          "complete_candidates_exact": true,
+          "count": 24,
+          "candidates_sha256": "db8d16a6feb4b48286da42261addb1bad7bceb68bbf21693682aeed42de00c37",
+          "cache": {
+            "all_heights": {
+              "backend": "reference"
+            },
+            "elevated_structure": {
+              "backend": "reference"
+            }
+          }
+        },
+        {
+          "repeat": 1,
+          "backend": "reference",
+          "seconds": 0.6878877759954776,
+          "complete_candidates_exact": true,
+          "count": 24,
+          "candidates_sha256": "db8d16a6feb4b48286da42261addb1bad7bceb68bbf21693682aeed42de00c37",
+          "cache": {
+            "all_heights": {
+              "backend": "reference"
+            },
+            "elevated_structure": {
+              "backend": "reference"
+            }
+          }
+        },
+        {
+          "repeat": 1,
+          "backend": "cached-target",
+          "seconds": 0.5540684459992917,
+          "complete_candidates_exact": true,
+          "count": 24,
+          "candidates_sha256": "db8d16a6feb4b48286da42261addb1bad7bceb68bbf21693682aeed42de00c37",
+          "cache": {
+            "all_heights": {
+              "calls": 288,
+              "hits": 268,
+              "misses": 20,
+              "reference_fallbacks": 0,
+              "evictions": 0,
+              "oversized_spectra_not_retained": 0,
+              "peak_retained_spectrum_bytes": 8593920,
+              "scipy_version": "1.8.0",
+              "verified_scipy_version": true,
+              "retained_spectra": 20,
+              "retained_spectrum_bytes": 8593920,
+              "maximum_spectrum_bytes": 33554432,
+              "target_snapshot_bytes": 390848
+            },
+            "elevated_structure": {
+              "calls": 288,
+              "hits": 268,
+              "misses": 20,
+              "reference_fallbacks": 0,
+              "evictions": 0,
+              "oversized_spectra_not_retained": 0,
+              "peak_retained_spectrum_bytes": 8593920,
+              "scipy_version": "1.8.0",
+              "verified_scipy_version": true,
+              "retained_spectra": 20,
+              "retained_spectrum_bytes": 8593920,
+              "maximum_spectrum_bytes": 33554432,
+              "target_snapshot_bytes": 390848
+            }
+          }
+        },
+        {
+          "repeat": 1,
+          "backend": "reference",
+          "seconds": 0.7021811170052388,
+          "complete_candidates_exact": true,
+          "count": 24,
+          "candidates_sha256": "db8d16a6feb4b48286da42261addb1bad7bceb68bbf21693682aeed42de00c37",
+          "cache": {
+            "all_heights": {
+              "backend": "reference"
+            },
+            "elevated_structure": {
+              "backend": "reference"
+            }
+          }
+        },
+        {
+          "repeat": 2,
+          "backend": "reference",
+          "seconds": 0.7233874300000025,
+          "complete_candidates_exact": true,
+          "count": 24,
+          "candidates_sha256": "db8d16a6feb4b48286da42261addb1bad7bceb68bbf21693682aeed42de00c37",
+          "cache": {
+            "all_heights": {
+              "backend": "reference"
+            },
+            "elevated_structure": {
+              "backend": "reference"
+            }
+          }
+        },
+        {
+          "repeat": 2,
+          "backend": "cached-target",
+          "seconds": 0.5477806449998752,
+          "complete_candidates_exact": true,
+          "count": 24,
+          "candidates_sha256": "db8d16a6feb4b48286da42261addb1bad7bceb68bbf21693682aeed42de00c37",
+          "cache": {
+            "all_heights": {
+              "calls": 288,
+              "hits": 268,
+              "misses": 20,
+              "reference_fallbacks": 0,
+              "evictions": 0,
+              "oversized_spectra_not_retained": 0,
+              "peak_retained_spectrum_bytes": 8593920,
+              "scipy_version": "1.8.0",
+              "verified_scipy_version": true,
+              "retained_spectra": 20,
+              "retained_spectrum_bytes": 8593920,
+              "maximum_spectrum_bytes": 33554432,
+              "target_snapshot_bytes": 390848
+            },
+            "elevated_structure": {
+              "calls": 288,
+              "hits": 268,
+              "misses": 20,
+              "reference_fallbacks": 0,
+              "evictions": 0,
+              "oversized_spectra_not_retained": 0,
+              "peak_retained_spectrum_bytes": 8593920,
+              "scipy_version": "1.8.0",
+              "verified_scipy_version": true,
+              "retained_spectra": 20,
+              "retained_spectrum_bytes": 8593920,
+              "maximum_spectrum_bytes": 33554432,
+              "target_snapshot_bytes": 390848
+            }
+          }
+        },
+        {
+          "repeat": 2,
+          "backend": "reference",
+          "seconds": 0.6885451600028318,
+          "complete_candidates_exact": true,
+          "count": 24,
+          "candidates_sha256": "db8d16a6feb4b48286da42261addb1bad7bceb68bbf21693682aeed42de00c37",
+          "cache": {
+            "all_heights": {
+              "backend": "reference"
+            },
+            "elevated_structure": {
+              "backend": "reference"
+            }
+          }
+        }
+      ],
+      "exact": true,
+      "reference_median_seconds": 0.6952583865022461,
+      "cached_median_seconds": 0.5540684459992917,
+      "speedup": 1.2548240050889576
+    }
+  ],
+  "input_sha256": {
+    "/home/cnne/codex/parallel_import_20261120/registration_cpu16_gpu1_v1/benchmark_station_clouds.json": "ffdd8c4cfd7ef8412e75c71f0c5a92a110e5e66abaf7c1f36d3ea0f2ed0ac76d",
+    "/data/HD_Map_Generation_Stop_Go_Results/four_runs_gpu_20261120_152105/stations/sessions/run01_01/S0001.pcd": "587618056d5e598dd3059ca8106facfcbe2a6c963a8f2b9821fbab0bf19006f8",
+    "/data/HD_Map_Generation_Stop_Go_Results/four_runs_gpu_20261120_152105/stations/sessions/run01_01/S0000.pcd": "3da1540f623b72d4cc359fdc84500d7d8dec6b7c43688c341e8f567679ef0515",
+    "/data/HD_Map_Generation_Stop_Go_Results/four_runs_gpu_20261120_152105/stations/sessions/run01_01/S0011.pcd": "88cffae6ff59c9127cc912dd8a7e8e88ca544bc023f4783a6557f4fd82c662bd",
+    "/data/HD_Map_Generation_Stop_Go_Results/four_runs_gpu_20261120_152105/stations/sessions/run01_01/S0010.pcd": "8e3296280d48edb11b92eaaca81c38554520f9694459ae5c4bedabc517dadaf1"
+  },
+  "all_inputs_verified_after": true,
+  "passed": true
+}

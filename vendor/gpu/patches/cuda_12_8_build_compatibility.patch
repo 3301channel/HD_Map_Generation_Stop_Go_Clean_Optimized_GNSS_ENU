@@ -1,0 +1,76 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index caf9174..b7702a8 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -169,6 +169,27 @@ if (NOT cuda_nvcc_target_flags)
+   set(CUDA_NVCC_FLAGS ${CUDA_NVCC_FLAGS} -arch=sm_52 -std=c++17)
+ endif ()
+ include_directories(${CUDA_INCLUDE_DIRS})
++# Keep the older Cupoch tuple API isolated from CUDA 12.8's Thrust tuple change.
++# This affects only this build; never replace headers in the system toolkit.
++if(CUPOCH_CCCL_ROOT)
++    foreach(component thrust/thrust/version.h cub/cub/version.cuh libcudacxx/include/cuda/std/tuple)
++        if(NOT EXISTS "${CUPOCH_CCCL_ROOT}/${component}")
++            message(FATAL_ERROR "Incomplete CUPOCH_CCCL_ROOT: ${component}")
++        endif()
++    endforeach()
++    include_directories(BEFORE
++        "${CUPOCH_CCCL_ROOT}/thrust"
++        "${CUPOCH_CCCL_ROOT}/cub"
++        "${CUPOCH_CCCL_ROOT}/libcudacxx/include")
++    # Legacy FindCUDA prepends CUDA_INCLUDE_DIRS to every generated NVCC call,
++    # independently of target include_directories(BEFORE).
++    set(CUDA_INCLUDE_DIRS
++        "${CUPOCH_CCCL_ROOT}/thrust"
++        "${CUPOCH_CCCL_ROOT}/cub"
++        "${CUPOCH_CCCL_ROOT}/libcudacxx/include"
++        ${CUDA_INCLUDE_DIRS})
++    message(STATUS "Isolated CCCL headers: ${CUPOCH_CCCL_ROOT}")
++endif()
+ set(CMAKE_CUDA_COMPILE_FEATURES cuda_std_17)
+ set(CUDA_NVCC_FLAGS ${CUDA_NVCC_FLAGS}
+     --expt-relaxed-constexpr
+@@ -198,4 +219,4 @@ include_directories(
+ 
+ include_directories(src)
+ add_subdirectory(src)
+-add_subdirectory(examples)
+\ No newline at end of file
++add_subdirectory(examples)
+diff --git a/src/cupoch/utility/helper.h b/src/cupoch/utility/helper.h
+index aa4c7f1..b2ee3cc 100644
+--- a/src/cupoch/utility/helper.h
++++ b/src/cupoch/utility/helper.h
+@@ -51,7 +51,11 @@ struct equal_to<Eigen::Matrix<int, Dim, 1>> {
+     typedef Eigen::Matrix<int, Dim, 1> second_argument_type;
+     typedef bool result_type;
+     // clang-format off
++#if defined(_CCCL_EXEC_CHECK_DISABLE)
++    _CCCL_EXEC_CHECK_DISABLE
++#else
+     __thrust_exec_check_disable__
++#endif
+     __host__ __device__ bool operator()(
+             const Eigen::Matrix<int, Dim, 1> &lhs,
+             const Eigen::Matrix<int, Dim, 1> &rhs) const {
+@@ -505,4 +509,4 @@ std::string &StripString(std::string &str,
+                          const std::string &chars = "\t\n\v\f\r ");
+ 
+ }  // namespace utility
+-}  // namespace cupoch
+\ No newline at end of file
++}  // namespace cupoch
+diff --git a/src/cupoch/utility/pinned_allocator.h b/src/cupoch/utility/pinned_allocator.h
+index c126e04..5122ec8 100644
+--- a/src/cupoch/utility/pinned_allocator.h
++++ b/src/cupoch/utility/pinned_allocator.h
+@@ -21,7 +21,8 @@
+ #pragma once
+ 
+ #include <thrust/detail/config.h>
+-#include <thrust/system/cuda/detail/guarded_cuda_runtime_api.h>
++// CUDA 12.8 removed this private Thrust forwarding header. Use the public API.
++#include <cuda_runtime_api.h>
+ #include <stdexcept>
+ #include <limits>
+ #include <string>

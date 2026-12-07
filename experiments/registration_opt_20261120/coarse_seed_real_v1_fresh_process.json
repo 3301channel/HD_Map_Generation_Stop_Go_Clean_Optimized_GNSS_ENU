@@ -1,0 +1,2179 @@
+{
+  "status": "complete",
+  "cpu_only": true,
+  "fine_registration_run": false,
+  "official_project_modified": false,
+  "seed_scheme": "pair-method-reset-v1",
+  "fresh_process": true,
+  "source_report": "/home/cnne/codex/parallel_import_20261120/registration_cpu16_gpu1_v1/throughput_report.json",
+  "source_report_sha256": "61dff2050c0a37461a8efdcdf0d3b994fe6b241cb8ccd95abc0276782da96856",
+  "input_sha256": {
+    "/data/HD_Map_Generation_Stop_Go_Results/four_runs_gpu_20261120_152105/stations/sessions/run01_01/S0005.pcd": "b711707c32e861e6daf6a1342fd3d732b0fff33fa95261db7d727230b72d476e",
+    "/data/HD_Map_Generation_Stop_Go_Results/four_runs_gpu_20261120_152105/stations/sessions/run01_01/S0006.pcd": "49186d8c5aa6fd1d8061ca81e184dc34db88a1b34b9e1154ebbefc86551b2961",
+    "/data/HD_Map_Generation_Stop_Go_Results/four_runs_gpu_20261120_152105/stations/sessions/run01_01/S0010.pcd": "8e3296280d48edb11b92eaaca81c38554520f9694459ae5c4bedabc517dadaf1",
+    "/data/HD_Map_Generation_Stop_Go_Results/four_runs_gpu_20261120_152105/stations/sessions/run01_01/S0011.pcd": "88cffae6ff59c9127cc912dd8a7e8e88ca544bc023f4783a6557f4fd82c662bd"
+  },
+  "source_sha256": {
+    "/home/cnne/codex/registration_opt_20261120/project/tools/hdmap_common/__init__.py": "89a818f60f10d07f01a6dc11a97679e378ce78b651f35ea2608f714d0922c916",
+    "/home/cnne/codex/registration_opt_20261120/project/tools/hdmap_common/pcd_io.py": "50d83e06cfe966bf69863f7bb1ebf3a2f6eb444ca2bc905f43b6079f964b26ed",
+    "/home/cnne/codex/registration_opt_20261120/project/tools/stop_go/motion_constraints.py": "0fe10a7abcd555c6004126be1fdf3cb974add692b7274a2518eeaa007178171d",
+    "/home/cnne/codex/registration_opt_20261120/project/tools/stop_go/pose_graph_optimizer.py": "4ee4962d8a2adf7745a0fd765dcffebaf3cd88305e39cc70f5a639d99409025d",
+    "/home/cnne/codex/registration_opt_20261120/project/tools/stop_go/target_fft_cache.py": "2e0739f4c3b7db2d078bdd615cc651e96ec92b621ad5f501ae4551377fe1088d",
+    "/home/cnne/codex/registration_opt_20261120/project/tools/stop_go/global_candidates.py": "6bc951128f56517465671ca2c4b839f8b855b6ca9a614cde9717401e0876f049",
+    "/home/cnne/codex/registration_opt_20261120/project/tools/stop_go/ray_consistency.py": "2643d6afa3374c7ced45b10408a7bc30fd67917c7437808b919c29466366ad8e",
+    "/home/cnne/codex/registration_opt_20261120/project/tools/stop_go/validation_backend.py": "6fdb2e26cff80f8aea133f83cbd3b0e3db981aedc4bd2fa236aa3b24b2b05547",
+    "/home/cnne/codex/registration_opt_20261120/project/tools/stop_go/mapping_backend.py": "1e730352973468d8f58106e6a300a82ae5f1dab5537b538d120a1f680ff091f7",
+    "/home/cnne/codex/registration_opt_20261120/project/tools/stop_go/cycle_hypotheses.py": "f72ebe29e9af8ad46dde90a7c37349fd209c6bd159fbe01664a32e67b82800bf",
+    "/home/cnne/codex/registration_opt_20261120/project/tools/stop_go/register_stations.py": "34abf2777fdb16bc33f1806833cbb945169736bed34774fd61f43722875aad38",
+    "/home/cnne/codex/registration_opt_20261120/validate_coarse_seed.py": "5b2c01709f92ff891fb2904406043f4ddb90a2a7b5e24457cc2a05e9711d2564"
+  },
+  "parameters": {
+    "session": [
+      [
+        "run01_01",
+        "/home/cnne/codex/parallel_import_20261120/registration_cpu16_gpu1_v1/benchmark_station_clouds.json"
+      ]
+    ],
+    "output_dir": "/home/cnne/codex/parallel_import_20261120/registration_cpu16_gpu1_v1/unused_registration_output",
+    "initialization": "physical-anchors",
+    "graph_selection": "joint",
+    "global_search": "height-yaw",
+    "ray_consistency": true,
+    "visibility_source": "raw-frames",
+    "stable_structure_constraints": false,
+    "maximum_structure_pairs": 12,
+    "maximum_ray_contradiction": 0.05,
+    "minimum_ray_support": 200,
+    "minimum_ray_contradictions": 20,
+    "height_yaw_candidates": 24,
+    "joint_exhaustive_cross_pairs": 100,
+    "joint_maximum_models": 4096,
+    "registration_workers": 1,
+    "backend": "cpu",
+    "validation_backend": "cpu",
+    "gpu_cache_targets": 4,
+    "resume_candidates": null,
+    "resume_build_report": null,
+    "resume_build_report_sha256": null,
+    "resume_failure_report_sha256": null,
+    "resume_pair_plan": null,
+    "resume_component": null,
+    "resume_append_plan": null,
+    "resume_append_plan_sha256": null,
+    "bootstrap_top_k": 5,
+    "cache_size": 32,
+    "motion_priors": null,
+    "random_seed": 0,
+    "coarse_voxel": 0.4,
+    "fine_voxel": 0.15,
+    "coarse_max_correspondence": 1.2,
+    "fine_max_correspondence": 0.4,
+    "minimum_fitness": 0.35,
+    "maximum_rmse": 0.25,
+    "maximum_reciprocal_translation": 0.1,
+    "maximum_reciprocal_rotation": 0.5,
+    "minimum_information_ratio": 1e-06,
+    "minimum_observability_ratio": 0.0001,
+    "ambiguity_translation": 0.5,
+    "ambiguity_rotation": 5.0,
+    "ambiguity_score_margin": 0.05,
+    "local_neighbor_span": 3,
+    "require_cross_session_redundancy": true,
+    "loop_radius": 20.0,
+    "minimum_loop_separation": 4,
+    "descriptor_top_k": 3,
+    "descriptor_minimum_similarity": 0.25,
+    "robust_loss_scale": 0.35,
+    "level_prior_deg": 0.5,
+    "maximum_post_translation": 0.3,
+    "maximum_post_rotation": 1.5,
+    "closed": false,
+    "_station_manifest_sha256": {
+      "/home/cnne/codex/parallel_import_20261120/registration_cpu16_gpu1_v1/benchmark_station_clouds.json": "ffdd8c4cfd7ef8412e75c71f0c5a92a110e5e66abaf7c1f36d3ea0f2ed0ac76d"
+    },
+    "coarse_workers": 0
+  },
+  "trials": [
+    {
+      "pair_index": 5,
+      "task": {
+        "target": "/data/HD_Map_Generation_Stop_Go_Results/four_runs_gpu_20261120_152105/stations/sessions/run01_01/S0005.pcd",
+        "source": "/data/HD_Map_Generation_Stop_Go_Results/four_runs_gpu_20261120_152105/stations/sessions/run01_01/S0006.pcd",
+        "similarity": 0.7852039407696244,
+        "motion_prior": null,
+        "seed": 1848401626
+      },
+      "mode": "new_process_cold",
+      "elapsed_s": 0.820486869000888,
+      "payload": {
+        "schema": "cpu_prepared_pair_candidates_v1",
+        "binding": {
+          "target": "/data/HD_Map_Generation_Stop_Go_Results/four_runs_gpu_20261120_152105/stations/sessions/run01_01/S0005.pcd",
+          "source": "/data/HD_Map_Generation_Stop_Go_Results/four_runs_gpu_20261120_152105/stations/sessions/run01_01/S0006.pcd",
+          "coarse_voxel": 0.4,
+          "coarse_max_correspondence": 1.2,
+          "global_search": "height-yaw",
+          "height_yaw_candidates": 24,
+          "generate_global": true,
+          "seed_scheme": "pair-method-reset-v1",
+          "method_seeds": {
+            "fpfh_fgr": 1522099253,
+            "fpfh_ransac": 1234190167
+          }
+        },
+        "target_digest": {
+          "points": {
+            "shape": [
+              7922,
+              3
+            ],
+            "dtype": "<f8",
+            "sha256": "1abc1c28fc9d50733018fbfc57afc262bc0666cfd3c0f2b6da3550291e44df4b"
+          },
+          "normals": {
+            "shape": [
+              7922,
+              3
+            ],
+            "dtype": "<f8",
+            "sha256": "9cecbfb603b8e83a7965d57c7b72c44e97f08066afc0d6f2c5bf3fbed033a386"
+          },
+          "fpfh": {
+            "shape": [
+              33,
+              7922
+            ],
+            "dtype": "<f8",
+            "sha256": "4bc9e59c04d454747a2f7b5ce9391ba838272eb9da4e2b84ab0c8b6893784cef"
+          },
+          "descriptor_heights": {
+            "shape": [
+              20,
+              60
+            ],
+            "dtype": "<f4",
+            "sha256": "797cf2e113b1dd4ad076a515b27486f340d31b2a4aa4384b368b79ffa51f03c6"
+          },
+          "descriptor_observed": {
+            "shape": [
+              20,
+              60
+            ],
+            "dtype": "|b1",
+            "sha256": "43750788aacc8125d8b5d9f8732ddca9bb235e8986b5aa6d82b94e57595d505c"
+          }
+        },
+        "source_digest": {
+          "points": {
+            "shape": [
+              9024,
+              3
+            ],
+            "dtype": "<f8",
+            "sha256": "deac505103ccb65f7343d71ce4b131b993453a7240140e64e23b3517ded97078"
+          },
+          "normals": {
+            "shape": [
+              9024,
+              3
+            ],
+            "dtype": "<f8",
+            "sha256": "3a83c5d6027caa67db60cc6ea0ba75f561a3735740a6fe6413223b17782af0cd"
+          },
+          "fpfh": {
+            "shape": [
+              33,
+              9024
+            ],
+            "dtype": "<f8",
+            "sha256": "f4bb000b9e3e9557cf422e779a3079c998d384c94a76b1b05ebc8f8005dacd8c"
+          },
+          "descriptor_heights": {
+            "shape": [
+              20,
+              60
+            ],
+            "dtype": "<f4",
+            "sha256": "7bb58b4bd95d6fd5977de9ba9a4e95653831eed21f97a322bc97f1f91c317559"
+          },
+          "descriptor_observed": {
+            "shape": [
+              20,
+              60
+            ],
+            "dtype": "|b1",
+            "sha256": "c7f4740a99e4e32ef4e54df83bb3f9be7427dc39fd48dd7efa09e1f71404b9f7"
+          }
+        },
+        "candidates": [
+          {
+            "hypothesis": "fpfh_fgr",
+            "transform": [
+              [
+                0.9999919633768708,
+                0.0027948021835688323,
+                0.002874415144983598,
+                7.689174064921688
+              ],
+              [
+                -0.002699571307934681,
+                0.9994642724140671,
+                -0.03261718078824521,
+                -0.44619637585385824
+              ],
+              [
+                -0.002964033809585856,
+                0.03260915896760317,
+                0.9994637848641647,
+                0.13855922376278107
+              ],
+              [
+                -0.0,
+                -0.0,
+                -0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "fpfh_ransac",
+            "transform": [
+              [
+                0.9998407410476494,
+                0.01576673942965866,
+                0.008360769644305283,
+                9.151935411716131
+              ],
+              [
+                -0.015693558565948673,
+                0.9998385843605416,
+                -0.00874742496084617,
+                -0.2807170595677295
+              ],
+              [
+                -0.008497338455364963,
+                0.0086148216270419,
+                0.9999267873637105,
+                0.1870775454677771
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                1.0,
+                -0.0,
+                0.0,
+                8.5
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                -0.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                0.9063077870366499,
+                -0.42261826174069944,
+                0.0,
+                -0.5
+              ],
+              [
+                0.42261826174069944,
+                0.9063077870366499,
+                0.0,
+                -10.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                0.3420201433256688,
+                -0.9396926207859083,
+                0.0,
+                6.5
+              ],
+              [
+                0.9396926207859083,
+                0.3420201433256688,
+                0.0,
+                -15.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                -0.9063077870366499,
+                -0.4226182617406995,
+                0.0,
+                35.0
+              ],
+              [
+                0.4226182617406995,
+                -0.9063077870366499,
+                0.0,
+                -12.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                -0.9961946980917455,
+                -0.0871557427476582,
+                0.0,
+                40.0
+              ],
+              [
+                0.0871557427476582,
+                -0.9961946980917455,
+                0.0,
+                -6.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                -0.90630778703665,
+                0.4226182617406993,
+                0.0,
+                34.5
+              ],
+              [
+                -0.4226182617406993,
+                -0.90630778703665,
+                0.0,
+                3.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                0.342020143325669,
+                0.9396926207859083,
+                0.0,
+                14.0
+              ],
+              [
+                -0.9396926207859083,
+                0.342020143325669,
+                0.0,
+                12.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                0.90630778703665,
+                0.4226182617406992,
+                0.0,
+                1.5
+              ],
+              [
+                -0.4226182617406992,
+                0.90630778703665,
+                0.0,
+                8.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                1.0,
+                -0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                -0.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                0.9063077870366499,
+                -0.42261826174069944,
+                0.0,
+                -1.5
+              ],
+              [
+                0.42261826174069944,
+                0.9063077870366499,
+                0.0,
+                -12.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                0.17364817766693041,
+                -0.984807753012208,
+                0.0,
+                6.5
+              ],
+              [
+                0.984807753012208,
+                0.17364817766693041,
+                0.0,
+                -18.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                -0.9063077870366499,
+                -0.4226182617406995,
+                0.0,
+                37.5
+              ],
+              [
+                0.4226182617406995,
+                -0.9063077870366499,
+                0.0,
+                -14.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                -0.9961946980917455,
+                -0.0871557427476582,
+                0.0,
+                37.5
+              ],
+              [
+                0.0871557427476582,
+                -0.9961946980917455,
+                0.0,
+                -6.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                -0.90630778703665,
+                0.4226182617406993,
+                0.0,
+                37.0
+              ],
+              [
+                -0.4226182617406993,
+                -0.90630778703665,
+                0.0,
+                5.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                0.342020143325669,
+                0.9396926207859083,
+                0.0,
+                16.0
+              ],
+              [
+                -0.9396926207859083,
+                0.342020143325669,
+                0.0,
+                15.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                0.90630778703665,
+                0.4226182617406992,
+                0.0,
+                -1.0
+              ],
+              [
+                -0.4226182617406992,
+                0.90630778703665,
+                0.0,
+                8.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "transform": [
+              [
+                1.0,
+                -0.0,
+                0.0,
+                4.5
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                -0.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "transform": [
+              [
+                1.0,
+                -0.0,
+                0.0,
+                11.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                -0.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "transform": [
+              [
+                0.9961946980917455,
+                0.08715574274765832,
+                0.0,
+                11.0
+              ],
+              [
+                -0.08715574274765832,
+                0.9961946980917455,
+                0.0,
+                2.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "transform": [
+              [
+                0.9961946980917455,
+                -0.08715574274765817,
+                0.0,
+                6.0
+              ],
+              [
+                0.08715574274765817,
+                0.9961946980917455,
+                0.0,
+                -3.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "transform": [
+              [
+                0.9961946980917455,
+                0.08715574274765832,
+                0.0,
+                13.5
+              ],
+              [
+                -0.08715574274765832,
+                0.9961946980917455,
+                0.0,
+                2.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "transform": [
+              [
+                0.9961946980917455,
+                0.08715574274765832,
+                0.0,
+                6.5
+              ],
+              [
+                -0.08715574274765832,
+                0.9961946980917455,
+                0.0,
+                2.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "transform": [
+              [
+                0.9961946980917455,
+                -0.08715574274765817,
+                0.0,
+                10.0
+              ],
+              [
+                0.08715574274765817,
+                0.9961946980917455,
+                0.0,
+                -5.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "transform": [
+              [
+                -1.0,
+                -1.2246467991473532e-16,
+                0.0,
+                69.0
+              ],
+              [
+                1.2246467991473532e-16,
+                -1.0,
+                0.0,
+                -22.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.4173671930176872
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "generation_errors": []
+      },
+      "comparison_to_cold": {
+        "full_payload_exact": true,
+        "candidate_count": [
+          26,
+          26
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "hypothesis": "fpfh_fgr",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 1,
+            "hypothesis": "fpfh_ransac",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 2,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 3,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 4,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 5,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 6,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 7,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 8,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 9,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 10,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 11,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 12,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 13,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 14,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 15,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 16,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 17,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 18,
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 19,
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 20,
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 21,
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 22,
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 23,
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 24,
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 25,
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          }
+        ],
+        "input_digests_exact": true,
+        "generation_errors_exact": true
+      }
+    },
+    {
+      "pair_index": 10,
+      "task": {
+        "target": "/data/HD_Map_Generation_Stop_Go_Results/four_runs_gpu_20261120_152105/stations/sessions/run01_01/S0010.pcd",
+        "source": "/data/HD_Map_Generation_Stop_Go_Results/four_runs_gpu_20261120_152105/stations/sessions/run01_01/S0011.pcd",
+        "similarity": 0.8195223446291778,
+        "motion_prior": null,
+        "seed": 1975123399
+      },
+      "mode": "new_process_cold",
+      "elapsed_s": 0.8464138130002539,
+      "payload": {
+        "schema": "cpu_prepared_pair_candidates_v1",
+        "binding": {
+          "target": "/data/HD_Map_Generation_Stop_Go_Results/four_runs_gpu_20261120_152105/stations/sessions/run01_01/S0010.pcd",
+          "source": "/data/HD_Map_Generation_Stop_Go_Results/four_runs_gpu_20261120_152105/stations/sessions/run01_01/S0011.pcd",
+          "coarse_voxel": 0.4,
+          "coarse_max_correspondence": 1.2,
+          "global_search": "height-yaw",
+          "height_yaw_candidates": 24,
+          "generate_global": true,
+          "seed_scheme": "pair-method-reset-v1",
+          "method_seeds": {
+            "fpfh_fgr": 1955726405,
+            "fpfh_ransac": 1601066459
+          }
+        },
+        "target_digest": {
+          "points": {
+            "shape": [
+              10427,
+              3
+            ],
+            "dtype": "<f8",
+            "sha256": "c8fd4b73cbb75a1306a49a1da4a22799cb1c67d9ceb7a0a78473576aa77c32c6"
+          },
+          "normals": {
+            "shape": [
+              10427,
+              3
+            ],
+            "dtype": "<f8",
+            "sha256": "6737a08db3c1242944db7417154805bbe4702ee0b80b1d4ffa459700f8b1d0ca"
+          },
+          "fpfh": {
+            "shape": [
+              33,
+              10427
+            ],
+            "dtype": "<f8",
+            "sha256": "ae800bd3188aa7975f92307771577efc13098ac17ea8455dbd3874765b44c563"
+          },
+          "descriptor_heights": {
+            "shape": [
+              20,
+              60
+            ],
+            "dtype": "<f4",
+            "sha256": "f08c3ec3a9d436108ebdf1ce1d14377af0192d54d67f83b5ee2db593ecff757c"
+          },
+          "descriptor_observed": {
+            "shape": [
+              20,
+              60
+            ],
+            "dtype": "|b1",
+            "sha256": "1b17d5bf22335ca37a44a34c27caab795a12154e37140fd2b9c4b7f9682d6b62"
+          }
+        },
+        "source_digest": {
+          "points": {
+            "shape": [
+              10802,
+              3
+            ],
+            "dtype": "<f8",
+            "sha256": "8cb7d8d3bb18d5f09b699aa8e4c2bfe39a3a984b510ef977643a8f3c92ef9025"
+          },
+          "normals": {
+            "shape": [
+              10802,
+              3
+            ],
+            "dtype": "<f8",
+            "sha256": "74f26b088adedfd3ba7d00b672c8a0fd75f824148584d241602ea102238098cf"
+          },
+          "fpfh": {
+            "shape": [
+              33,
+              10802
+            ],
+            "dtype": "<f8",
+            "sha256": "708cda8ad056667f2604f3d8b5289a9e65870d56ea756f7e20ed1fa60213f124"
+          },
+          "descriptor_heights": {
+            "shape": [
+              20,
+              60
+            ],
+            "dtype": "<f4",
+            "sha256": "af142320d1f560c6983dd36fd48838e0195b2e744d7dda54c07918e587dc2a0e"
+          },
+          "descriptor_observed": {
+            "shape": [
+              20,
+              60
+            ],
+            "dtype": "|b1",
+            "sha256": "d96e4e720b05d095a5bea069cf40a91b56d56fe3257641fb72da3bcd98270b57"
+          }
+        },
+        "candidates": [
+          {
+            "hypothesis": "fpfh_fgr",
+            "transform": [
+              [
+                0.9999583067557908,
+                -0.004462748937484236,
+                0.007966719651995077,
+                8.641273347042652
+              ],
+              [
+                0.004525716025381168,
+                0.9999585269079229,
+                -0.00790331314034577,
+                -0.23886204022706475
+              ],
+              [
+                -0.007931118745177712,
+                0.007939038736379697,
+                0.9999370325272446,
+                0.10548054234124037
+              ],
+              [
+                -0.0,
+                -0.0,
+                -0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "fpfh_ransac",
+            "transform": [
+              [
+                0.9999540781946225,
+                -0.0032644444226626636,
+                0.009010266619524523,
+                9.486401889872838
+              ],
+              [
+                0.003164335695613855,
+                0.9999333585081643,
+                0.011102500717768513,
+                -0.15882036726638304
+              ],
+              [
+                -0.009045909658460896,
+                -0.011073479362600211,
+                0.9998977695610977,
+                -0.01108176244617054
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                1.0,
+                -0.0,
+                0.0,
+                9.5
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                0.9063077870366499,
+                -0.42261826174069944,
+                0.0,
+                -3.0
+              ],
+              [
+                0.42261826174069944,
+                0.9063077870366499,
+                0.0,
+                -10.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                0.3420201433256688,
+                -0.9396926207859083,
+                0.0,
+                2.0
+              ],
+              [
+                0.9396926207859083,
+                0.3420201433256688,
+                0.0,
+                -27.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                -0.9063077870366499,
+                -0.4226182617406995,
+                0.0,
+                36.0
+              ],
+              [
+                0.4226182617406995,
+                -0.9063077870366499,
+                0.0,
+                -12.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                -0.9961946980917455,
+                -0.0871557427476582,
+                0.0,
+                41.5
+              ],
+              [
+                0.0871557427476582,
+                -0.9961946980917455,
+                0.0,
+                -5.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                -0.90630778703665,
+                0.4226182617406993,
+                0.0,
+                37.5
+              ],
+              [
+                -0.4226182617406993,
+                -0.90630778703665,
+                0.0,
+                4.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                0.342020143325669,
+                0.9396926207859083,
+                0.0,
+                24.5
+              ],
+              [
+                -0.9396926207859083,
+                0.342020143325669,
+                0.0,
+                17.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                0.90630778703665,
+                0.4226182617406992,
+                0.0,
+                5.5
+              ],
+              [
+                -0.4226182617406992,
+                0.90630778703665,
+                0.0,
+                8.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                1.0,
+                -0.0,
+                0.0,
+                -0.5
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                0.9063077870366499,
+                -0.42261826174069944,
+                0.0,
+                -0.5
+              ],
+              [
+                0.42261826174069944,
+                0.9063077870366499,
+                0.0,
+                -10.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                0.3420201433256688,
+                -0.9396926207859083,
+                0.0,
+                4.5
+              ],
+              [
+                0.9396926207859083,
+                0.3420201433256688,
+                0.0,
+                -27.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                -0.9063077870366499,
+                -0.4226182617406995,
+                0.0,
+                38.5
+              ],
+              [
+                0.4226182617406995,
+                -0.9063077870366499,
+                0.0,
+                -13.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                -0.9961946980917455,
+                -0.0871557427476582,
+                0.0,
+                39.0
+              ],
+              [
+                0.0871557427476582,
+                -0.9961946980917455,
+                0.0,
+                -5.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                -0.90630778703665,
+                0.4226182617406993,
+                0.0,
+                41.0
+              ],
+              [
+                -0.4226182617406993,
+                -0.90630778703665,
+                0.0,
+                4.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                0.342020143325669,
+                0.9396926207859083,
+                0.0,
+                25.5
+              ],
+              [
+                -0.9396926207859083,
+                0.342020143325669,
+                0.0,
+                14.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "transform": [
+              [
+                0.90630778703665,
+                0.4226182617406992,
+                0.0,
+                2.5
+              ],
+              [
+                -0.4226182617406992,
+                0.90630778703665,
+                0.0,
+                10.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "transform": [
+              [
+                1.0,
+                -0.0,
+                0.0,
+                3.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "transform": [
+              [
+                0.9961946980917455,
+                -0.08715574274765817,
+                0.0,
+                0.0
+              ],
+              [
+                0.08715574274765817,
+                0.9961946980917455,
+                0.0,
+                -3.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "transform": [
+              [
+                0.984807753012208,
+                0.1736481776669304,
+                0.0,
+                1.0
+              ],
+              [
+                -0.1736481776669304,
+                0.984807753012208,
+                0.0,
+                3.5
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "transform": [
+              [
+                0.9961946980917455,
+                -0.08715574274765817,
+                0.0,
+                -2.5
+              ],
+              [
+                0.08715574274765817,
+                0.9961946980917455,
+                0.0,
+                -3.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "transform": [
+              [
+                0.9961946980917455,
+                -0.08715574274765817,
+                0.0,
+                3.0
+              ],
+              [
+                0.08715574274765817,
+                0.9961946980917455,
+                0.0,
+                -3.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "transform": [
+              [
+                0.984807753012208,
+                0.1736481776669304,
+                0.0,
+                3.5
+              ],
+              [
+                -0.1736481776669304,
+                0.984807753012208,
+                0.0,
+                4.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "transform": [
+              [
+                0.984807753012208,
+                0.1736481776669304,
+                0.0,
+                -1.5
+              ],
+              [
+                -0.1736481776669304,
+                0.984807753012208,
+                0.0,
+                4.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "transform": [
+              [
+                0.984807753012208,
+                -0.17364817766693033,
+                0.0,
+                5.0
+              ],
+              [
+                0.17364817766693033,
+                0.984807753012208,
+                0.0,
+                -5.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                -0.2140031516551968
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "generation_errors": []
+      },
+      "comparison_to_cold": {
+        "full_payload_exact": true,
+        "candidate_count": [
+          26,
+          26
+        ],
+        "candidates": [
+          {
+            "index": 0,
+            "hypothesis": "fpfh_fgr",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 1,
+            "hypothesis": "fpfh_ransac",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 2,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 3,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 4,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 5,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 6,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 7,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 8,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 9,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 10,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 11,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 12,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 13,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 14,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 15,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 16,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 17,
+            "hypothesis": "height_yaw_correlation:all_heights",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 18,
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 19,
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 20,
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 21,
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 22,
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 23,
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 24,
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          },
+          {
+            "index": 25,
+            "hypothesis": "height_yaw_correlation:elevated_structure",
+            "exact": true,
+            "maximum_matrix_abs_difference": 0.0
+          }
+        ],
+        "input_digests_exact": true,
+        "generation_errors_exact": true
+      }
+    }
+  ],
+  "pid": 31,
+  "nice": 19,
+  "limits": "Two pairs, one thread, tested repetitions only; no general determinism or registration-quality claim.",
+  "source_hashes_unchanged": true,
+  "input_hashes_unchanged": true,
+  "cupoch_loaded": false,
+  "passed": true
+}

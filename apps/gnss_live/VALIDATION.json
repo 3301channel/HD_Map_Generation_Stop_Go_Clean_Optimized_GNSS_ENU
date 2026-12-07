@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-24",
+  "feature": "GNSS antenna position, segmented trail and live status only",
+  "unit_tests_passed": 44,
+  "ros_integration": "Not rerun for CGCS2000 addition; new datum transformations and live rejection/launcher paths tested with synthetic data.",
+  "lidar_localization": false,
+  "existing_mapping_sources_modified": true,
+  "source_sha256": {
+    "README.md": "96a6f1b67b437c42ad91fe1bb2af8f1ce0d5caa22e9647eabce9627a21879a7e",
+    "gnss_live.rviz": "868bb483f892ca8322a214bd60e1b48f40042303f4d2b0dda2ff4363b5adb1aa",
+    "node.py": "5f0c144f7f90c616f60a1f2fca3ea3c90b99b5b17f3529e5dcf33dc29b6ebd58",
+    "presentation.py": "4368a010aae8d6582cc8fb9979757602aa5d4a61448686fb824bbb581d688a7b",
+    "resolve_display.py": "8f455676423282d66338416249a7392d15057bebef675f0a6ca65225894d6109",
+    "start.sh": "030a9a58973ca97231bd209f3f8404b63713d5c56b429e14d854c5856ef53711",
+    "tests/launcher_fixture.py": "addf017af9e6af0c766db7d79dc191963dc44821f1f1d83cda4947f9b77ef64a",
+    "tests/smoke_ros.py": "c4c7dd06f24d3c8e364c68ee80c8747cb2027672e252265c46eb68bcf44e7299",
+    "tests/test_launcher.py": "4c46dba7bc173f463b981e071b97dafed0e8ba34b919c1a65cf8aec655fe14d5",
+    "tests/test_node.py": "b8657528e783037ab21019da30b7c26edcec38d5514c74037a7892212355e8d5",
+    "tests/test_presentation.py": "1deeb3b40bbdc06092036c10b596b369a2db9c5e7d07b178056e23bd1e37bad6"
+  },
+  "previous_validation_sha256": "6ef53d4dacae25468dd3a4ef08ef7caf1e81f250753a99a88423be39afd77b3d",
+  "previous_ros_integration": "isolated domain 197, synthetic data; no real GNSS or map accuracy validation",
+  "cgcs2000_extension": {
+    "datum": "CGCS2000",
+    "reference_epoch": 2000.0,
+    "explicit_mixed_datum_rejected": true,
+    "device_configuration_changed": false,
+    "live_vehicle_position_accuracy_verified": false,
+    "real_pyproj_and_bag_validation": "Mapping datum tested separately with pyproj and two real GNSS bags; no new live ROS hardware validation."
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "cccl_archive_sha256": "e27678a9d583f9994e591367e864425e722050a9ee1d721b2bd736b442b768d4",
+  "excluded": [
+    {
+      "path": "cupoch_source/.git",
+      "reason": "VCS metadata or generated build/cache state"
+    },
+    {
+      "path": "cupoch_source/src/cupoch/cupoch_config.h",
+      "reason": "Generated source header; regenerated only in build copy",
+      "sha256": "7c26cb4f1e0b8afd9dccf88f6d38ef15958afb972413fb17889d6854b07f0e6d"
+    },
+    {
+      "path": "cupoch_source/src/cupoch/visualization/shader/shader.h",
+      "reason": "Generated source header; regenerated only in build copy",
+      "sha256": "c988ce68ebabc3e20bfcdd6631c9b7cd2745a85270ba697072b414026fafcf1b"
+    },
+    {
+      "path": "cupoch_source/third_party/dlpack/.git",
+      "reason": "VCS metadata or generated build/cache state",
+      "sha256": "8632b19b82e58332c8eb44bd4e6e9c0eed8fc4ef5d9cc5f54b664f4768864b8c"
+    },
+    {
+      "path": "cupoch_source/third_party/imgui/.git",
+      "reason": "VCS metadata or generated build/cache state",
+      "sha256": "0f0bb1f000144b4468c30f69d2855890759deb78c13991a408571acd4b2f79da"
+    },
+    {
+      "path": "cupoch_source/third_party/imgui/examples/libs/glfw/lib-vc2010-32/glfw3.lib",
+      "reason": "Compiled/prebuilt artifact excluded",
+      "sha256": "2e00d21cfb87d1a390d8e31237b1cc7dd6aeb00ff7eaade82640412496259b9c"
+    },
+    {
+      "path": "cupoch_source/third_party/imgui/examples/libs/glfw/lib-vc2010-64/glfw3.lib",
+      "reason": "Compiled/prebuilt artifact excluded",
+      "sha256": "aa4f5523a503e1c2aee397f9c252cb78d1c5c85be39e325d5723bd8969152e7b"
+    },
+    {
+      "path": "cupoch_source/third_party/libSGM/.git",
+      "reason": "VCS metadata or generated build/cache state",
+      "sha256": "4a9a23db08c9a925635e56e1ba35a81eea8d73d5d2740e0bddd4cdc77f454fe0"
+    },
+    {
+      "path": "cupoch_source/third_party/libSGM/include/libsgm_config.h",
+      "reason": "Generated source header; regenerated only in build copy",
+      "sha256": "da2f31dc1a83e8ad6537b2d2bbf1e7908431975fb92e0bfd08806e66daeef3cf"
+    },
+    {
+      "path": "cupoch_source/third_party/pybind11/.git",
+      "reason": "VCS metadata or generated build/cache state",
+      "sha256": "cfcdba7924c3aee221e76832a8833be3453c3a233b35a4e52be63a2b6b56d338"
+    },
+    {
+      "path": "cupoch_source/third_party/spdlog/.git",
+      "reason": "VCS metadata or generated build/cache state",
+      "sha256": "060ec6a3d3099f60e05e20d6bbc29819a9037609720d09cf4620b2e919575b22"
+    },
+    {
+      "path": "cupoch_source/third_party/stdgpu/.git",
+      "reason": "VCS metadata or generated build/cache state",
+      "sha256": "c012a460930ca0957661ac4d9d59a35f7bc380f051214884b21946f2da33d477"
+    },
+    {
+      "path": "cupoch_source/third_party/tinyobjloader/.git",
+      "reason": "VCS metadata or generated build/cache state",
+      "sha256": "aa9c8fdc2efb132b58ab0c76c6e5ce3a94cecc03ee9b39357bfa5901c457685c"
+    },
+    {
+      "path": "cupoch_source/third_party/tinyobjloader/tools/windows/premake5.exe",
+      "reason": "Compiled/prebuilt artifact excluded",
+      "sha256": "309aae96cde671feac4564b81f5b68f7e331b2b4fdfa1bf06195c94e0d98400b"
+    },
+    {
+      "path": "cccl-2.2.0/libcudacxx/libcxx/test/std/input.output/filesystems/Inputs/static_test_env/bad_symlink",
+      "reason": "Dangling upstream test fixture/documentation link; not used by build"
+    },
+    {
+      "path": "cccl-2.2.0/libcudacxx/libcxx/test/std/pstl",
+      "reason": "Dangling upstream test fixture/documentation link; not used by build"
+    }
+  ],
+  "historical_submodule_status": [
+    " a07f962d446b577adf4baef2b347a0f3a2a20617 third_party/dlpack (a07f962)",
+    "-9df21dc8b4b576a7aa5c0094daa8d7e8b8be60f0 third_party/eigen",
+    "-540835fa687e73c9d634c710e62a721c2be40786 third_party/googletest",
+    " d28535f3511d28b73ace53b9cce5fbb7d9baa3fd third_party/imgui (d28535f)",
+    " b44351ba8a4ac61d3a87ae4e4224782674bab6b5 third_party/libSGM (b44351b)",
+    " 3e9dfa2866941655c56877882565e7577de6fc7b third_party/pybind11 (3e9dfa2)",
+    "-721c50fab74c6801fcf8aae69f5c3ebe2eba9aa1 third_party/rmm",
+    " 8e3b1338a5842e2598e183230f33db3ab1c86ee9 third_party/spdlog (8e3b133)",
+    " 965a29f7c3fa72dc123c5a1abc5ddbadf3c39815 third_party/stdgpu (965a29f)",
+    " e52dfdbecdf8893b161a65e508bc009746fa6042 third_party/tinyobjloader (e52dfdb)"
+  ],
+  "materialized_symlinks": [
+    {
+      "path": "cccl-2.2.0/libcudacxx/CHANGELOG.md",
+      "resolved_within_tree": "libcudacxx/docs/releases/changelog.md",
+      "upstream_link": "docs/releases/changelog.md"
+    },
+    {
+      "path": "cccl-2.2.0/libcudacxx/CODE_OF_CONDUCT.md",
+      "resolved_within_tree": "libcudacxx/docs/contributing/code_of_conduct.md",
+      "upstream_link": "docs/contributing/code_of_conduct.md"
+    },
+    {
+      "path": "cccl-2.2.0/libcudacxx/README.md",
+      "resolved_within_tree": "libcudacxx/docs/overview.md",
+      "upstream_link": "docs/overview.md"
+    },
+    {
+      "path": "cccl-2.2.0/libcudacxx/libcxx/include",
+      "resolved_within_tree": "libcudacxx/include/cuda/std/detail/libcxx/include",
+      "upstream_link": "../include/cuda/std/detail/libcxx/include"
+    },
+    {
+      "path": "cccl-2.2.0/libcudacxx/libcxx/test/std/input.output/filesystems/Inputs/static_test_env/dir1/dir2/symlink_to_dir3",
+      "resolved_within_tree": "libcudacxx/libcxx/test/std/input.output/filesystems/Inputs/static_test_env/dir1/dir2/dir3",
+      "upstream_link": "dir3"
+    },
+    {
+      "path": "cccl-2.2.0/libcudacxx/libcxx/test/std/input.output/filesystems/Inputs/static_test_env/symlink_to_dir",
+      "resolved_within_tree": "libcudacxx/libcxx/test/std/input.output/filesystems/Inputs/static_test_env/dir1",
+      "upstream_link": "dir1"
+    },
+    {
+      "path": "cccl-2.2.0/libcudacxx/libcxx/test/std/input.output/filesystems/Inputs/static_test_env/symlink_to_dir/dir2/symlink_to_dir3",
+      "resolved_within_tree": "libcudacxx/libcxx/test/std/input.output/filesystems/Inputs/static_test_env/dir1/dir2/dir3",
+      "upstream_link": "dir3"
+    },
+    {
+      "path": "cccl-2.2.0/libcudacxx/libcxx/test/std/input.output/filesystems/Inputs/static_test_env/symlink_to_empty_file",
+      "resolved_within_tree": "libcudacxx/libcxx/test/std/input.output/filesystems/Inputs/static_test_env/empty_file",
+      "upstream_link": "empty_file"
+    },
+    {
+      "path": "cccl-2.2.0/libcudacxx/test",
+      "resolved_within_tree": "libcudacxx/.upstream-tests/test",
+      "upstream_link": ".upstream-tests/test"
+    },
+    {
+      "path": "cccl-2.2.0/libcudacxx/utils",
+      "resolved_within_tree": "libcudacxx/.upstream-tests/utils",
+      "upstream_link": ".upstream-tests/utils"
+    }
+  ],
+  "notice": "This records source origin only. Historical numerical results do not validate a newly built runtime.",
+  "numerical_source_sha256": "8f7d25fe1f7087d49abe9a804a45a13654a177f782c772fd31d3d3d27a547266",
+  "patch_sha256": {
+    "cuda_12_8_build_compatibility.patch": "443d392cccfc43a96c42b9e7e7228cc28011e98a288c8a38317eff3e3566b555",
+    "minimal_eigenvalue_fix.patch": "4b3effbcb56692cf15bbb3a525de239ee1bfe8a18594d55968a56b0ce00030ca"
+  },
+  "schema": "hdmap_humble_gpu_vendor_provenance_v1",
+  "source_already_patched": true,
+  "source_origin": "gpu_gicp_fix_20261120 reviewed source copy",
+  "unused_unpopulated_submodules": {
+    "third_party/eigen": "BUILD_EIGEN3=OFF; Ubuntu libeigen3-dev supplies Eigen 3.4.0",
+    "third_party/googletest": "BUILD_UNIT_TESTS=OFF",
+    "third_party/libSGM/test/googletest": "libSGM tests are not enabled",
+    "third_party/rmm": "USE_RMM=OFF"
+  },
+  "upstream_cccl_archive_url": "https://github.com/NVIDIA/cccl/archive/refs/tags/v2.2.0.tar.gz",
+  "upstream_cccl_tag": "v2.2.0",
+  "upstream_cupoch_commit": "17a8f13e9355e7634a8155b211f8ba1dd53dfefc",
+  "upstream_cupoch_repository": "https://github.com/neka-nat/cupoch"
+}

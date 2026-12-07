@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "confirmed": true,
+  "source": {
+    "provider": "Qianxun FindCM",
+    "server": "203.107.45.154",
+    "ntrip_port": 8003,
+    "mountpoint": "AUTO",
+    "reference_epoch": 2000.0,
+    "evidence": "Read-only PBOX inspection on 2026-11-24; operator confirmed correction service/account/port unchanged since run05_rtk; run06_rtk/gnss_datum.txt declares CGCS2000.",
+    "provider_documentation": "https://www.qxwz.com/zixun/318443799",
+    "device_audit": "/home/cnne/codex/pbox_audit_20261124/audit.json"
+  },
+  "statement": "The historical run05_rtk and added run06_rtk GNSS observations are classified as CGCS2000, reference epoch 2000.0, based on the unchanged Qianxun 8003 correction stream. The historical WGS84 declaration was incorrect. Preserve original bags and previous products; re-extract GNSS into new artifacts with the corrected declaration. This is not a physical WGS84-to-CGCS2000 coordinate transformation and does not certify absolute positioning accuracy."
+}

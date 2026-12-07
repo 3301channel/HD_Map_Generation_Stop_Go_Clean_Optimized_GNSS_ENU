@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "revision": 2,
+  "parent_archive_sha256": "209193ad3d29c1ba60450404a21e3eb57f64a4a0dcaad66ba5bbb365de39a57f",
+  "previous_delivery_sha256": "fc00c9bbc361f01b48dea58e830209dba956c316b253d100530ecaf9d8eb5866",
+  "modified_original_files": [
+    {
+      "path": "README.md",
+      "old_sha256": "e117082cf004a6fa5c99c250b80f0b17752ea6ed3374f9238c2a7098e6735f7c",
+      "new_sha256": "def54fe018e20b2921d1cafcf9e53b83d8bc51fa34aec06dc6bad26f801b1669"
+    },
+    {
+      "path": "source_snapshot.json",
+      "old_sha256": "90938bd589d7cf8c203adb843d7bfc33d39418ca6cd58e0d0a5007d9302f55e1",
+      "new_sha256": "8aed1cf4522b7c7b93d2f4c666ff7895a231a84cc36314fa0ed10b309e93d25c"
+    },
+    {
+      "path": "tools/stop_go/pose_graph_optimizer.py",
+      "old_sha256": "f8bcaa228e64aa0b7c1b6c5d840b0b8a0979bf2c845ea7c20d8fd430bb37515e",
+      "new_sha256": "1d763e37cdcfb2a426af6da52aad167573284adc2dc8a1b6f3890f1ac9eb7703"
+    }
+  ],
+  "new_files": [
+    {
+      "path": "GNSS_JOINT_BASELINE_SOURCE_SNAPSHOT.json",
+      "sha256": "90938bd589d7cf8c203adb843d7bfc33d39418ca6cd58e0d0a5007d9302f55e1"
+    },
+    {
+      "path": "GNSS_JOINT_ENU.md",
+      "sha256": "d5c3e9cfa3b483af0d6a81307321321b7a14e95c5fa4f139442b30718cb2d199"
+    },
+    {
+      "path": "GNSS_JOINT_VALIDATION.json",
+      "sha256": "d51655bb7e8adc40c23c35a3ab89ae489e02eb1d80ab24192449d9409fd2ad2e"
+    },
+    {
+      "path": "scripts/build_gnss_joint_map.sh",
+      "sha256": "1d7226478be8fc571af769d997d1fc4b965cc3ed883a6c4f84a7324f37b4a165"
+    },
+    {
+      "path": "tools/stop_go/build_gnss_joint_map.py",
+      "sha256": "e0c094df41dcbca2e135fc8892c94d5dd8f7a7910721cecce5acf97fbd0682e6"
+    },
+    {
+      "path": "tools/stop_go/gnss_joint_constraints.py",
+      "sha256": "b39d9b059630310eb7b0e6479706c9fc22fdabf37539f0b00298f70183f9212a"
+    },
+    {
+      "path": "tools/stop_go/gnss_joint_evidence.py",
+      "sha256": "44970b1005c5e987bdec2a6309137ebe8e1fca53a1038a295afdf98cdf0dee42"
+    },
+    {
+      "path": "tools/stop_go/gnss_joint_weight_policy.py",
+      "sha256": "7acccb84e6e7fab5071de59fa12d10cf3f45d61e0330985da617ad8de2872115"
+    },
+    {
+      "path": "tools/stop_go/refine_gnss_joint.py",
+      "sha256": "0a3ad49db8c4cfd9abc0397f3d79b046b9b04b784671f1798aff4ac7cd574af2"
+    },
+    {
+      "path": "tools/stop_go/tests/test_gnss_joint_build.py",
+      "sha256": "7601c95c581b544466dee23a647ac38fcc840dc296f3612daa6fb0af187c46a3"
+    },
+    {
+      "path": "tools/stop_go/tests/test_gnss_joint_constraints.py",
+      "sha256": "95f3601f14b33b4c61e694ea9bddf0a8e734ca40a7e58b70827a2d3f90cab096"
+    },
+    {
+      "path": "tools/stop_go/tests/test_gnss_joint_optimizer.py",
+      "sha256": "f6ec702aa507db058b022d8464d84f2a7d3507e915559509b3e94277eebf5b70"
+    },
+    {
+      "path": "tools/stop_go/tests/test_gnss_joint_refinement.py",
+      "sha256": "cfe28ea6cf2a5d68b79e5e1dfd95e66d12da0e816a0040a05ba7f064fce12a3f"
+    },
+    {
+      "path": "tools/stop_go/tests/test_gnss_joint_visibility_binding.py",
+      "sha256": "0514f6a141be1dafe3516e0e437d7cd1d245a8d65219ae79e1c11cfc8c144d83"
+    },
+    {
+      "path": "tools/stop_go/tests/test_gnss_joint_weight_policy.py",
+      "sha256": "3b5b6ef6e6ed9a6cd52a814f7235b6344d1f3097de4131b0e228f3d72968af9c"
+    },
+    {
+      "path": "tools/stop_go/tests/test_gnss_joint_weight_tradeoff.py",
+      "sha256": "d76e9878211de1cb61bdb8180f4c2a33d55f5241f405ae0b5b80be47b32efa7d"
+    },
+    {
+      "path": "validation/gnss_joint/baseline_fft.log",
+      "sha256": "25659f00f4236a916b6295b3a42063a7ca7017f330a4dbd82ab61ee1cfd1b5fb"
+    },
+    {
+      "path": "validation/gnss_joint/baseline_joint.log",
+      "sha256": "40c3630f818f62f95195eadd314172c588ab99ee540fcfa987bdf97892328a87"
+    },
+    {
+      "path": "validation/gnss_joint/current_fft.log",
+      "sha256": "d411b99a976b0f92af5a4b83690b5cd0534e78279b272857e26bbf88868fd58c"
+    },
+    {
+      "path": "validation/gnss_joint/current_joint.log",
+      "sha256": "20be83a59c087d6c6cb1386070733337c9b06bb861a93ac66fd4ed442941fd28"
+    },
+    {
+      "path": "validation/gnss_joint/full_regression.log",
+      "sha256": "cdfd2a17ea648052aba716680af8f2868528468ed62f27eecd3ba3c3c9d70fd7"
+    },
+    {
+      "path": "validation/gnss_joint/gnss_joint_tests.log",
+      "sha256": "39662e021ac9b37ea8ed6479b15625f5d4dee8023f918f7f5b5f1e1612c637f8"
+    },
+    {
+      "path": "validation/gnss_joint/weight_backoff_tests.log",
+      "sha256": "b7472b190123f94dfe548ef32d7641a6a10ec5a8cfaa1a44fdaab1c160d29036"
+    }
+  ],
+  "original_cached_measurement_and_geometry_modules_changed": false,
+  "modified_numeric_module": "tools/stop_go/pose_graph_optimizer.py",
+  "current_revision_changes_optimizer": false,
+  "note": "This manifest excludes its own checksum. Historical cache compatibility files are unchanged. Revision 2 adds explicit bounded GNSS weight selection and complete all-edge audits."
+}

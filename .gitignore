@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/.venv/
+/build/
+/tools/stop_go/*.so
+/runtime/cupoch_patched/cupoch/*.so
+*.log
+*.bak_*
+LAST_*.env
+/results/
+/logs/
+/config/selected_runs/
+*.pcd
+*.mcap
+*.db3
+
+# 本仓库为源码版，不含第三方 GPU 源码树（约 245 MB / 1.4 万文件）。
+# 需要完整离线重建时：按 vendor/gpu/SOURCE_PROVENANCE.json 从上游获取对应版本，
+# 再用 scripts/portable/build_gpu.py 编译；届时注释掉下面三行。
+# 保留项：vendor/gpu/README.md、SOURCE_PROVENANCE.json、SOURCE_MANIFEST.json、patches/、licenses/
+vendor/gpu/cccl-2.2.0/
+vendor/gpu/cupoch_source/
+vendor/gpu/cccl_v2.2.0.tar.gz

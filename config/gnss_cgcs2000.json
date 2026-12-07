@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "datum": "CGCS2000",
+  "datum_confirmed": true,
+  "datum_confirmation": "2026-11-24: user corrected earlier WGS84 assumption; unchanged Qianxun NTRIP port 8003 establishes CGCS2000 reference epoch 2000.0. No physical datum transformation.",
+  "lever_arm_lidar_m": [
+    -2.1,
+    -0.32,
+    -0.2
+  ],
+  "lever_arm_confirmed": true,
+  "lever_arm_convention": "Vector from LiDAR optical origin to GNSS positioning antenna phase center, expressed in native LiDAR xyz metres; not vehicle xyz unless axes coincide.",
+  "topics": {
+    "fix": "/gnss/fix",
+    "quality": "/gnss/quality",
+    "raw": "/gnss/nmea_raw"
+  },
+  "minimum_fixed_samples": 5,
+  "minimum_fixed_ratio": 0.8,
+  "minimum_span_s": 3.0,
+  "maximum_hdop": 2.5,
+  "maximum_differential_age_s": 3.0,
+  "maximum_horizontal_p95_m": 0.1,
+  "maximum_vertical_p95_m": 0.2,
+  "lever_arm_source": "user_approximate_measurement",
+  "lever_arm_uncertainty_m": null,
+  "lever_arm_confirmation": "Existing user-confirmed native LiDAR xyz offset [-2.1,-0.32,-0.2] m retained; measurement uncertainty has not been surveyed.",
+  "datum_reference_epoch": 2000.0,
+  "datum_source": {
+    "provider": "Qianxun Positioning",
+    "service": "NTRIP",
+    "host": "203.107.45.154",
+    "port": 8003,
+    "mountpoint": "AUTO",
+    "documentation_urls": [
+      "https://www.qxwz.com/zixun/318443799",
+      "https://help.qxwz.com/400015"
+    ],
+    "verification": "PBOX receiver configuration read only; user confirmed unchanged since run05_rtk on 2026-11-24",
+    "scope": "run05_rtk and later captures from the unchanged receiver service"
+  }
+}

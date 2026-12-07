@@ -1,0 +1,16 @@
+{
+  "sessions": {
+    "run01_01": 128,
+    "run02_01": 140,
+    "run03_01": 183,
+    "run04": 104
+  },
+  "valid_metadata": 554,
+  "empty_metadata": "/data/HD_Map_Generation_Stop_Go_Data/run04/S000_20261119_103950/metadata.yaml",
+  "script_shell_syntax_checked": true,
+  "embedded_python_syntax_checked": true,
+  "reindex_executed": false,
+  "mapping_executed": false,
+  "tests_executed": false,
+  "algorithm_parameters_copied_from": "scripts/build_campus_698.sh"
+}

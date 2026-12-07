@@ -1,0 +1,103 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Static map
+      Enabled: true
+      Alpha: 0.7
+      Color: 170; 180; 190
+      Color Transformer: FlatColor
+      Position Transformer: XYZ
+      Size (Pixels): 2
+      Size (m): 0.08
+      Style: Points
+      Queue Size: 1
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /campus_map
+      Value: true
+    - Class: rviz_default_plugins/Marker
+      Name: GNSS antenna
+      Enabled: true
+      Namespaces: {}
+      Queue Size: 1
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /gnss/map_marker
+      Value: true
+    - Class: rviz_default_plugins/Marker
+      Name: GNSS trajectory
+      Enabled: true
+      Namespaces: {}
+      Queue Size: 1
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /gnss/map_trail
+      Value: true
+    - Class: rviz_default_plugins/Marker
+      Name: GNSS status
+      Enabled: true
+      Namespaces: {}
+      Queue Size: 1
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /gnss/map_status_text
+      Value: true
+  Enabled: true
+  Global Options:
+    Background Color: 35; 39; 44
+    Fixed Frame: map
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/FocusCamera
+  Transformation:
+    Current:
+      Class: rviz_default_plugins/TF
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 80
+      Enable Stereo Rendering:
+        Stereo Eye Separation: 0.06
+        Stereo Focal Distance: 1
+        Swap Stereo Eyes: false
+        Value: false
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0
+      Focal Shape Fixed Size: true
+      Focal Shape Size: 0.05
+      Invert Z Axis: false
+      Name: Current View
+      Near Clip Distance: 0.01
+      Pitch: 0.785398
+      Target Frame: map
+      Yaw: 0.785398
+    Saved: ~
+Window Geometry:
+  Width: 1400
+  Height: 900
+  X: 80
+  Y: 60

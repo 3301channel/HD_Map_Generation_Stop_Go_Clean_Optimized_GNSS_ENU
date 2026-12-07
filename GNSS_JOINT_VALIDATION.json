@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "date_client_timezone": "2026-11-27 Asia/Shanghai",
+  "scope": "GNSS joint optimizer and completed-map ENU build implementation; no real campus reoptimization or fusion run here",
+  "source_uploads": {
+    "HD_Map_Generation_Stop_Go_Clean_Optimized_Chat(1).zip": "209193ad3d29c1ba60450404a21e3eb57f64a4a0dcaad66ba5bbb365de39a57f",
+    "georeference(1).json": "eb921d039badbd7faf552d278094586a17da5f84ba299eb8d184b81324bdcc74",
+    "build_report.json": "aa80d2930706e9e2ba55c87b29f847ce075b62654035fc85f9e73262cbe107b1",
+    "station_poses.csv": "dc6c7358ccc7d67dcf5d66a6d3f0ee31829e0f0ed5a40e01b8feba2869a4e657"
+  },
+  "supplied_data": {
+    "station_pose_count": 890,
+    "fit_station_count": 199,
+    "check_station_count": 50,
+    "datum": "CGCS2000",
+    "origin_lla": [
+      30.40778372175,
+      114.26079750533333,
+      16.652899999171495
+    ],
+    "lever_arm_lidar_m": [
+      -2.046,
+      -0.365,
+      0.03
+    ]
+  },
+  "test_environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "open3d": "0.19.0",
+    "production_environment_changed": false,
+    "production_environment_reference": "environment_reference.json"
+  },
+  "full_regression": {
+    "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python3 -B -m unittest discover -s tools/stop_go/tests -v",
+    "tests_run": 727,
+    "passed": 722,
+    "failures": 3,
+    "errors": 0,
+    "skipped": 2,
+    "seconds": 131.76,
+    "log": "validation/gnss_joint/full_regression.log",
+    "scope": "Previous delivered GNSS version, before bounded weight-selection revision; existing LiDAR numerical modules unchanged by this revision."
+  },
+  "original_tests": {
+    "tests_run": 688,
+    "passed": 683,
+    "failures": 3,
+    "errors": 0,
+    "skipped": 2,
+    "all_failures_reproduced_in_unmodified_uploaded_zip": true
+  },
+  "known_original_failures": [
+    {
+      "test": "test_joint_refinement.JointRefinementTests.test_support_is_recomputed_and_ranked_after_refinement",
+      "observed": "[5,4,6] != [5,4]",
+      "cause": "Original solver reoptimizes expanded support; original test expects two calls only. Same failure before and after this change.",
+      "baseline_log": "validation/gnss_joint/baseline_joint.log"
+    },
+    {
+      "test": "test_target_fft_cache.TargetFFTTests.test_full_convolution_and_cache_hits_bitwise",
+      "observed": "cache hits is 0",
+      "cause": "Original FFT cache only enables its verified path for SciPy 1.8.0; current 1.17.0 follows existing reference fallback. Numerical convolution checks passed before counter assertion.",
+      "baseline_log": "validation/gnss_joint/baseline_fft.log"
+    },
+    {
+      "test": "test_target_fft_cache.TargetFFTTests.test_lru_bound_and_oversized_entry",
+      "observed": "cache evictions is 0",
+      "cause": "Same intentional SciPy version fallback; no production cache policy or test assertion changed.",
+      "baseline_log": "validation/gnss_joint/baseline_fft.log"
+    }
+  ],
+  "actual_uploaded_pose_roundtrip": {
+    "stations": 890,
+    "all_station_identities_preserved": true,
+    "maximum_rotation_matrix_element_error": 1.39e-15,
+    "maximum_antenna_enu_closure_error_m": 1.35e-13,
+    "method": "baseline supplied G applied to uploaded poses; CSV write/read; checks coordinate serialization only"
+  },
+  "real_shape_math_fixture": {
+    "training_factors": 199,
+    "checks": 50,
+    "accepted": true,
+    "maximum_difference_from_reference_statistics_m": 1.14e-09,
+    "source": "GNSS observations reconstructed from reference residuals solely for an in-memory shape/math fixture; not original anchors",
+    "not_real_joint_improvement_evidence": true
+  },
+  "not_run": [
+    "actual 890-station joint optimization",
+    "actual campus raw-frame/CUDA visibility validation",
+    "actual campus full ENU pointcloud fusion",
+    "independent survey or online localization validation"
+  ],
+  "missing_runtime_data": [
+    "original anchors.json",
+    "station pointclouds",
+    "raw visibility frame files",
+    "SHA-bound candidate audit joint_candidates.json and source registration receipts"
+  ],
+  "result_scope": "Code and synthetic numerical/integration verification only. Original source machine must run provided command to generate and assess the ENU PCD.",
+  "new_tests": {
+    "tests_run": 71,
+    "passed": 71,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 9.325,
+    "groups": {
+      "optimizer": 11,
+      "frozen_constraints_and_evaluation": 13,
+      "build_orchestration": 18,
+      "real_solver_refinement": 10,
+      "raw_visibility_resume_bindings": 3,
+      "bounded_weight_policy": 14,
+      "real_numerical_weight_tradeoff": 2
+    },
+    "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python3 -B -m unittest discover -s tools/stop_go/tests -p 'test_gnss_joint*.py' -v",
+    "log": "validation/gnss_joint/weight_backoff_tests.log"
+  },
+  "syntax_and_cli": {
+    "python_3_10_syntax": true,
+    "shell_syntax": true,
+    "build_cli_help": true,
+    "refiner_cli_help": true,
+    "files_checked": 12
+  },
+  "unchanged_lidar_only_checks": {
+    "plain_and_surface_fixture_results_bitwise_identical_to_original_optimizer": true,
+    "scope": "checked fixtures, not an assertion over all possible inputs"
+  },
+  "regression_skips": [
+    "optional independent PROJ test: pyproj unavailable in test runtime",
+    "explicit external 33-station real-data fixture not configured"
+  ],
+  "previous_delivery_focused_tests": {
+    "tests_run": 43,
+    "passed": 43,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 7.005,
+    "groups": {
+      "optimizer": 11,
+      "frozen_constraints_and_evaluation": 13,
+      "build_orchestration": 9,
+      "real_solver_refinement": 7,
+      "raw_visibility_resume_bindings": 3
+    },
+    "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python3 -B -m unittest discover -s tools/stop_go/tests -p 'test_gnss_joint*.py' -v",
+    "log": "validation/gnss_joint/gnss_joint_tests.log"
+  },
+  "weight_backoff_revision": {
+    "version": 2,
+    "date_client_timezone": "2026-11-27 Asia/Shanghai",
+    "previous_delivery_sha256": "fc00c9bbc361f01b48dea58e830209dba956c316b253d100530ecaf9d8eb5866",
+    "reported_failure": {
+      "target_node": 354,
+      "source_node": 704,
+      "translation_m": 0.306244,
+      "rotation_deg": 0.589946,
+      "maximum_post_translation_m": 0.3,
+      "maximum_post_rotation_deg": 1.5,
+      "all_violating_edges_known": false
+    },
+    "default_policy": "fixed",
+    "new_explicit_policy": "geometry-backoff",
+    "decay": 0.5,
+    "maximum_attempts": 4,
+    "weight_schedule_at_requested_1": [
+      1.0,
+      0.5,
+      0.25,
+      0.125
+    ],
+    "selection": "first converged valid solution satisfying every inherited original full-pose LiDAR edge",
+    "same_original_initial_poses_and_fit_only_G_for_every_attempt": true,
+    "frozen_training_consensus_covariance_lever_and_factors": true,
+    "only_geometric_edge_rejection_allows_retry": true,
+    "gnss_checks_surface_holdouts_raw_rays_used_for_weight_selection": false,
+    "zero_weight_fallback": false,
+    "edge_pruning": false,
+    "geometric_threshold_relaxation": false,
+    "final_pcd_frame": "ENU",
+    "requires_new_output_directory_after_code_or_parameter_change": true,
+    "synthetic_numerical_fixture": {
+      "poses": 10,
+      "original_edges": 15,
+      "training_factors": 8,
+      "nodes_without_gnss_factors": 2,
+      "requested_weight": 1.0,
+      "selected_weight": 0.5,
+      "maximum_edge_translation_m_at_weight_1_approx": 0.486917,
+      "maximum_edge_translation_m_at_weight_half_approx": 0.2458,
+      "fixed_translation_limit_m": 0.3,
+      "not_real_campus_performance_evidence": true
+    },
+    "real_890_station_run_performed_here": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "prepared_at": "2026-12-04T18:17:06.654366+08:00",
+  "original_pinned_files_verified": 215,
+  "python_syntax_files": 178,
+  "shell_syntax_files": 14,
+  "runtime_installer_filesystem_checks": {
+    "passed": 4,
+    "scope": "identity update, corrupted build rejection, code drift rejection, failed-write rollback; no GPU execution"
+  },
+  "target_environment_preflight_on_current_host": "blocked correctly: current OS/ROS differs from Ubuntu22.04/Humble",
+  "algorithm_changes": false,
+  "changed_previous_sources": [
+    "README.md",
+    "scripts/build_all_runs.sh",
+    "tools/stop_go/gpu_gicp.py"
+  ],
+  "gpu_vendor_files": 16706,
+  "humble_compilation_executed": false,
+  "mapping_started": false,
+  "original_bags_or_results_modified": false,
+  "note": "CPU/GPU runtime validation and actual mapping must be performed in the target environment; build receipts do not certify map accuracy."
+}

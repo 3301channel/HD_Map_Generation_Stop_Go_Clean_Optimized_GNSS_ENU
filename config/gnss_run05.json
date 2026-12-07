@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "datum": "WGS84",
+  "datum_confirmed": true,
+  "datum_confirmation": "Operator confirmed WGS84 on 2026-11-21",
+  "lever_arm_lidar_m": [
+    -2.0,
+    -0.5,
+    -0.2
+  ],
+  "lever_arm_confirmed": true,
+  "lever_arm_convention": "Vector from LiDAR optical origin to GNSS positioning antenna phase center, expressed in native LiDAR xyz metres; not vehicle xyz unless axes coincide.",
+  "topics": {
+    "fix": "/gnss/fix",
+    "quality": "/gnss/quality",
+    "raw": "/gnss/nmea_raw"
+  },
+  "minimum_fixed_samples": 5,
+  "minimum_fixed_ratio": 0.8,
+  "minimum_span_s": 3.0,
+  "maximum_hdop": 2.5,
+  "maximum_differential_age_s": 3.0,
+  "maximum_horizontal_p95_m": 0.1,
+  "maximum_vertical_p95_m": 0.2,
+  "lever_arm_source": "user_approximate_measurement",
+  "lever_arm_uncertainty_m": null,
+  "lever_arm_confirmation": "User supplied approximate native LiDAR xyz on 2026-11-21; magnitude accuracy has not been surveyed."
+}
